@@ -35,8 +35,10 @@ def rule : Place → Rule
   | .CA => { day := some 480, week := 2400, holiday := some 480 }
   | .AB => { day := some 480, week := 2640, holiday := some 0 }
   | .BC => { day := some 480, week := 2400, double := some 720 }
-  | .MB => { day := some 480, week := 2400 }
-  | .NB => { day := none, week := 2640, minimum := true }
+  -- Section 24 counts the normal hours of a holiday not worked as worked, as Quebec does.
+  | .MB => { day := some 480, week := 2400, holiday := some 480 }
+  -- Section 19(2) leaves the hours worked on a holiday out of the week.
+  | .NB => { day := none, week := 2640, minimum := true, holiday := some 0 }
   | .NL => { day := none, week := 2400, minimum := true }
   | .NS => { day := none, week := 2880 }
   | .NT => { day := some 480, week := 2400, holiday := some 480 }

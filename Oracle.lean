@@ -10,8 +10,8 @@ a province or territory. A request that can't be answered gives `{"error": "..."
 
 * `minimum-wage`: `date`, as `"2026-12-18"`. Gives `rate`.
 * `overtime`: one week. `minutes` worked on each day, in order, and `rate`, the hourly wage.
-  `holidays`: how many holidays the week has. Leave out the time worked on them. In Quebec,
-  `holidayMinutes` is the normal working time of those days, if not 8 hours each. `date` or
+  `holidays`: how many holidays the week has. Leave out the time worked on them. In Quebec and
+  Manitoba, `holidayMinutes` is the normal working time of those days, if not 8 hours each. `date` or
   `minimumWage`: needed in New Brunswick and Newfoundland and Labrador. Gives the minutes that are
   `regular`, `half` (at 1.5 times) and `double`, the `overtimeRate`, and `pay`. `underMinimum` is
   `true` if `rate` is under the minimum wage.
@@ -32,7 +32,7 @@ a province or territory. A request that can't be answered gives `{"error": "..."
 
 open Lean Employment
 
-def specVersion : String := "0.4.0"
+def specVersion : String := "0.5.0"
 
 def opt (j : Json) (k : String) : Option Int := (j.getObjVal? k).toOption.bind (·.getInt?.toOption)
 def has (j : Json) (k : String) : Bool := (j.getObjVal? k).isOk
@@ -103,7 +103,8 @@ def runOvertime (j : Json) : Except String Json := do
     | .error _ => throw "a day has from 0 to 1440 minutes"
   let own ← need j "rate"
   let holidays := (opt j "holidays").getD 0
-  if has j "holidayMinutes" && (p != .QC || holidays == 0) then throw "holidayMinutes is for a holiday in Quebec"
+  if has j "holidayMinutes" && ((p != .QC && p != .MB) || holidays == 0) then
+    throw "holidayMinutes is for a holiday in Quebec or Manitoba"
   let short ← if holidays == 0 then pure 0 else match r.holiday with
     | none => throw "we found no rule for a holiday in the week here"
     | some h => pure ((opt j "holidayMinutes").getD (holidays * h))

@@ -732,6 +732,26 @@
 {"request": {"date": "2026-12-01", "holidays": 1, "minutes": [660, 660, 600, 720, 600, 420], "place": "AB", "rate": 1775}, "result": {"double": 0, "half": 1020, "overtimeRate": 2663, "pay": 123371, "regular": 2640}}
 {"request": {"date": "2026-12-01", "holidays": 1, "minutes": [540, 540, 600, 600], "place": "AB", "rate": 1775}, "result": {"double": 0, "half": 360, "overtimeRate": 2663, "pay": 72778, "regular": 1920}}
 {"request": {"date": "2026-12-01", "holidays": 1, "minutes": [485, 485, 485, 485, 485, 485], "place": "AB", "rate": 1775}, "result": {"double": 0, "half": 270, "overtimeRate": 2663, "pay": 90084, "regular": 2640}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [480, 480, 480, 480, 480], "place": "MB", "rate": 1775}, "result": {"double": 0, "half": 480, "overtimeRate": 2663, "pay": 78104, "regular": 1920}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [540, 540, 540, 540, 540], "place": "MB", "rate": 1775}, "result": {"double": 0, "half": 780, "overtimeRate": 2663, "pay": 91419, "regular": 1920}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [480, 480, 480, 480, 480, 480], "place": "MB", "rate": 1775}, "result": {"double": 0, "half": 960, "overtimeRate": 2663, "pay": 99408, "regular": 1920}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [600, 360, 600, 360, 600], "place": "MB", "rate": 1775}, "result": {"double": 0, "half": 600, "overtimeRate": 2663, "pay": 83430, "regular": 1920}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [420, 360, 480, 420, 420, 480], "place": "MB", "rate": 1775}, "result": {"double": 0, "half": 660, "overtimeRate": 2663, "pay": 86093, "regular": 1920}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [480, 600, 360, 780], "place": "MB", "rate": 1775}, "result": {"double": 0, "half": 420, "overtimeRate": 2663, "pay": 71891, "regular": 1800}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [360, 600, 240, 840, 480, 480, 240], "place": "MB", "rate": 1775}, "result": {"double": 0, "half": 1320, "overtimeRate": 2663, "pay": 115386, "regular": 1920}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [660, 660, 600, 720, 600, 420], "place": "MB", "rate": 1775}, "result": {"double": 0, "half": 1740, "overtimeRate": 2663, "pay": 134027, "regular": 1920}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [540, 540, 600, 600], "place": "MB", "rate": 1775}, "result": {"double": 0, "half": 360, "overtimeRate": 2663, "pay": 72778, "regular": 1920}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [485, 485, 485, 485, 485, 485], "place": "MB", "rate": 1775}, "result": {"double": 0, "half": 990, "overtimeRate": 2663, "pay": 100740, "regular": 1920}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [480, 480, 480, 480, 480], "place": "NB", "rate": 1775}, "result": {"double": 0, "half": 0, "overtimeRate": 2385, "pay": 71000, "regular": 2400}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [540, 540, 540, 540, 540], "place": "NB", "rate": 1775}, "result": {"double": 0, "half": 60, "overtimeRate": 2385, "pay": 80485, "regular": 2640}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [480, 480, 480, 480, 480, 480], "place": "NB", "rate": 1775}, "result": {"double": 0, "half": 240, "overtimeRate": 2385, "pay": 87640, "regular": 2640}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [600, 360, 600, 360, 600], "place": "NB", "rate": 1775}, "result": {"double": 0, "half": 0, "overtimeRate": 2385, "pay": 74550, "regular": 2520}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [420, 360, 480, 420, 420, 480], "place": "NB", "rate": 1775}, "result": {"double": 0, "half": 0, "overtimeRate": 2385, "pay": 76325, "regular": 2580}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [480, 600, 360, 780], "place": "NB", "rate": 1775}, "result": {"double": 0, "half": 0, "overtimeRate": 2385, "pay": 65675, "regular": 2220}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [360, 600, 240, 840, 480, 480, 240], "place": "NB", "rate": 1775}, "result": {"double": 0, "half": 600, "overtimeRate": 2385, "pay": 101950, "regular": 2640}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [660, 660, 600, 720, 600, 420], "place": "NB", "rate": 1775}, "result": {"double": 0, "half": 1020, "overtimeRate": 2385, "pay": 118645, "regular": 2640}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [540, 540, 600, 600], "place": "NB", "rate": 1775}, "result": {"double": 0, "half": 0, "overtimeRate": 2385, "pay": 67450, "regular": 2280}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [485, 485, 485, 485, 485, 485], "place": "NB", "rate": 1775}, "result": {"double": 0, "half": 270, "overtimeRate": 2385, "pay": 88833, "regular": 2640}}
 {"request": {"date": "2026-12-01", "holidays": 1, "minutes": [480, 480, 480, 480, 480], "place": "NT", "rate": 1775}, "result": {"double": 0, "half": 480, "overtimeRate": 2663, "pay": 78104, "regular": 1920}}
 {"request": {"date": "2026-12-01", "holidays": 1, "minutes": [540, 540, 540, 540, 540], "place": "NT", "rate": 1775}, "result": {"double": 0, "half": 780, "overtimeRate": 2663, "pay": 91419, "regular": 1920}}
 {"request": {"date": "2026-12-01", "holidays": 1, "minutes": [480, 480, 480, 480, 480, 480], "place": "NT", "rate": 1775}, "result": {"double": 0, "half": 960, "overtimeRate": 2663, "pay": 99408, "regular": 1920}}
@@ -784,3 +804,5 @@
 {"request": {"date": "2026-12-01", "holidays": 1, "minutes": [485, 485, 485, 485, 485, 485], "place": "YT", "rate": 1775}, "result": {"double": 0, "half": 990, "overtimeRate": 2663, "pay": 100740, "regular": 1920, "underMinimum": true}}
 {"request": {"holidayMinutes": 360, "holidays": 1, "minutes": [540, 540, 540, 540], "place": "QC", "rate": 2000}, "result": {"double": 0, "half": 120, "overtimeRate": 3000, "pay": 74000, "regular": 2040}}
 {"request": {"holidays": 2, "minutes": [600, 600, 600], "place": "CA", "rate": 2000}, "result": {"double": 0, "half": 360, "overtimeRate": 3000, "pay": 66000, "regular": 1440}}
+{"request": {"holidayMinutes": 360, "holidays": 1, "minutes": [540, 540, 540, 540], "place": "MB", "rate": 2000}, "result": {"double": 0, "half": 240, "overtimeRate": 3000, "pay": 76000, "regular": 1920}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [600, 600, 600, 600, 600], "place": "NB", "rate": 2000}, "result": {"double": 0, "half": 360, "overtimeRate": 2385, "pay": 102310, "regular": 2640}}

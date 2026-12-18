@@ -46,6 +46,8 @@ def main():
         cases.append({"place": p, "minutes": w, "rate": 1775, "holidays": 1, "date": "2026-12-01"})
     cases.append({"place": "QC", "minutes": [540] * 4, "rate": 2000, "holidays": 1, "holidayMinutes": 360})
     cases.append({"place": "CA", "minutes": [600] * 3, "rate": 2000, "holidays": 2})
+    cases.append({"place": "MB", "minutes": [540] * 4, "rate": 2000, "holidays": 1, "holidayMinutes": 360})
+    cases.append({"place": "NB", "minutes": [600] * 5, "rate": 2000, "holidays": 1, "date": "2026-12-01"})
     write("overtime", cases)
 
     cases = []

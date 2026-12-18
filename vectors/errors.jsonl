@@ -16,8 +16,8 @@
 {"mode":"overtime","request":{"place":"BC","minutes":[480],"rate":20.5},"error":"rate must be a whole number"}
 {"mode":"overtime","request":{"place":"BC","minutes":[480],"rate":2000,"holidays":1},"error":"we found no rule for a holiday in the week here"}
 {"mode":"overtime","request":{"place":"NS","minutes":[480],"rate":2000,"holidays":1},"error":"we found no rule for a holiday in the week here"}
-{"mode":"overtime","request":{"place":"CA","minutes":[480],"rate":2000,"holidays":1,"holidayMinutes":300},"error":"holidayMinutes is for a holiday in Quebec"}
-{"mode":"overtime","request":{"place":"QC","minutes":[480],"rate":2000,"holidayMinutes":300},"error":"holidayMinutes is for a holiday in Quebec"}
+{"mode":"overtime","request":{"place":"CA","minutes":[480],"rate":2000,"holidays":1,"holidayMinutes":300},"error":"holidayMinutes is for a holiday in Quebec or Manitoba"}
+{"mode":"overtime","request":{"place":"QC","minutes":[480],"rate":2000,"holidayMinutes":300},"error":"holidayMinutes is for a holiday in Quebec or Manitoba"}
 {"mode":"overtime","request":{"place":"NB","minutes":[480],"rate":2000},"error":"overtime is on the minimum wage here: give date or minimumWage"}
 {"mode":"holiday","request":{"place":"SK","days":20},"error":"missing field wages"}
 {"mode":"holiday","request":{"place":"AB","wages":400000},"error":"missing field days"}

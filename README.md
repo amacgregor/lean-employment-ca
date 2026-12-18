@@ -14,7 +14,7 @@ gives the deductions.
 
 ## Coverage
 
-Version 0.4.0 has the Canada Labour Code, every province, and every territory:
+Version 0.5.0 has the Canada Labour Code, every province, and every territory:
 
 | | Minimum wage | Overtime | Holiday pay | Vacation | Reporting pay |
 |---|---|---|---|---|---|
@@ -95,7 +95,7 @@ python3 scripts/export_vectors.py   # rewrites vectors/
 python3 scripts/test_oracle.py
 ```
 
-[`vectors/`](vectors) has 3,299 requests with their results, and `errors.jsonl` has 43 requests that must be
+[`vectors/`](vectors) has 3,321 requests with their results, and `errors.jsonl` has 43 requests that must be
 refused. A library in another language passes when it gives the same answers.
 
 ## Limits

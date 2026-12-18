@@ -61,9 +61,12 @@ becomes $19.75.
   The fact sheet's examples match the greater of the two totals, which `Overtime.methods_agree` proves is the
   same.
 * **A holiday in the week.** The federal, Saskatchewan, Nunavut and Yukon rules lower the weekly limit by
-  8 hours, and so does the Northwest Territories' Act. Quebec counts the holiday's normal hours as worked. Alberta and Ontario don't change the limit. For
-  British Columbia, Manitoba, New Brunswick, Nova Scotia, Newfoundland and Labrador and Prince Edward Island
-  we found no rule, so a request with `holidays` is refused there.
+  8 hours, and so does the Northwest Territories' Act. Quebec and Manitoba (section 24 of the Code) count the normal hours of a holiday not worked as worked.
+  Alberta and Ontario don't change the limit. New Brunswick leaves the hours worked on the holiday out of the
+  week (section 19(2)), and the limit stays at 44 hours. A request with `holidays` is refused in four places.
+  The laws of Nova Scotia, Newfoundland and Labrador, and Prince Edward Island don't say how a holiday changes
+  the week. British Columbia's guide counts the time worked on the holiday in the week and gives the employee
+  the greater of the holiday premium and the overtime, which the rules don't do yet.
 * **Yukon, vacation.** The yukon.ca page gives two weeks and 4%, with no step for longer service.
 * **Reporting pay, Alberta.** Three hours at the minimum wage, from the alberta.ca page on hours of work.
 * **Reporting pay, Newfoundland and Labrador.** The guide pays the time worked, and the rest of three hours at

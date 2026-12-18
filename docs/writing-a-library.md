@@ -150,7 +150,7 @@ Refuse a request when:
 * `date` isn't like `2026-12-18`.
 * `minutes` in an `overtime` request has no days or more than 7, or a day isn't from 0 to 1440.
 * `days` is 0 and holiday pay is the wages divided by the days.
-* A field isn't for the place: `holidayMinutes` outside Quebec or with no holiday, `regularDay` outside Alberta,
+* A field isn't for the place: `holidayMinutes` outside Quebec and Manitoba or with no holiday, `regularDay` outside Alberta,
   `service` where it isn't counted, `normal` where holiday pay is always a share or an average, `commission` where
   commissions have no rule.
 * The place has no rule on file. That is a holiday in the week where `overtime.holiday` is `null`.
