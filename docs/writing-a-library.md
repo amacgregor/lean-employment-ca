@@ -54,9 +54,9 @@ field is absent.
 | `vacation` | Steps, each with the `years` completed, the `weeks` and the `share`. Empty means refuse |
 | `reporting.minutes` | The least time paid, for a shift of 180 minutes. `reporting` is `null` where there is no rule |
 | `reporting.onMinimumWage` | `true` where that time is paid at the minimum wage |
-| `overtime.groups` | For each job with its own limits, the `day`, the `week`, and the `weeks` that the limit covers |
+| `overtime.groups` | For each job with its own limits, the `day`, the `week`, the `days` that the limit covers, and the `holiday` minutes |
 | `overtime.dayOff` | The rate for work on a day off in a week with a holiday, as halves: 4 is double. Or `null` |
-| `overtime.averaging` | The fewest and the most weeks of an averaging agreement, or `null` |
+| `overtime.averaging` | The `least` and `most` weeks of an averaging agreement and its `counting`, or `null` |
 | `regularRate` | The bases that `regular-rate` accepts |
 
 These rules are only in the Lean files:
@@ -130,7 +130,7 @@ double.
 |---|---|
 | `minimum-wage.jsonl` | Every place, on the days around each change of rate |
 | `overtime.jsonl` | Weeks of 1 to 7 days at three rates, weeks with a holiday, and the jobs with their own limits |
-| `averaging.jsonl` | Agreements of 2 to 4 weeks |
+| `averaging.jsonl` | Agreements by the week, and agreements with a schedule for each day |
 | `regular-rate.jsonl` | Wages by each basis, in the places that have a rule |
 | `holiday.jsonl` | Holidays worked and not worked, with and without the conditions to qualify |
 | `vacation.jsonl` | 0 to 16 years of employment |

@@ -89,15 +89,34 @@ becomes $19.75.
   examples in the fact sheet and the guides.
 * **Saskatchewan, a day of 10 hours.** The saskatchewan.ca page: for an employee scheduled for four days of
   10 hours in a week.
-* **Nova Scotia, groups.** The Minimum Wage Order (General), section 10, and the guide to the Code. The order
-  for construction returned an error, so 110 hours in two weeks is from the guide.
-* **Alberta, groups.** The table on the alberta.ca page on overtime. The groups with a limit by the month
-  aren't in the rules.
+* **Nova Scotia, groups.** The Minimum Wage Order (General), section 10. For construction, sections 6 and 7 of
+  the Minimum Wage Order (Construction and Property Maintenance): 110 hours in two weeks, then 1.5 times the
+  regular hourly rate.
+* **Alberta, groups.** The table on the alberta.ca page on overtime, which also gives the greater of the
+  daily and the monthly overtime for the groups with 191 hours a month. Firefighters and caregivers aren't in
+  the rules.
+* **Federal, drivers.** The canada.ca page on hours of work, for the Motor Vehicle Operators Hours of Work
+  Regulations: 9 hours a day and 45 a week in a city, 60 a week on the highway, and 36 and 50 in a week with a
+  holiday. Days of mixed work aren't in the rules.
+* **Quebec, groups.** The CNESST page on the standard work week: 44, 47, 55 and 60 hours.
+* **Ontario, groups.** The ontario.ca guide to industries and jobs with special rules. We read four of its
+  eight pages: manufacturing and construction, transportation, hospitality, and agriculture.
+* **Ontario, two rates.** The guide's example: an hour of overtime pays 1.5 times the rate of the work in that
+  hour.
+* **British Columbia, a holiday that was worked.** The interpretation guide to section 40: the time counts for
+  the week, and time that is both on the holiday and over 40 hours is paid 1.5 times once.
+* **The hourly rate, more places.** Federal: section 20 of the Regulations. The Northwest Territories:
+  section 9(3) and (4) of the Act. Alberta: the alberta.ca page on overtime, because the Code couldn't be
+  fetched. The laws of Nova Scotia, Prince Edward Island and Nunavut give no rule.
 * **Work on a day off in a week with a holiday.** Nunavut's Act, section 26, and the Northwest Territories'
   Act, section 23(3): double. Yukon's fact sheet, for section 32: the overtime rate.
-* **Averaging.** Nova Scotia's guide: a fixed cycle of weeks, with overtime over 48 hours times the weeks.
-  Prince Edward Island's Act, section 25: two to four weeks. British Columbia's section 37 needs the hours
-  that were scheduled for each day, and isn't in the rules.
+* **Averaging.** Federal: section 6 of the Regulations, with 8 hours less for each holiday. Nova Scotia: the
+  guide's fixed cycle. Prince Edward Island: section 25. Ontario: the guide, 2 to 4 weeks. Quebec: the CNESST
+  page on staggered hours. British Columbia: section 37, as the interpretation guide gives it. Alberta: the
+  page on averaging arrangements. Saskatchewan: the page on modified work arrangements. Manitoba: section 11.1.
+  New Brunswick and Newfoundland and Labrador have no averaging. The Northwest Territories (section 11) and
+  Nunavut (section 7) leave the terms to a permit, and Yukon's sections 10 and 11 weren't read, so the
+  territories are refused.
 * **Nova Scotia, the overtime rate.** Section 10(1) of the order gives 1.5 times the minimum wage. Section 40(4)
   of the Code gives 1.5 times the employee's wage, and the rule follows the Code.
 * **Quebec.** The CNESST page: premiums for a shift aren't in the rate, and the hours of vacation and of

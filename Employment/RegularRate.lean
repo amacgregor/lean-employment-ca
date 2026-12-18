@@ -15,18 +15,26 @@ worked in the pay period for `period`.
 * Ontario and Quebec: the weekly wage divided by the hours of the regular week. In Ontario a fixed
   salary for hours that vary is divided by 44.
 
-Other places and bases are refused: we found no rule.
+* Federal, section 20 of the Regulations: for pay by a basis of time that isn't the hour, the wages
+  for the work divided by the hours of the work. That is `period`.
+* The Northwest Territories, section 9(3) and (4), and Alberta's page on overtime: for pay that isn't
+  by time, the minimum wage, and for pay partly by time, the greater of the hourly rate of that part
+  and the minimum wage. That is `incentive`, and `rate` doesn't apply to it.
+
+New Brunswick and Newfoundland and Labrador pay overtime on the minimum wage, so they need no rule.
+The laws of Nova Scotia, Prince Edward Island and Nunavut give no rule, so those are refused, as are
+the other bases.
 -/
 
 namespace Employment.RegularRate
 
 inductive Basis where
-  | weekly | biweekly | semimonthly | monthly | yearly | period
+  | weekly | biweekly | semimonthly | monthly | yearly | period | incentive
   deriving DecidableEq, Repr
 
 def bases : List (String × Basis) :=
   [("weekly", .weekly), ("biweekly", .biweekly), ("semimonthly", .semimonthly), ("monthly", .monthly),
-   ("yearly", .yearly), ("period", .period)]
+   ("yearly", .yearly), ("period", .period), ("incentive", .incentive)]
 
 def allowed : Place → List Basis
   | .BC => [.weekly, .monthly, .yearly, .period]
@@ -34,12 +42,14 @@ def allowed : Place → List Basis
   | .SK => [.weekly, .monthly, .period]
   | .YT => [.weekly, .monthly]
   | .ON | .QC => [.weekly]
+  | .CA => [.period]
+  | .AB | .NT => [.incentive]
   | _ => []
 
 /-- The rate in cents for an hour. `minutes` must be more than 0. -/
 def rate (b : Basis) (amount minutes : Int) : Int :=
   match b with
-  | .weekly | .period => roundDiv (amount * 60) minutes
+  | .weekly | .period | .incentive => roundDiv (amount * 60) minutes
   | .biweekly => roundDiv (amount * 60) (2 * minutes)
   | .semimonthly => roundDiv (amount * 24 * 60) (52 * minutes)
   | .monthly => roundDiv (amount * 12 * 60) (52 * minutes)

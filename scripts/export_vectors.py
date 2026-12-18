@@ -51,6 +51,19 @@ def main():
     for w in weeks[:8]:
         for g in ["ambulance", "irrigation", "trucking", "taxi", "roadConstruction"]:
             cases.append({"place": "AB", "minutes": w, "rate": 2000, "group": g})
+        for g in ["geophysical", "logging", "oilwell", "surveying", "fieldCatering", "roadMaintenance"]:
+            cases.append({"place": "AB", "minutes": w * 4, "rate": 2000, "group": g})
+        for g in ["cityDriver", "highwayDriver"]:
+            cases.append({"place": "CA", "minutes": w, "rate": 3000, "group": g})
+            cases.append({"place": "CA", "minutes": w, "rate": 3000, "group": g, "holidays": 1})
+        for g in ["roads", "roadStructures", "sewerWatermain", "localCartage", "highwayTransport", "seasonalHospitality", "produceProcessing"]:
+            cases.append({"place": "ON", "minutes": [x + 180 for x in w], "rate": 2500, "group": g})
+        cases.append({"place": "ON", "minutes": [x + 240 for x in w], "rate": 2500, "group": "roads", "carryMinutes": 300})
+        for g in ["securityFirm", "forestry", "remote", "security"]:
+            cases.append({"place": "QC", "minutes": w, "rate": 2000, "group": g})
+        for h in range(1, len(w) + 1):
+            cases.append({"place": "BC", "minutes": w, "rate": 2000, "holidayDay": h})
+        cases.append({"place": "ON", "minutes": w, "rates": [2000, 2500] * 3 + [2000][: len(w) - 6] if len(w) > 6 else ([2000, 2500] * 4)[: len(w)]})
         cases.append({"place": "NS", "minutes": w, "rate": 1800, "group": "minimumRate", "minimumWage": 1700})
         cases.append({"place": "NS", "minutes": w + w, "rate": 1800, "group": "transport", "minimumWage": 1700})
         cases.append({"place": "NS", "minutes": w + w, "rate": 1800, "group": "construction"})
@@ -62,18 +75,35 @@ def main():
     write("overtime", cases)
 
     cases = []
-    for p in ["NS", "PE"]:
+    for p in ["NS", "PE", "CA", "ON", "QC"]:
         for ws in [[3600, 3600, 2160, 2160], [3600, 3600, 2400, 2400], [2880, 2880], [3000, 2400, 3000], [0, 0], [2640, 2640, 2640, 2700]]:
             for rate in [1775, 2000]:
                 cases.append({"place": p, "minutes": ws, "rate": rate})
+    cases.append({"place": "CA", "minutes": [3000, 2400], "rate": 2000, "holidays": 1})
+    cases.append({"place": "QC", "minutes": [3000, 3540, 2940, 0, 3000, 3300, 3420, 0], "rate": 2000, "authorized": True})
+    cases.append({"place": "ON", "minutes": [3240, 2160], "rate": 2500})
+    cases.append({"place": "QC", "minutes": [2220, 2820], "rate": 2000})
+    plans = [(1, [600, 720, 480, 240], [660, 780, 540, 300]), (1, [600, 600, 600, 600, 0], [600, 600, 600, 720, 240]),
+             (1, [600, 600, 600, 600, 0], [600, 600, 600, 600, 300]), (1, [720, 720, 720, 240], [720, 720, 720, 240]),
+             (2, [720, 720, 720, 0, 0, 0, 0, 720, 720, 720, 480], [720, 720, 720, 0, 0, 0, 0, 720, 720, 780, 540]),
+             (3, [600] * 12 + [0], [600] * 12 + [300]), (2, [480] * 5 + [0, 0] + [480] * 5, [540, 480, 480, 480, 600, 0, 0, 480, 480, 480, 480, 480])]
+    for weeks, plan, days in plans:
+        for p, field in [("BC", "scheduled"), ("AB", "scheduled"), ("SK", "dayLimits"), ("MB", "dayLimits")]:
+            cases.append({"place": p, "weeks": weeks, "days": days, field: plan, "rate": 2000})
     write("averaging", cases)
 
     cases = []
     for p in PLACES:
-        for basis in ["weekly", "biweekly", "semimonthly", "monthly", "yearly", "period"]:
+        for basis in ["weekly", "biweekly", "semimonthly", "monthly", "yearly", "period"]:  # incentive is below
             for amount, minutes in [(95000, 2640), (75000, 2400), (100000, 2400), (250000, 2400), (250000, 2250),
                                     (80000, 2400), (112000, 2400), (5200000, 2400), (30000, 3000), (2000000, 2400)]:
                 cases.append({"place": p, "basis": basis, "amount": amount, "minutes": minutes, "minimumWage": 1570})
+    for p in PLACES:
+        for rate in [None, 1200, 2200]:
+            c = {"place": p, "basis": "incentive", "minimumWage": 1570}
+            if rate:
+                c["rate"] = rate
+            cases.append(c)
     write("regular-rate", cases)
 
     cases = []

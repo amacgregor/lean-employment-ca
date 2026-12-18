@@ -17,6 +17,7 @@ post a real person's pay. Change the amounts first.
 lake build
 python3 scripts/export_vectors.py
 python3 scripts/test_oracle.py
+python3 scripts/readiness.py --check
 ```
 
 Commit the files that `export_vectors.py` writes in `vectors/`. CI fails if one is out of date, or if a Lean file has

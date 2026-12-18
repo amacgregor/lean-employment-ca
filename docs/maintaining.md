@@ -85,7 +85,7 @@ every place in `places`, so the build checks the new one.
 Before version 1.0.0, a change that gives a different result for the same request raises the second number.
 
 Change the version in `README.md` too. Run the exporter, which copies the version into `vectors/rules.json`. Commit,
-and tag the commit with the same version, such as `v0.6.0`.
+and tag the commit with the same version, such as `v0.7.0`.
 
 ## What CI checks
 

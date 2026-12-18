@@ -1,3 +1,13 @@
+{"request": {"amount": 95000, "basis": "period", "minimumWage": 1570, "minutes": 2640, "place": "CA"}, "result": {"rate": 2159}}
+{"request": {"amount": 75000, "basis": "period", "minimumWage": 1570, "minutes": 2400, "place": "CA"}, "result": {"rate": 1875}}
+{"request": {"amount": 100000, "basis": "period", "minimumWage": 1570, "minutes": 2400, "place": "CA"}, "result": {"rate": 2500}}
+{"request": {"amount": 250000, "basis": "period", "minimumWage": 1570, "minutes": 2400, "place": "CA"}, "result": {"rate": 6250}}
+{"request": {"amount": 250000, "basis": "period", "minimumWage": 1570, "minutes": 2250, "place": "CA"}, "result": {"rate": 6667}}
+{"request": {"amount": 80000, "basis": "period", "minimumWage": 1570, "minutes": 2400, "place": "CA"}, "result": {"rate": 2000}}
+{"request": {"amount": 112000, "basis": "period", "minimumWage": 1570, "minutes": 2400, "place": "CA"}, "result": {"rate": 2800}}
+{"request": {"amount": 5200000, "basis": "period", "minimumWage": 1570, "minutes": 2400, "place": "CA"}, "result": {"rate": 130000}}
+{"request": {"amount": 30000, "basis": "period", "minimumWage": 1570, "minutes": 3000, "place": "CA"}, "result": {"rate": 600}}
+{"request": {"amount": 2000000, "basis": "period", "minimumWage": 1570, "minutes": 2400, "place": "CA"}, "result": {"rate": 50000}}
 {"request": {"amount": 95000, "basis": "weekly", "minimumWage": 1570, "minutes": 2640, "place": "BC"}, "result": {"rate": 2159}}
 {"request": {"amount": 75000, "basis": "weekly", "minimumWage": 1570, "minutes": 2400, "place": "BC"}, "result": {"rate": 1875}}
 {"request": {"amount": 100000, "basis": "weekly", "minimumWage": 1570, "minutes": 2400, "place": "BC"}, "result": {"rate": 2500}}
@@ -148,3 +158,9 @@
 {"request": {"amount": 5200000, "basis": "monthly", "minimumWage": 1570, "minutes": 2400, "place": "YT"}, "result": {"rate": 30000}}
 {"request": {"amount": 30000, "basis": "monthly", "minimumWage": 1570, "minutes": 3000, "place": "YT"}, "result": {"rate": 138}}
 {"request": {"amount": 2000000, "basis": "monthly", "minimumWage": 1570, "minutes": 2400, "place": "YT"}, "result": {"rate": 11538}}
+{"request": {"basis": "incentive", "minimumWage": 1570, "place": "AB"}, "result": {"rate": 1570}}
+{"request": {"basis": "incentive", "minimumWage": 1570, "place": "AB", "rate": 1200}, "result": {"rate": 1570}}
+{"request": {"basis": "incentive", "minimumWage": 1570, "place": "AB", "rate": 2200}, "result": {"rate": 2200}}
+{"request": {"basis": "incentive", "minimumWage": 1570, "place": "NT"}, "result": {"rate": 1570}}
+{"request": {"basis": "incentive", "minimumWage": 1570, "place": "NT", "rate": 1200}, "result": {"rate": 1570}}
+{"request": {"basis": "incentive", "minimumWage": 1570, "place": "NT", "rate": 2200}, "result": {"rate": 2200}}

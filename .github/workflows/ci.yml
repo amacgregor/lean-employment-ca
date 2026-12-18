@@ -38,3 +38,6 @@ jobs:
 
       - name: Oracle gives the stored results
         run: python3 scripts/test_oracle.py
+
+      - name: Readiness scorecard is valid
+        run: python3 scripts/readiness.py --check

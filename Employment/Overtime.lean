@@ -53,17 +53,39 @@ def rule : Place → Rule
   | .QC => { day := none, week := 2400, holiday := some 480 }
   | .SK | .YT => { day := some 480, week := 2400, holiday := some 480 }
 
-/-- Jobs with their own limits, and the weeks that the limit covers. Nova Scotia: the Minimum Wage Order
-(General) and the guide to the Code. Alberta: the alberta.ca page on overtime. -/
+/-- Jobs with their own limits, and the days that the limit covers: 7, 14, or 31 for a month.
+Nova Scotia: the Minimum Wage Order (General), and sections 6 and 7 of the order for construction.
+Alberta: the alberta.ca page on overtime. Federal: the canada.ca page on hours of work in trucking,
+for the Motor Vehicle Operators Hours of Work Regulations. Quebec: the CNESST page on the standard
+work week. Ontario: the ontario.ca guide to industries and jobs with special rules. -/
 def groups : Place → List (String × Rule × Nat)
-  | .NS => [("minimumRate", { day := none, week := 2880, minimum := true }, 1),
-            ("transport", { day := none, week := 5760, minimum := true }, 2),
-            ("construction", { day := none, week := 6600 }, 2)]
-  | .AB => [("ambulance", { day := some 600, week := 3600, holiday := some 0 }, 1),
-            ("irrigation", { day := some 540, week := 3240, holiday := some 0 }, 1),
-            ("trucking", { day := some 600, week := 3000, holiday := some 0 }, 1),
-            ("taxi", { day := some 600, week := 3600, holiday := some 0 }, 1),
-            ("roadConstruction", { day := some 600, week := 2640, holiday := some 0 }, 1)]
+  | .NS => [("minimumRate", { day := none, week := 2880, minimum := true }, 7),
+            ("transport", { day := none, week := 5760, minimum := true }, 14),
+            ("construction", { day := none, week := 6600 }, 14)]
+  | .AB => [("ambulance", { day := some 600, week := 3600, holiday := some 0 }, 7),
+            ("irrigation", { day := some 540, week := 3240, holiday := some 0 }, 7),
+            ("trucking", { day := some 600, week := 3000, holiday := some 0 }, 7),
+            ("taxi", { day := some 600, week := 3600, holiday := some 0 }, 7),
+            ("roadConstruction", { day := some 600, week := 2640, holiday := some 0 }, 7),
+            ("geophysical", { day := some 600, week := 11460, holiday := some 0 }, 31),
+            ("logging", { day := some 600, week := 11460, holiday := some 0 }, 31),
+            ("oilwell", { day := some 720, week := 11460, holiday := some 0 }, 31),
+            ("surveying", { day := some 600, week := 11460, holiday := some 0 }, 31),
+            ("fieldCatering", { day := some 600, week := 11460, holiday := some 0 }, 31),
+            ("roadMaintenance", { day := some 600, week := 11460, holiday := some 0 }, 31)]
+  | .CA => [("cityDriver", { day := some 540, week := 2700, holiday := some 540 }, 7),
+            ("highwayDriver", { day := none, week := 3600, holiday := some 600 }, 7)]
+  | .ON => [("roads", { day := none, week := 3300, holiday := some 0 }, 7),
+            ("roadStructures", { day := none, week := 3000, holiday := some 0 }, 7),
+            ("sewerWatermain", { day := none, week := 3000, holiday := some 0 }, 7),
+            ("localCartage", { day := none, week := 3000, holiday := some 0 }, 7),
+            ("highwayTransport", { day := none, week := 3600, holiday := some 0 }, 7),
+            ("seasonalHospitality", { day := none, week := 3000, holiday := some 0 }, 7),
+            ("produceProcessing", { day := none, week := 3000, holiday := some 0 }, 7)]
+  | .QC => [("securityFirm", { day := none, week := 2640, holiday := some 480 }, 7),
+            ("forestry", { day := none, week := 2820, holiday := some 480 }, 7),
+            ("remote", { day := none, week := 3300, holiday := some 480 }, 7),
+            ("security", { day := none, week := 3600, holiday := some 480 }, 7)]
   | _ => []
 
 /-- Work on a day off in a week with a holiday not worked: the rate, as `num / 2`. Nunavut section 26,
@@ -71,14 +93,6 @@ the Northwest Territories section 23(3), and Yukon section 32. -/
 def dayOff : Place → Option Int
   | .NT | .NU => some 4
   | .YT => some 3
-  | _ => none
-
-/-- The fewest and the most weeks of an agreement to average hours. Nova Scotia: a fixed cycle, for
-which the guide gives no longest length, so 52 is only a limit of the program. Prince Edward Island:
-section 25. -/
-def averaging : Place → Option (Nat × Nat)
-  | .NS => some (2, 52)
-  | .PE => some (2, 4)
   | _ => none
 
 /-- The overtime of some weeks that are averaged. -/
@@ -103,6 +117,89 @@ structure Split where
   half : Int
   double : Int
   deriving DecidableEq, Repr
+
+/-- How the hours of an averaging agreement are counted. `weekly`: only the total of the weeks.
+`scheduled`: a day has overtime after its scheduled hours, or after 8 hours if fewer were scheduled.
+`limits`: the agreement gives the hours of each day after which overtime starts. -/
+inductive Counting where
+  | weekly | scheduled | limits
+  deriving DecidableEq, Repr
+
+structure Averaging where
+  least : Nat
+  most : Nat
+  counting : Counting := .weekly
+
+/-- Agreements to average hours. Federal: section 6 of the Regulations, which gives no longest
+period. Nova Scotia: the guide's fixed cycle, also with no longest period. For those two, 52 weeks is
+only a limit of the program. Prince Edward Island: section 25. Ontario: the guide, 2 to 4 weeks.
+Quebec: the CNESST page, 4 weeks by agreement and 8 with an authorization. British Columbia: section
+37. Alberta: the alberta.ca page on averaging arrangements. Saskatchewan: the page on modified work
+arrangements. Manitoba: section 11.1 of the Code. -/
+def averaging : Place → Option Averaging
+  | .CA | .NS => some { least := 2, most := 52 }
+  | .PE | .ON => some { least := 2, most := 4 }
+  | .QC => some { least := 2, most := 8 }
+  | .BC => some { least := 1, most := 4, counting := .scheduled }
+  | .AB => some { least := 1, most := 52, counting := .scheduled }
+  | .SK => some { least := 1, most := 4, counting := .limits }
+  | .MB => some { least := 1, most := 12, counting := .limits }
+  | _ => none
+
+/-- The time worked after the limit of each day. -/
+def daily (limits days : List Int) : Int := ((days.zip limits).map fun (w, l) => max 0 (w - l)).sum
+
+/-- British Columbia, section 37. Double after 12 hours in a day. 1.5 times after the scheduled hours
+of the day, or after 8 hours if fewer were scheduled. 1.5 times after an average of 40 hours a week,
+for which only the first 12 hours of a day count, and not the time already paid as overtime. -/
+def britishColumbia (weeks : Int) (scheduled days : List Int) : Split :=
+  let first := days.map (min 720)
+  let day := daily (scheduled.map (max 480)) first
+  let week := max 0 (first.sum - day - 2400 * weeks)
+  let double := over 720 days
+  { regular := days.sum - day - week - double, half := day + week, double }
+
+/-- The guide's examples for section 37(6) and (7). -/
+example : [britishColumbia 1 [600, 720, 480, 240] [660, 780, 540, 300],
+    britishColumbia 1 [600, 600, 600, 600, 0] [600, 600, 600, 720, 240]] =
+    [⟨2100, 120, 60⟩, ⟨2400, 360, 0⟩] := by decide
+
+/-- Alberta, Saskatchewan and Manitoba: the greater of the daily overtime and the overtime of the
+period. -/
+def arranged (week weeks : Int) (limits days : List Int) : Int :=
+  max (daily limits days) (max 0 (days.sum - week * weeks))
+
+/-- Saskatchewan's example: three days of 12 hours and one of 4 have no overtime. -/
+example : arranged 2400 1 [720, 720, 720, 240] [720, 720, 720, 240] = 0 := by decide
+
+/-- British Columbia, a week with a holiday that was worked, from the guide to section 40. The time
+worked on the holiday counts for the week. The holiday pays 1.5 times, and double after 12 hours. Time
+that is both on the holiday and over 40 hours is paid 1.5 times once. `cum` is the time of the week so
+far, with the first 8 hours of each day. Gives the time at 1.5 times and at double. -/
+def holidayWeek (h : Nat) : Nat → Int → List Int → Int × Int
+  | _, _, [] => (0, 0)
+  | i, cum, w :: rest =>
+    let s := min w 480
+    let weekly := max 0 (cum + s - 2400) - max 0 (cum - 2400)
+    let (half, double) := holidayWeek h (i + 1) (cum + s) rest
+    (half + (if i = h then min w 720 else min w 720 - s + weekly), double + max 0 (w - 720))
+
+/-- The guide's examples: six days of 8 hours, with the holiday on the first day and on the last. -/
+example : [holidayWeek 0 0 0 [480, 480, 480, 480, 480, 480], holidayWeek 5 0 0 [480, 480, 480, 480, 480, 480]] =
+    [(960, 0), (480, 0)] := by decide
+
+/-- Ontario: with two rates in a week, an hour of overtime pays 1.5 times the rate of the work in that
+hour. `parts` has the time and the rate of each part of the week, in order. Gives the regular time
+and the pay. -/
+def mixed (week : Int) : Int → List (Int × Int) → Int × Int
+  | _, [] => (0, 0)
+  | cum, (w, rate) :: rest =>
+    let regular := max 0 (min w (week - cum))
+    let (time, money) := mixed week (cum + w) rest
+    (time + regular, money + pay rate regular + pay (roundDiv (3 * rate) 2) (w - regular))
+
+/-- Ontario's example: after 44 hours, two hours at $20 and two at $25 pay $135 of overtime. -/
+example : (mixed 2640 0 [(2640, 2000), (120, 2000), (120, 2500)]).2 - pay 2000 2640 = 13500 := by decide
 
 /-- `short` is how much shorter the standard week is. -/
 def split (r : Rule) (short : Int) (days : List Int) : Split :=

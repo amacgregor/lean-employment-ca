@@ -47,12 +47,35 @@
 {"mode":"overtime","request":{"place":"NU","minutes":[480],"rate":2000,"dayOffMinutes":240},"error":"dayOffMinutes is for a week with a holiday"}
 {"mode":"overtime","request":{"place":"CA","minutes":[480],"rate":2000,"holidays":1,"dayOffMinutes":240},"error":"we found no rule for work on a day off in a week with a holiday here"}
 {"mode":"overtime","request":{"place":"NS","minutes":[480,480,480,480,480,480,480,480],"rate":2000},"error":"minutes has from 1 to 7 days"}
-{"mode":"averaging","request":{"place":"BC","minutes":[2400,2400],"rate":2000},"error":"we found no rule for averaging here"}
+{"mode":"averaging","request":{"place":"NB","minutes":[2400,2400],"rate":2000},"error":"we found no rule for averaging here"}
 {"mode":"averaging","request":{"place":"PE","minutes":[2400],"rate":2000},"error":"minutes has from 2 to 4 weeks"}
 {"mode":"averaging","request":{"place":"PE","minutes":[2400,2400,2400,2400,2400],"rate":2000},"error":"minutes has from 2 to 4 weeks"}
-{"mode":"averaging","request":{"place":"NS","minutes":[2400,10081],"rate":2000},"error":"a week has from 0 to 10080 minutes"}
+{"mode":"averaging","request":{"place":"NS","minutes":[2400,10081],"rate":2000},"error":"minutes has numbers from 0 to 10080"}
 {"mode":"regular-rate","request":{"place":"AB","basis":"weekly","amount":100000,"minutes":2400},"error":"we found no rule for this basis here"}
 {"mode":"regular-rate","request":{"place":"ON","basis":"monthly","amount":100000,"minutes":2400},"error":"we found no rule for this basis here"}
 {"mode":"regular-rate","request":{"place":"BC","basis":"daily","amount":100000,"minutes":2400},"error":"unknown basis"}
 {"mode":"regular-rate","request":{"place":"BC","basis":"weekly","amount":100000,"minutes":0},"error":"minutes must not be 0"}
 {"mode":"regular-rate","request":{"place":"SK","basis":"period","amount":100000,"minutes":2400},"error":"the rate has limits on the minimum wage here: give date or minimumWage"}
+{"mode":"averaging","request":{"place":"BC","minutes":[2400,2400],"rate":2000},"error":"averaging here takes the days, and the number of weeks"}
+{"mode":"averaging","request":{"place":"BC","weeks":5,"days":[480],"scheduled":[480],"rate":2000},"error":"weeks is from 1 to 4"}
+{"mode":"averaging","request":{"place":"BC","weeks":1,"days":[480,480],"scheduled":[480],"rate":2000},"error":"scheduled has a number for each day"}
+{"mode":"averaging","request":{"place":"BC","weeks":1,"days":[720,720,720,720],"scheduled":[720,720,720,720],"rate":2000},"error":"the schedule has at most 40 hours a week on average"}
+{"mode":"averaging","request":{"place":"SK","weeks":1,"days":[780],"dayLimits":[780],"rate":2000},"error":"a day has overtime after 12 hours at most"}
+{"mode":"averaging","request":{"place":"SK","weeks":1,"days":[480],"scheduled":[480],"rate":2000},"error":"averaging here takes dayLimits"}
+{"mode":"averaging","request":{"place":"ON","weeks":2,"minutes":[2400,2400],"rate":2000},"error":"averaging here takes the minutes of each week"}
+{"mode":"averaging","request":{"place":"ON","minutes":[2400,2400],"rate":2000,"holidays":1},"error":"we found no rule for a holiday in an averaging period here"}
+{"mode":"averaging","request":{"place":"QC","minutes":[2220,3060],"rate":2000},"error":"without an authorization, Quebec allows 4 weeks, each of at most 50 hours"}
+{"mode":"averaging","request":{"place":"ON","minutes":[2400,2400],"rate":2000,"authorized":true},"error":"authorized is for Quebec"}
+{"mode":"averaging","request":{"place":"NT","minutes":[2400,2400],"rate":2000},"error":"we found no rule for averaging here"}
+{"mode":"overtime","request":{"place":"BC","minutes":[480,480],"rates":[2000,2500]},"error":"rates is for Ontario"}
+{"mode":"overtime","request":{"place":"ON","minutes":[480,480],"rates":[2000]},"error":"rates has a rate for each part"}
+{"mode":"overtime","request":{"place":"ON","minutes":[480,480],"rates":[2000,2500],"rate":2000},"error":"rates takes only minutes"}
+{"mode":"overtime","request":{"place":"AB","minutes":[480],"rate":2000,"holidayDay":1},"error":"holidayDay is for British Columbia, without holidays"}
+{"mode":"overtime","request":{"place":"BC","minutes":[480],"rate":2000,"holidayDay":2},"error":"holidayDay is the number of a day in minutes"}
+{"mode":"overtime","request":{"place":"BC","minutes":[480],"rate":2000,"holidays":1},"error":"we found no rule for a holiday in the week here"}
+{"mode":"regular-rate","request":{"place":"NT","basis":"incentive"},"error":"the rate is the minimum wage here: give date or minimumWage"}
+{"mode":"regular-rate","request":{"place":"NT","basis":"incentive","amount":1000,"minimumWage":1720},"error":"incentive takes only rate"}
+{"mode":"regular-rate","request":{"place":"CA","basis":"period","amount":1000,"minutes":60,"rate":2000},"error":"rate is for incentive"}
+{"mode":"regular-rate","request":{"place":"NS","basis":"weekly","amount":100000,"minutes":2400},"error":"we found no rule for this basis here"}
+{"mode":"overtime","request":{"place":"ON","minutes":[480],"rate":2000,"group":"localCartage","carryMinutes":300},"error":"carryMinutes is for road work in Ontario"}
+{"mode":"overtime","request":{"place":"ON","minutes":[480],"rate":2000,"group":"roads","carryMinutes":1321},"error":"carryMinutes is at most 1320"}

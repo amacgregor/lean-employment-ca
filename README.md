@@ -14,7 +14,7 @@ gives the deductions.
 
 ## Coverage
 
-Version 0.6.0 has the Canada Labour Code, every province, and every territory:
+Version 0.7.0 has the Canada Labour Code, every province, and every territory:
 
 | | Minimum wage | Overtime | Holiday pay | Vacation | Reporting pay |
 |---|---|---|---|---|---|
@@ -65,7 +65,7 @@ Money is in cents and time is in minutes. The oracle reads one request on each l
 | `oracle vacation` | `{"place":"SK","years":10,"wages":2800000}` | `{"pay":215385,"share":[4,52],"weeks":4}` |
 | `oracle reporting` | `{"place":"NS","rate":2000,"minutes":60,"minimumWage":1675}` | `{"paidMinutes":60,"pay":5025}` |
 | `oracle regular-rate` | `{"place":"ON","basis":"weekly","amount":95000,"minutes":2640}` | `{"rate":2159}` |
-| `oracle averaging` | `{"place":"NS","minutes":[3600,3600,2400,2400],"rate":2000}` | `{"half":480,"overtimeRate":3000,"pay":408000,"regular":11520}` |
+| `oracle averaging` | `{"place":"NS","minutes":[3600,3600,2400,2400],"rate":2000}` | `{"double":0,"half":480,"overtimeRate":3000,"pay":408000,"regular":11520}` |
 
 `oracle rules` takes no request. It prints each place's minimum wages, overtime limits, vacation steps, and
 conditions for holiday pay and reporting pay, as JSON.
@@ -97,7 +97,7 @@ python3 scripts/export_vectors.py   # rewrites vectors/
 python3 scripts/test_oracle.py
 ```
 
-[`vectors/`](vectors) has 3,600 requests with their results, and `errors.jsonl` has 58 requests that must be
+[`vectors/`](vectors) has 3,908 requests with their results, and `errors.jsonl` has 81 requests that must be
 refused. A library in another language passes when it gives the same answers.
 
 ## Limits
@@ -108,13 +108,15 @@ where a law and its guide disagree.
 The rules don't cover special minimum wages (students, tips, piece rates, live-in workers), time off in place of
 overtime pay, a day off in place of holiday pay, or the jobs that a law exempts.
 
-Overtime has these gaps:
+Overtime has these gaps. [docs/readiness.json](docs/readiness.json) lists them, and
+`python3 scripts/readiness.py` prints the list.
 
-* A week with a holiday in British Columbia, Nova Scotia, Newfoundland and Labrador, and Prince Edward Island.
-* Averaging agreements outside Nova Scotia and Prince Edward Island.
-* The jobs with their own limits, outside the ones that `group` has for Nova Scotia and Alberta.
-* The hourly rate of an employee who isn't paid by the hour, outside the six places that `regular-rate` has.
-* Two rates of pay in one week.
+* A week with a holiday in Nova Scotia, Newfoundland and Labrador, and Prince Edward Island, and a holiday not
+  worked in British Columbia. Those laws give no rule.
+* Averaging in the territories. The Northwest Territories and Nunavut leave the terms to a permit.
+* The jobs with their own limits that `oracle rules` doesn't list, and the jobs with no overtime.
+* The hourly rate of an employee who isn't paid by the hour, in Nova Scotia, Prince Edward Island and Nunavut.
+  Those laws give no rule.
 
 Notice of termination and severance pay will come later.
 

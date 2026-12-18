@@ -13,6 +13,14 @@ for the files and how to add a rate, a rule or a jurisdiction. To write a librar
 * Never use `sorry` or `native_decide`.
 * Use integers. Money is in cents and time is in minutes.
 
+## Readiness gate
+
+[`docs/readiness.json`](docs/readiness.json) is the source of truth for section completion.
+
+* Before proposing or starting a new domain (e.g. termination, pay-period, ROE), run `python3 scripts/readiness.py` and `python3 scripts/readiness.py --gate`.
+* Do **not** move to a new domain while `activeDomain` has `open` items, unless the user explicitly approves marking each remaining item `deferred` or `out-of-scope` in `docs/readiness.json`.
+* Update `docs/readiness.json` whenever you close a gap or discover a new one, and include the readiness score and remaining `open` count in every release or handoff summary.
+
 ## Generated files
 
 Change the source and run the script:
