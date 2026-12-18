@@ -8,8 +8,9 @@
 | `Employment/MinimumWage.lean` | Each place's minimum wages with their dates (`row`), Nunavut's formula, and the least time paid for reporting to work (`reporting`) |
 | `Employment/Overtime.lean` | Each place's standard day and week (`rule`), the minutes at each rate (`split`), and the overtime rate (`rate`) |
 | `Employment/Holiday.lean` | How each place works out holiday pay (`method`), who qualifies (`service`, `shifts`), and pay for work on the holiday (`worked`) |
+| `Employment/RegularRate.lean` | The hourly rate of a wage by the week, the month or the pay period (`rate`), and the bases that each place accepts (`allowed`) |
 | `Employment/Vacation.lean` | Each place's weeks of vacation and share of wages by years of employment (`steps`) |
-| `Employment.lean` | Imports the five files above |
+| `Employment.lean` | Imports the files above |
 | `Oracle.lean` | The command-line program. Its `run…` functions read a request, apply the defaults, refuse what the rules can't answer, and write the result. Start here |
 | `scripts/export_vectors.py` | Holds the requests, runs them through the oracle, and writes `vectors/` |
 | `scripts/test_oracle.py` | Runs every case in `vectors/` again, and the figures that governments publish (`KNOWN`) |
@@ -84,7 +85,7 @@ every place in `places`, so the build checks the new one.
 Before version 1.0.0, a change that gives a different result for the same request raises the second number.
 
 Change the version in `README.md` too. Run the exporter, which copies the version into `vectors/rules.json`. Commit,
-and tag the commit with the same version, such as `v0.5.0`.
+and tag the commit with the same version, such as `v0.6.0`.
 
 ## What CI checks
 

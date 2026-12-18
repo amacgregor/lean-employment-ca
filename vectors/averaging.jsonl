@@ -1,0 +1,24 @@
+{"request": {"minutes": [3600, 3600, 2160, 2160], "place": "NS", "rate": 1775}, "result": {"half": 0, "overtimeRate": 2663, "pay": 340800, "regular": 11520}}
+{"request": {"minutes": [3600, 3600, 2160, 2160], "place": "NS", "rate": 2000}, "result": {"half": 0, "overtimeRate": 3000, "pay": 384000, "regular": 11520}}
+{"request": {"minutes": [3600, 3600, 2400, 2400], "place": "NS", "rate": 1775}, "result": {"half": 480, "overtimeRate": 2663, "pay": 362104, "regular": 11520}}
+{"request": {"minutes": [3600, 3600, 2400, 2400], "place": "NS", "rate": 2000}, "result": {"half": 480, "overtimeRate": 3000, "pay": 408000, "regular": 11520}}
+{"request": {"minutes": [2880, 2880], "place": "NS", "rate": 1775}, "result": {"half": 0, "overtimeRate": 2663, "pay": 170400, "regular": 5760}}
+{"request": {"minutes": [2880, 2880], "place": "NS", "rate": 2000}, "result": {"half": 0, "overtimeRate": 3000, "pay": 192000, "regular": 5760}}
+{"request": {"minutes": [3000, 2400, 3000], "place": "NS", "rate": 1775}, "result": {"half": 0, "overtimeRate": 2663, "pay": 248500, "regular": 8400}}
+{"request": {"minutes": [3000, 2400, 3000], "place": "NS", "rate": 2000}, "result": {"half": 0, "overtimeRate": 3000, "pay": 280000, "regular": 8400}}
+{"request": {"minutes": [0, 0], "place": "NS", "rate": 1775}, "result": {"half": 0, "overtimeRate": 2663, "pay": 0, "regular": 0}}
+{"request": {"minutes": [0, 0], "place": "NS", "rate": 2000}, "result": {"half": 0, "overtimeRate": 3000, "pay": 0, "regular": 0}}
+{"request": {"minutes": [2640, 2640, 2640, 2700], "place": "NS", "rate": 1775}, "result": {"half": 0, "overtimeRate": 2663, "pay": 314175, "regular": 10620}}
+{"request": {"minutes": [2640, 2640, 2640, 2700], "place": "NS", "rate": 2000}, "result": {"half": 0, "overtimeRate": 3000, "pay": 354000, "regular": 10620}}
+{"request": {"minutes": [3600, 3600, 2160, 2160], "place": "PE", "rate": 1775}, "result": {"half": 960, "overtimeRate": 2663, "pay": 355008, "regular": 10560}}
+{"request": {"minutes": [3600, 3600, 2160, 2160], "place": "PE", "rate": 2000}, "result": {"half": 960, "overtimeRate": 3000, "pay": 400000, "regular": 10560}}
+{"request": {"minutes": [3600, 3600, 2400, 2400], "place": "PE", "rate": 1775}, "result": {"half": 1440, "overtimeRate": 2663, "pay": 376312, "regular": 10560}}
+{"request": {"minutes": [3600, 3600, 2400, 2400], "place": "PE", "rate": 2000}, "result": {"half": 1440, "overtimeRate": 3000, "pay": 424000, "regular": 10560}}
+{"request": {"minutes": [2880, 2880], "place": "PE", "rate": 1775}, "result": {"half": 480, "overtimeRate": 2663, "pay": 177504, "regular": 5280}}
+{"request": {"minutes": [2880, 2880], "place": "PE", "rate": 2000}, "result": {"half": 480, "overtimeRate": 3000, "pay": 200000, "regular": 5280}}
+{"request": {"minutes": [3000, 2400, 3000], "place": "PE", "rate": 1775}, "result": {"half": 480, "overtimeRate": 2663, "pay": 255604, "regular": 7920}}
+{"request": {"minutes": [3000, 2400, 3000], "place": "PE", "rate": 2000}, "result": {"half": 480, "overtimeRate": 3000, "pay": 288000, "regular": 7920}}
+{"request": {"minutes": [0, 0], "place": "PE", "rate": 1775}, "result": {"half": 0, "overtimeRate": 2663, "pay": 0, "regular": 0}}
+{"request": {"minutes": [0, 0], "place": "PE", "rate": 2000}, "result": {"half": 0, "overtimeRate": 3000, "pay": 0, "regular": 0}}
+{"request": {"minutes": [2640, 2640, 2640, 2700], "place": "PE", "rate": 1775}, "result": {"half": 60, "overtimeRate": 2663, "pay": 315063, "regular": 10560}}
+{"request": {"minutes": [2640, 2640, 2640, 2700], "place": "PE", "rate": 2000}, "result": {"half": 60, "overtimeRate": 3000, "pay": 355000, "regular": 10560}}

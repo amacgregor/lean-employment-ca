@@ -20,12 +20,47 @@
     ]
    },
    "overtime": {
+    "averaging": null,
     "day": 480,
+    "dayOff": null,
     "double": null,
+    "groups": {
+     "ambulance": {
+      "day": 600,
+      "onMinimumWage": false,
+      "week": 3600,
+      "weeks": 1
+     },
+     "irrigation": {
+      "day": 540,
+      "onMinimumWage": false,
+      "week": 3240,
+      "weeks": 1
+     },
+     "roadConstruction": {
+      "day": 600,
+      "onMinimumWage": false,
+      "week": 2640,
+      "weeks": 1
+     },
+     "taxi": {
+      "day": 600,
+      "onMinimumWage": false,
+      "week": 3600,
+      "weeks": 1
+     },
+     "trucking": {
+      "day": 600,
+      "onMinimumWage": false,
+      "week": 3000,
+      "weeks": 1
+     }
+    },
     "holiday": 0,
     "onMinimumWage": false,
     "week": 2640
    },
+   "regularRate": [],
    "reporting": {
     "minutes": 180,
     "onMinimumWage": true
@@ -81,12 +116,21 @@
     ]
    },
    "overtime": {
+    "averaging": null,
     "day": 480,
+    "dayOff": null,
     "double": 720,
+    "groups": {},
     "holiday": null,
     "onMinimumWage": false,
     "week": 2400
    },
+   "regularRate": [
+    "weekly",
+    "monthly",
+    "yearly",
+    "period"
+   ],
    "reporting": {
     "minutes": 120,
     "onMinimumWage": false
@@ -139,12 +183,16 @@
     ]
    },
    "overtime": {
+    "averaging": null,
     "day": 480,
+    "dayOff": null,
     "double": null,
+    "groups": {},
     "holiday": 480,
     "onMinimumWage": false,
     "week": 2400
    },
+   "regularRate": [],
    "reporting": {
     "minutes": 180,
     "onMinimumWage": false
@@ -205,12 +253,21 @@
     ]
    },
    "overtime": {
+    "averaging": null,
     "day": 480,
+    "dayOff": null,
     "double": null,
+    "groups": {},
     "holiday": 480,
     "onMinimumWage": false,
     "week": 2400
    },
+   "regularRate": [
+    "weekly",
+    "biweekly",
+    "semimonthly",
+    "monthly"
+   ],
    "reporting": {
     "minutes": 180,
     "onMinimumWage": false
@@ -266,12 +323,16 @@
     ]
    },
    "overtime": {
+    "averaging": null,
     "day": null,
+    "dayOff": null,
     "double": null,
+    "groups": {},
     "holiday": 0,
     "onMinimumWage": true,
     "week": 2640
    },
+   "regularRate": [],
    "reporting": {
     "minutes": 180,
     "onMinimumWage": true
@@ -327,12 +388,16 @@
     ]
    },
    "overtime": {
+    "averaging": null,
     "day": null,
+    "dayOff": null,
     "double": null,
+    "groups": {},
     "holiday": null,
     "onMinimumWage": true,
     "week": 2400
    },
+   "regularRate": [],
    "reporting": {
     "minutes": 180,
     "onMinimumWage": true
@@ -396,12 +461,38 @@
     ]
    },
    "overtime": {
+    "averaging": [
+     2,
+     52
+    ],
     "day": null,
+    "dayOff": null,
     "double": null,
+    "groups": {
+     "construction": {
+      "day": null,
+      "onMinimumWage": false,
+      "week": 6600,
+      "weeks": 2
+     },
+     "minimumRate": {
+      "day": null,
+      "onMinimumWage": true,
+      "week": 2880,
+      "weeks": 1
+     },
+     "transport": {
+      "day": null,
+      "onMinimumWage": true,
+      "week": 5760,
+      "weeks": 2
+     }
+    },
     "holiday": null,
     "onMinimumWage": false,
     "week": 2880
    },
+   "regularRate": [],
    "reporting": {
     "minutes": 180,
     "onMinimumWage": true
@@ -457,12 +548,16 @@
     ]
    },
    "overtime": {
+    "averaging": null,
     "day": 480,
+    "dayOff": 4,
     "double": null,
+    "groups": {},
     "holiday": 480,
     "onMinimumWage": false,
     "week": 2400
    },
+   "regularRate": [],
    "reporting": {
     "minutes": 240,
     "onMinimumWage": false
@@ -510,12 +605,16 @@
     ]
    },
    "overtime": {
+    "averaging": null,
     "day": 480,
+    "dayOff": 4,
     "double": null,
+    "groups": {},
     "holiday": 480,
     "onMinimumWage": false,
     "week": 2400
    },
+   "regularRate": [],
    "reporting": {
     "minutes": 240,
     "onMinimumWage": false
@@ -568,12 +667,18 @@
     ]
    },
    "overtime": {
+    "averaging": null,
     "day": null,
+    "dayOff": null,
     "double": null,
+    "groups": {},
     "holiday": 0,
     "onMinimumWage": false,
     "week": 2640
    },
+   "regularRate": [
+    "weekly"
+   ],
    "reporting": {
     "minutes": 180,
     "onMinimumWage": false
@@ -638,12 +743,19 @@
     ]
    },
    "overtime": {
+    "averaging": [
+     2,
+     4
+    ],
     "day": null,
+    "dayOff": null,
     "double": null,
+    "groups": {},
     "holiday": null,
     "onMinimumWage": false,
     "week": 2640
    },
+   "regularRate": [],
    "reporting": {
     "minutes": 180,
     "onMinimumWage": false
@@ -692,12 +804,18 @@
     ]
    },
    "overtime": {
+    "averaging": null,
     "day": null,
+    "dayOff": null,
     "double": null,
+    "groups": {},
     "holiday": 480,
     "onMinimumWage": false,
     "week": 2400
    },
+   "regularRate": [
+    "weekly"
+   ],
    "reporting": {
     "minutes": 180,
     "onMinimumWage": false
@@ -750,12 +868,20 @@
     ]
    },
    "overtime": {
+    "averaging": null,
     "day": 480,
+    "dayOff": null,
     "double": null,
+    "groups": {},
     "holiday": 480,
     "onMinimumWage": false,
     "week": 2400
    },
+   "regularRate": [
+    "weekly",
+    "monthly",
+    "period"
+   ],
    "reporting": {
     "minutes": 180,
     "onMinimumWage": false
@@ -811,12 +937,19 @@
     ]
    },
    "overtime": {
+    "averaging": null,
     "day": 480,
+    "dayOff": 3,
     "double": null,
+    "groups": {},
     "holiday": 480,
     "onMinimumWage": false,
     "week": 2400
    },
+   "regularRate": [
+    "weekly",
+    "monthly"
+   ],
    "reporting": {
     "minutes": 120,
     "onMinimumWage": false
@@ -833,5 +966,5 @@
    ]
   }
  },
- "specVersion": "0.5.0"
+ "specVersion": "0.6.0"
 }

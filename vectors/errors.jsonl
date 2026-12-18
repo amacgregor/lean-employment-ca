@@ -16,8 +16,8 @@
 {"mode":"overtime","request":{"place":"BC","minutes":[480],"rate":20.5},"error":"rate must be a whole number"}
 {"mode":"overtime","request":{"place":"BC","minutes":[480],"rate":2000,"holidays":1},"error":"we found no rule for a holiday in the week here"}
 {"mode":"overtime","request":{"place":"NS","minutes":[480],"rate":2000,"holidays":1},"error":"we found no rule for a holiday in the week here"}
-{"mode":"overtime","request":{"place":"CA","minutes":[480],"rate":2000,"holidays":1,"holidayMinutes":300},"error":"holidayMinutes is for a holiday in Quebec or Manitoba"}
-{"mode":"overtime","request":{"place":"QC","minutes":[480],"rate":2000,"holidayMinutes":300},"error":"holidayMinutes is for a holiday in Quebec or Manitoba"}
+{"mode":"overtime","request":{"place":"CA","minutes":[480],"rate":2000,"holidays":1,"holidayMinutes":300},"error":"holidayMinutes is for Quebec, or a holiday in Manitoba"}
+{"mode":"overtime","request":{"place":"MB","minutes":[480],"rate":2000,"holidayMinutes":300},"error":"holidayMinutes is for Quebec, or a holiday in Manitoba"}
 {"mode":"overtime","request":{"place":"NB","minutes":[480],"rate":2000},"error":"overtime is on the minimum wage here: give date or minimumWage"}
 {"mode":"holiday","request":{"place":"SK","days":20},"error":"missing field wages"}
 {"mode":"holiday","request":{"place":"AB","wages":400000},"error":"missing field days"}
@@ -41,3 +41,18 @@
 {"mode":"minimum-wage","request":{"place":"NB","date":"2027-04-01"},"error":"no minimum wage on file for that date"}
 {"mode":"overtime","request":{"place":"NB","minutes":[480],"rate":2000,"date":"2027-04-01"},"error":"no minimum wage on file for that date: give minimumWage"}
 {"mode":"reporting","request":{"place":"AB","rate":2000},"error":"reporting pay is on the minimum wage here: give date or minimumWage"}
+{"mode":"overtime","request":{"place":"BC","minutes":[480],"rate":2000,"group":"taxi"},"error":"unknown group for this place"}
+{"mode":"overtime","request":{"place":"NS","minutes":[480],"rate":2000,"group":"minimumRate"},"error":"overtime is on the minimum wage here: give date or minimumWage"}
+{"mode":"overtime","request":{"place":"AB","minutes":[480],"rate":2000,"tenHourDays":true},"error":"tenHourDays is for Saskatchewan"}
+{"mode":"overtime","request":{"place":"NU","minutes":[480],"rate":2000,"dayOffMinutes":240},"error":"dayOffMinutes is for a week with a holiday"}
+{"mode":"overtime","request":{"place":"CA","minutes":[480],"rate":2000,"holidays":1,"dayOffMinutes":240},"error":"we found no rule for work on a day off in a week with a holiday here"}
+{"mode":"overtime","request":{"place":"NS","minutes":[480,480,480,480,480,480,480,480],"rate":2000},"error":"minutes has from 1 to 7 days"}
+{"mode":"averaging","request":{"place":"BC","minutes":[2400,2400],"rate":2000},"error":"we found no rule for averaging here"}
+{"mode":"averaging","request":{"place":"PE","minutes":[2400],"rate":2000},"error":"minutes has from 2 to 4 weeks"}
+{"mode":"averaging","request":{"place":"PE","minutes":[2400,2400,2400,2400,2400],"rate":2000},"error":"minutes has from 2 to 4 weeks"}
+{"mode":"averaging","request":{"place":"NS","minutes":[2400,10081],"rate":2000},"error":"a week has from 0 to 10080 minutes"}
+{"mode":"regular-rate","request":{"place":"AB","basis":"weekly","amount":100000,"minutes":2400},"error":"we found no rule for this basis here"}
+{"mode":"regular-rate","request":{"place":"ON","basis":"monthly","amount":100000,"minutes":2400},"error":"we found no rule for this basis here"}
+{"mode":"regular-rate","request":{"place":"BC","basis":"daily","amount":100000,"minutes":2400},"error":"unknown basis"}
+{"mode":"regular-rate","request":{"place":"BC","basis":"weekly","amount":100000,"minutes":0},"error":"minutes must not be 0"}
+{"mode":"regular-rate","request":{"place":"SK","basis":"period","amount":100000,"minutes":2400},"error":"the rate has limits on the minimum wage here: give date or minimumWage"}

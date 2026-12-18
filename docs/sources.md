@@ -81,6 +81,28 @@ becomes $19.75.
 * **New Brunswick and Newfoundland and Labrador, overtime.** The law sets overtime at 1.5 times the minimum
   wage. The rule never pays an hour of overtime below the employee's own rate.
 
+## Sources for the other overtime rules
+
+* **The hourly rate of a wage by the week or month.** British Columbia: section 1 of the Act, "regular wage".
+  For Manitoba it is section 1 of the Code, "regular wage rate". Saskatchewan: the saskatchewan.ca pages on overtime for
+  employees paid by the week, by the month, and by another basis than time. Yukon, Ontario and Quebec: the
+  examples in the fact sheet and the guides.
+* **Saskatchewan, a day of 10 hours.** The saskatchewan.ca page: for an employee scheduled for four days of
+  10 hours in a week.
+* **Nova Scotia, groups.** The Minimum Wage Order (General), section 10, and the guide to the Code. The order
+  for construction returned an error, so 110 hours in two weeks is from the guide.
+* **Alberta, groups.** The table on the alberta.ca page on overtime. The groups with a limit by the month
+  aren't in the rules.
+* **Work on a day off in a week with a holiday.** Nunavut's Act, section 26, and the Northwest Territories'
+  Act, section 23(3): double. Yukon's fact sheet, for section 32: the overtime rate.
+* **Averaging.** Nova Scotia's guide: a fixed cycle of weeks, with overtime over 48 hours times the weeks.
+  Prince Edward Island's Act, section 25: two to four weeks. British Columbia's section 37 needs the hours
+  that were scheduled for each day, and isn't in the rules.
+* **Nova Scotia, the overtime rate.** Section 10(1) of the order gives 1.5 times the minimum wage. Section 40(4)
+  of the Code gives 1.5 times the employee's wage, and the rule follows the Code.
+* **Quebec.** The CNESST page: premiums for a shift aren't in the rate, and the hours of vacation and of
+  holidays count as worked. The caller gives the rate without premiums, and those hours in `holidayMinutes`.
+
 ## Rounding
 
 No law that we read says how to round. Each amount is rounded once, half a cent up.

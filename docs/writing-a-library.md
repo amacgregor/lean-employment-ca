@@ -12,6 +12,8 @@ refuses every request in `errors.jsonl`.
 | `holiday` | `runHoliday` | `Employment/Holiday.lean` |
 | `vacation` | `runVacation` | `Employment/Vacation.lean` |
 | `reporting` | `runReporting` | `reporting` in `Employment/MinimumWage.lean` |
+| `averaging` | `runAveraging` | `averaging` and `averaged` in `Employment/Overtime.lean` |
+| `regular-rate` | `runRegularRate` | `Employment/RegularRate.lean` |
 
 Port the `run…` function as well as the rules. It has the defaults and the refusals, and for holidays and reporting pay
 it has part of the calculation. The comment at the top of [`Oracle.lean`](../Oracle.lean) explains the request fields.
@@ -52,6 +54,10 @@ field is absent.
 | `vacation` | Steps, each with the `years` completed, the `weeks` and the `share`. Empty means refuse |
 | `reporting.minutes` | The least time paid, for a shift of 180 minutes. `reporting` is `null` where there is no rule |
 | `reporting.onMinimumWage` | `true` where that time is paid at the minimum wage |
+| `overtime.groups` | For each job with its own limits, the `day`, the `week`, and the `weeks` that the limit covers |
+| `overtime.dayOff` | The rate for work on a day off in a week with a holiday, as halves: 4 is double. Or `null` |
+| `overtime.averaging` | The fewest and the most weeks of an averaging agreement, or `null` |
+| `regularRate` | The bases that `regular-rate` accepts |
 
 These rules are only in the Lean files:
 
@@ -123,14 +129,16 @@ double.
 | File in `vectors/` | Cases |
 |---|---|
 | `minimum-wage.jsonl` | Every place, on the days around each change of rate |
-| `overtime.jsonl` | Weeks of 1 to 7 days at three rates, and weeks with a holiday |
+| `overtime.jsonl` | Weeks of 1 to 7 days at three rates, weeks with a holiday, and the jobs with their own limits |
+| `averaging.jsonl` | Agreements of 2 to 4 weeks |
+| `regular-rate.jsonl` | Wages by each basis, in the places that have a rule |
 | `holiday.jsonl` | Holidays worked and not worked, with and without the conditions to qualify |
 | `vacation.jsonl` | 0 to 16 years of employment |
 | `reporting.jsonl` | Three rates, five lengths of work and three lengths of shift |
 | `errors.jsonl` | Requests to refuse, each with its `mode` and the oracle's `error` |
 | `rules.json` | The rules as data |
 
-A request that the oracle refuses isn't in the first five files. `vacation.jsonl` has no case for Yukon, for example.
+A request that the oracle refuses isn't in those files.
 
 For more cases, run the oracle. It reads one JSON object on each line:
 

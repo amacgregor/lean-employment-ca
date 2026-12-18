@@ -48,7 +48,33 @@ def main():
     cases.append({"place": "CA", "minutes": [600] * 3, "rate": 2000, "holidays": 2})
     cases.append({"place": "MB", "minutes": [540] * 4, "rate": 2000, "holidays": 1, "holidayMinutes": 360})
     cases.append({"place": "NB", "minutes": [600] * 5, "rate": 2000, "holidays": 1, "date": "2026-12-01"})
+    for w in weeks[:8]:
+        for g in ["ambulance", "irrigation", "trucking", "taxi", "roadConstruction"]:
+            cases.append({"place": "AB", "minutes": w, "rate": 2000, "group": g})
+        cases.append({"place": "NS", "minutes": w, "rate": 1800, "group": "minimumRate", "minimumWage": 1700})
+        cases.append({"place": "NS", "minutes": w + w, "rate": 1800, "group": "transport", "minimumWage": 1700})
+        cases.append({"place": "NS", "minutes": w + w, "rate": 1800, "group": "construction"})
+        cases.append({"place": "SK", "minutes": w, "rate": 2000, "tenHourDays": True})
+        for p in ["NU", "NT", "YT"]:
+            cases.append({"place": p, "minutes": w, "rate": 2000, "holidays": 1, "dayOffMinutes": 300})
+        cases.append({"place": "QC", "minutes": w, "rate": 2000, "holidayMinutes": 960})
+    cases.append({"place": "NS", "minutes": [720] * 5 + [0, 0] + [600] * 5, "rate": 2000, "group": "construction"})
     write("overtime", cases)
+
+    cases = []
+    for p in ["NS", "PE"]:
+        for ws in [[3600, 3600, 2160, 2160], [3600, 3600, 2400, 2400], [2880, 2880], [3000, 2400, 3000], [0, 0], [2640, 2640, 2640, 2700]]:
+            for rate in [1775, 2000]:
+                cases.append({"place": p, "minutes": ws, "rate": rate})
+    write("averaging", cases)
+
+    cases = []
+    for p in PLACES:
+        for basis in ["weekly", "biweekly", "semimonthly", "monthly", "yearly", "period"]:
+            for amount, minutes in [(95000, 2640), (75000, 2400), (100000, 2400), (250000, 2400), (250000, 2250),
+                                    (80000, 2400), (112000, 2400), (5200000, 2400), (30000, 3000), (2000000, 2400)]:
+                cases.append({"place": p, "basis": basis, "amount": amount, "minutes": minutes, "minimumWage": 1570})
+    write("regular-rate", cases)
 
     cases = []
     for p in PLACES:

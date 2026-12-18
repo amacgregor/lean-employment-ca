@@ -15,7 +15,10 @@ and weekly overtime together:
 New Brunswick and Newfoundland and Labrador set overtime at 1.5 times the minimum wage, and not the
 employee's own. An employee who earns more than that keeps their own rate.
 
-Not covered: averaging agreements, banked time, and the jobs with other limits or none.
+`groups` has the jobs with their own limits that we have read. `averaged` is for an agreement to
+average the hours of some weeks.
+
+Not covered: time off in place of overtime pay, and the jobs with no overtime.
 -/
 
 namespace Employment.Overtime
@@ -49,6 +52,40 @@ def rule : Place → Rule
   -- Quebec counts the normal hours of a holiday as worked, which is the same as a shorter week.
   | .QC => { day := none, week := 2400, holiday := some 480 }
   | .SK | .YT => { day := some 480, week := 2400, holiday := some 480 }
+
+/-- Jobs with their own limits, and the weeks that the limit covers. Nova Scotia: the Minimum Wage Order
+(General) and the guide to the Code. Alberta: the alberta.ca page on overtime. -/
+def groups : Place → List (String × Rule × Nat)
+  | .NS => [("minimumRate", { day := none, week := 2880, minimum := true }, 1),
+            ("transport", { day := none, week := 5760, minimum := true }, 2),
+            ("construction", { day := none, week := 6600 }, 2)]
+  | .AB => [("ambulance", { day := some 600, week := 3600, holiday := some 0 }, 1),
+            ("irrigation", { day := some 540, week := 3240, holiday := some 0 }, 1),
+            ("trucking", { day := some 600, week := 3000, holiday := some 0 }, 1),
+            ("taxi", { day := some 600, week := 3600, holiday := some 0 }, 1),
+            ("roadConstruction", { day := some 600, week := 2640, holiday := some 0 }, 1)]
+  | _ => []
+
+/-- Work on a day off in a week with a holiday not worked: the rate, as `num / 2`. Nunavut section 26,
+the Northwest Territories section 23(3), and Yukon section 32. -/
+def dayOff : Place → Option Int
+  | .NT | .NU => some 4
+  | .YT => some 3
+  | _ => none
+
+/-- The fewest and the most weeks of an agreement to average hours. Nova Scotia: a fixed cycle, for
+which the guide gives no longest length, so 52 is only a limit of the program. Prince Edward Island:
+section 25. -/
+def averaging : Place → Option (Nat × Nat)
+  | .NS => some (2, 52)
+  | .PE => some (2, 4)
+  | _ => none
+
+/-- The overtime of some weeks that are averaged. -/
+def averaged (week : Int) (weeks : List Int) : Int := max 0 (weeks.sum - week * weeks.length)
+
+/-- Nova Scotia's guide: 192 hours in a cycle of 4 weeks have no overtime, and 200 have 8. -/
+example : [averaged 2880 [3600, 3600, 2160, 2160], averaged 2880 [3600, 3600, 2400, 2400]] = [0, 480] := by decide
 
 def total (days : List Int) : Int := days.sum
 
