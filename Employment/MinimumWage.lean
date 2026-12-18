@@ -7,8 +7,7 @@ Only rates that we found with their dates. Other dates are refused, and not gues
 the rates with the first day of each, and the last day for which the last one is known. Most change by
 a formula on a fixed day in 2027.
 
-Newfoundland and Labrador's $16.35 is from two law firms' summaries. The rest are from governments.
-`docs/sources.md` has the source of each.
+`docs/sources.md` has the source of each rate. Some rest on law firms' summaries.
 Special rates, such as for students, aren't here.
 -/
 

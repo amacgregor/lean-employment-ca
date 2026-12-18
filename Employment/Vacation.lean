@@ -47,7 +47,7 @@ theorem monotone : places.all (fun (_, p) => (steps p).head?.all (·.years == 0)
     ((steps p).zip (steps p).tail).all fun (a, b) =>
       a.years < b.years && decide (a.weeks < b.weeks) && decide (a.num * b.den < b.num * a.den)) = true := by decide
 
-/-- Every week of vacation is paid at least 2% of the year's wages, which is more than 1/52. -/
+/-- Every week of vacation is paid at least 1/52 of the year's wages. -/
 theorem week_share : places.all (fun (_, p) => (steps p).all fun s =>
     decide (s.den * s.weeks ≤ 52 * s.num)) = true := by decide
 

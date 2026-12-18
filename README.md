@@ -1,10 +1,20 @@
-# lean-employment-ca
+# Canadian employment standards in Lean 4
 
-Canadian employment standards in Lean 4. It has the minimum wage, overtime, holiday pay, vacation pay and pay
-for reporting to work. The rules give gross pay. [lean-payroll-ca](https://github.com/amacgregor/lean-payroll-ca)
-takes gross pay and gives the deductions.
+[![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE)
+[![CI](https://github.com/amacgregor/lean-employment-ca/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/amacgregor/lean-employment-ca/actions/workflows/ci.yml)
 
-Version 0.2.0 has the Canada Labour Code, every province, and every territory:
+Calculates the minimum wage, overtime, holiday pay, vacation pay and pay for reporting to work. The rules are
+written in [Lean 4](https://lean-lang.org/), which also proves properties of them, such as that every minute
+worked is paid once.
+
+The rules give gross pay. [lean-payroll-ca](https://github.com/amacgregor/lean-payroll-ca) takes gross pay and
+gives the deductions.
+
+[`vectors/`](vectors) has the test cases for libraries in other languages.
+
+## Coverage
+
+Version 0.2.1 has the Canada Labour Code, every province, and every territory:
 
 | | Minimum wage | Overtime | Holiday pay | Vacation | Reporting pay |
 |---|---|---|---|---|---|
@@ -23,19 +33,40 @@ Version 0.2.0 has the Canada Labour Code, every province, and every territory:
 | Saskatchewan | From October 2025 | Yes | Yes | Yes | Yes |
 | Yukon | From April 2025 | Yes | Yes | Not read | Yes |
 
-## Use
+A request that the rules can't answer gets an error, never a guess: a date with no minimum wage on file, for
+example.
+
+## Quick start
+
+Install [elan](https://github.com/leanprover/elan), then run this from the project folder:
 
 ```sh
 lake build
 echo '{"place":"QC","minutes":[540,540,600,600],"rate":1775,"holidays":1}' | .lake/build/bin/oracle overtime
-# {"double":0,"half":360,"overtimeRate":2663,"pay":72778,"regular":1920}
 ```
 
-Money is in cents and time is in minutes. [`Oracle.lean`](Oracle.lean) lists the fields of each request. A request
-that the rules can't answer gets an error, never a guess: a date with no minimum wage on file, for example.
+That is a week in Quebec with one holiday and days of 9, 9, 10 and 10 hours, at $17.75 an hour. The result is:
 
-`oracle rules` prints every rate, limit and bracket as JSON, for a library that wants the data and not the
-program.
+| Field | Value | Meaning |
+|---|---:|---|
+| `regular` | 1920 | Minutes at the employee's rate |
+| `half` | 360 | Minutes at 1.5 times |
+| `double` | 0 | Minutes at double |
+| `overtimeRate` | 2663 | The rate for an hour at 1.5 times, in cents |
+| `pay` | 72778 | Pay for the week, in cents |
+
+Money is in cents and time is in minutes. The oracle reads one request on each line. The comment at the top of
+[`Oracle.lean`](Oracle.lean) has every field.
+
+| Command | Request | Result |
+|---|---|---|
+| `oracle minimum-wage` | `{"place":"ON","date":"2026-12-18"}` | `{"rate":1795}` |
+| `oracle holiday` | `{"place":"AB","wages":400000,"days":20,"rate":2500,"minutes":480}` | `{"eligible":true,"holidayPay":20000,"total":50000,"workedPay":30000}` |
+| `oracle vacation` | `{"place":"SK","years":10,"wages":2800000}` | `{"pay":215385,"share":[4,52],"weeks":4}` |
+| `oracle reporting` | `{"place":"NS","rate":2000,"minutes":60,"minimumWage":1675}` | `{"paidMinutes":60,"pay":5025}` |
+
+`oracle rules` takes no request. It prints each place's minimum wages, overtime limits, vacation steps, and
+conditions for holiday pay and reporting pay, as JSON.
 
 ## What is proved
 
@@ -43,6 +74,10 @@ program.
   (`Overtime.methods_agree`). One is "the greater of the daily and weekly totals". The other is "daily overtime,
   then weekly overtime on the first 8 hours of each day".
 * Every minute worked is paid once, as regular time, at 1.5 times or at double (`Overtime.split_total`).
+* An employee whose rate is at least the minimum wage is paid at least the minimum wage for regular time, and
+  time at 1.5 times or at double never pays less than regular time would (`Overtime.wage_floor`).
+* Holiday pay is never more than a day's wages. That holds for a twentieth of four weeks' wages
+  (`Holiday.share_le`) and for the average day (`Holiday.average_le`).
 * Minimum wages are in date order and never go down (`MinimumWage.increasing`).
 * More years of employment never give fewer weeks of vacation or a smaller share of wages (`Vacation.monotone`),
   and each week of vacation is paid at least 1/52 of the year's wages (`Vacation.week_share`).
@@ -60,7 +95,7 @@ python3 scripts/export_vectors.py   # rewrites vectors/
 python3 scripts/test_oracle.py
 ```
 
-[`vectors/`](vectors) has 3,053 requests with their results, and `errors.jsonl` has 43 requests that must be
+[`vectors/`](vectors) has 3,053 requests with their results, and `errors.jsonl` has 45 requests that must be
 refused. A library in another language passes when it gives the same answers.
 
 ## Limits
@@ -70,8 +105,20 @@ where a law and its guide disagree.
 
 The rules don't cover special minimum wages (students, tips, piece rates, live-in workers), averaging
 agreements, banked overtime, a day off in place of holiday pay, construction, trucking, or the jobs that a law
-exempts. Notice of
-termination and severance pay will come later.
+exempts. Notice of termination and severance pay will come later.
 
 The rules are for calculation. They don't say which law applies to an employer, or whether a person is an
 employee.
+
+## Documentation
+
+* [Writing a library in another language](docs/writing-a-library.md)
+* [Maintaining the rules](docs/maintaining.md)
+* [Sources](docs/sources.md)
+* [Contributing](CONTRIBUTING.md)
+
+## Licence
+
+[MIT](LICENSE).
+
+This is not an official product of any government, and it is not legal advice.

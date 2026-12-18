@@ -113,6 +113,23 @@ theorem newfoundland (holiday rate minutes : Int) :
   simp only [worked]
   omega
 
+/-- Holiday pay by share is never more than a day's wages, for an employee who earned at most `day` on
+each of at most 20 days. -/
+theorem share_le (wages day : Int) (h : wages ≤ 20 * day) : share wages false ≤ day := by
+  simp only [share, roundDiv]
+  simp
+  omega
+
+/-- Holiday pay by average is never more than the best day's wages. -/
+theorem average_le (wages days day : Int) (hd : 0 < days) (h : wages ≤ days * day) : average wages days ≤ day := by
+  have h2 : 2 * wages + days < (day + 1) * (2 * days) := by
+    have : (day + 1) * (2 * days) = 2 * (days * day) + 2 * days := by
+      rw [Int.add_mul, Int.mul_comm day, Int.mul_assoc]; omega
+    omega
+  have := Int.ediv_lt_of_lt_mul (by omega : (0 : Int) < 2 * days) h2
+  simp only [average, roundDiv]
+  omega
+
 /-- A twentieth of four weeks' wages is a fifth of an average week. -/
 theorem share_week (week : Int) : share (4 * (5 * week)) false = week := by
   simp only [share, roundDiv]

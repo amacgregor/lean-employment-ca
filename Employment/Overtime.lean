@@ -116,6 +116,27 @@ theorem split_total (p : Place) (short : Int) (days : List Int) :
   have h3 := over_antitone 480 720 (by omega) days
   cases p <;> simp [split, rule, greater] <;> omega
 
+theorem pay_mono (a b minutes : Int) (h : a ≤ b) (hm : 0 ≤ minutes) : pay a minutes ≤ pay b minutes := by
+  have : a * minutes ≤ b * minutes := Int.mul_le_mul_of_nonneg_right h hm
+  simp only [pay, roundDiv]
+  omega
+
+/-- The overtime rate is never under the employee's own rate. -/
+theorem rate_ge (r : Rule) (own minimum : Int) (h : 0 ≤ own) : own ≤ rate r own minimum := by
+  unfold rate roundDiv
+  split <;> omega
+
+/-- An employee whose rate is at least the minimum wage is paid at least the minimum wage for regular
+time, and overtime at 1.5 times or at double never pays less than regular time would. -/
+theorem wage_floor (r : Rule) (own minimum minutes : Int) (h0 : 0 ≤ minimum) (h : minimum ≤ own)
+    (hm : 0 ≤ minutes) :
+    pay minimum minutes ≤ pay own minutes ∧ pay own minutes ≤ pay (rate r own minimum) minutes ∧
+    pay own minutes ≤ pay own minutes 2 := by
+  refine ⟨pay_mono _ _ _ h hm, pay_mono _ _ _ (rate_ge r own minimum (by omega)) hm, ?_⟩
+  have : 0 ≤ own * minutes := Int.mul_nonneg (by omega) hm
+  simp only [pay, roundDiv]
+  omega
+
 /-! ## Examples from the governments' pages, in hours -/
 
 def hours (p : Place) (xs : List Int) (holidays : Int := 0) : Int × Int :=

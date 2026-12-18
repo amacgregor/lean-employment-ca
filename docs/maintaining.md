@@ -1,0 +1,92 @@
+# Maintaining the rules
+
+## Files
+
+| Path | Contents |
+|---|---|
+| `Employment/Basic.lean` | `Place`, the list `places` with each place's two letters, and the rounding: `roundDiv` and `pay` |
+| `Employment/MinimumWage.lean` | Each place's minimum wages with their dates (`row`), Nunavut's formula, and the least time paid for reporting to work (`reporting`) |
+| `Employment/Overtime.lean` | Each place's standard day and week (`rule`), the minutes at each rate (`split`), and the overtime rate (`rate`) |
+| `Employment/Holiday.lean` | How each place works out holiday pay (`method`), who qualifies (`service`, `shifts`), and pay for work on the holiday (`worked`) |
+| `Employment/Vacation.lean` | Each place's weeks of vacation and share of wages by years of employment (`steps`) |
+| `Employment.lean` | Imports the five files above |
+| `Oracle.lean` | The command-line program. Its `run…` functions read a request, apply the defaults, refuse what the rules can't answer, and write the result. Start here |
+| `scripts/export_vectors.py` | Holds the requests, runs them through the oracle, and writes `vectors/` |
+| `scripts/test_oracle.py` | Runs every case in `vectors/` again, and the figures that governments publish (`KNOWN`) |
+| `vectors/<mode>.jsonl` | Requests with their results, for other languages. Generated |
+| `vectors/rules.json` | What `oracle rules` prints. Generated |
+| `vectors/errors.jsonl` | Requests that must be refused. Written by hand |
+| `docs/sources.md` | Where each rule and rate is from, and where the sources disagree |
+| `.github/workflows/ci.yml` | The checks that run on every push to `main` and every pull request |
+
+## Add a minimum wage
+
+1. In `MinimumWage.row`, add `(yyyymmdd, some cents)` to the place's list, in date order. The date is the rate's first
+   day. `(yyyymmdd, none)` starts a period with no rate on file.
+2. Set the row's last number to the last day on which the last rate is known to apply. Later dates are refused.
+3. In `scripts/export_vectors.py`, add the day before the change and the day of the change to `dates`, if they aren't
+   there.
+4. Add a line to `KNOWN` in `scripts/test_oracle.py` for the new rate. If a date is now refused or no longer refused,
+   change `vectors/errors.jsonl` to match.
+5. Change the "Minimum wages" section of `docs/sources.md`: the source, if it isn't the law or a government page, and
+   the list of periods that are refused. Change the table in `README.md` if the period on file has changed.
+6. Run the [checks](../CONTRIBUTING.md#before-you-open-a-pull-request).
+
+The build fails if a place's dates are out of order or a rate is lower than the one before
+(`MinimumWage.increasing`).
+
+## Add a rule
+
+| Rule | Where |
+|---|---|
+| The standard day and week, double time, overtime on the minimum wage, a holiday in the week | `Overtime.rule` |
+| The method for holiday pay | `Holiday.method`, with `Holiday.share` and `Holiday.average` |
+| Commissions in holiday pay | `Holiday.commissions` |
+| Who qualifies for holiday pay | `Holiday.service` and `Holiday.shifts` |
+| Pay for work on a holiday | `Holiday.worked`, and `runHoliday` in `Oracle.lean` for an employee who doesn't qualify |
+| Weeks of vacation and the share of wages | `Vacation.steps` |
+| Reporting pay | `MinimumWage.reporting`, and `runReporting` in `Oracle.lean` for New Brunswick's exemption |
+
+1. Change the definition. Use `none`, or an empty list in `Vacation.steps`, for a rule that nobody has read, so that
+   the oracle refuses the request.
+2. If the source prints a worked figure, add it as an `example` in the same file, and to `KNOWN` in
+   `scripts/test_oracle.py`.
+3. For a new request field, read it in the mode's `run…` function in `Oracle.lean` and add its name to that function's
+   call of `check`. `check` refuses every field that isn't named there. Describe the field in the comment at the top
+   of `Oracle.lean`.
+4. If a library needs the new value as data, add it to `rulesJson` in `Oracle.lean`.
+5. Add requests that use the rule to `scripts/export_vectors.py`, and each new refusal to `vectors/errors.jsonl`.
+6. Add the source to `docs/sources.md`, with any point where the law and its guide disagree.
+7. Raise `specVersion`, then run the checks.
+
+## Add a jurisdiction
+
+1. Add the name to `Place` and to `places` in `Employment/Basic.lean`.
+2. Run `lake build`. It fails at each function that has no case for the new place: `MinimumWage.row`,
+   `MinimumWage.reporting`, `Overtime.rule`, `Holiday.method`, `Holiday.service`, `Holiday.shifts` and
+   `Vacation.steps`. Add the cases.
+3. Read `Holiday.commissions` and `Holiday.worked` too. Each has a default case, so the build doesn't stop there.
+4. Add the two letters to `PLACES` in `scripts/export_vectors.py`.
+5. Add the place to the table in `README.md` and to the table at the top of `docs/sources.md`.
+6. Raise the second number of `specVersion`, then run the checks.
+
+The theorems `MinimumWage.increasing`, `Overtime.split_total`, `Vacation.monotone` and `Vacation.week_share` cover
+every place in `places`, so the build checks the new one.
+
+## Versions
+
+`specVersion` in `Oracle.lean` covers the test cases, `rules.json` and the fields. Raise:
+
+* the first number, when a library must change its code, or when the same request gives a different result
+* the second, for a new jurisdiction, field or kind of case, or a minimum wage for dates that were refused
+* the third, for anything else
+
+Change the version in `README.md` too. Run the exporter, which copies the version into `vectors/rules.json`. Commit,
+and tag the commit with the same version, such as `v0.2.1`.
+
+## What CI checks
+
+* No file in `Employment/`, and not `Oracle.lean`, has the word `sorry` or `native_decide`.
+* `lake build Employment oracle` passes. That checks every theorem and every `example`.
+* `scripts/export_vectors.py` changes no file.
+* `scripts/test_oracle.py` passes.

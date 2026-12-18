@@ -12,7 +12,7 @@ def run(mode, requests):
     return [json.loads(line) for line in out.splitlines()]
 
 
-# Figures printed on the governments' pages. docs/sources.md has where each is from.
+# Figures printed on the governments' pages and fact sheets that docs/sources.md lists.
 KNOWN = [
     ("overtime", {"place": "QC", "minutes": [540] * 5, "rate": 2000}, {"pay": 95000}),
     ("overtime", {"place": "QC", "minutes": [480] * 6, "rate": 2800}, {"pay": 145600}),

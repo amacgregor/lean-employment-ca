@@ -41,3 +41,5 @@
 {"mode":"vacation","request":{"place":"YT","years":3,"wages":100},"error":"we haven't read the vacation rule here"}
 {"mode":"overtime","request":{"place":"PE","minutes":[480],"rate":2000,"holidays":1},"error":"we found no rule for a holiday in the week here"}
 {"mode":"minimum-wage","request":{"place":"PE","date":"2027-10-01"},"error":"no minimum wage on file for that date"}
+{"mode":"minimum-wage","request":{"place":"BC","date":"2026-02-29"},"error":"date must be like 2026-12-18"}
+{"mode":"minimum-wage","request":{"place":"BC","date":"2026-04-31"},"error":"date must be like 2026-12-18"}

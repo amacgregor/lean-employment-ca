@@ -13,23 +13,26 @@ a province or territory. A request that can't be answered gives `{"error": "..."
   `holidays`: how many holidays the week has. Leave out the time worked on them. In Quebec,
   `holidayMinutes` is the normal working time of those days, if not 8 hours each. `date` or
   `minimumWage`: needed in New Brunswick and Newfoundland and Labrador. Gives the minutes that are
-  `regular`, `half` (at 1.5 times) and `double`, the `overtimeRate`, and `pay`.
+  `regular`, `half` (at 1.5 times) and `double`, the `overtimeRate`, and `pay`. `underMinimum` is
+  `true` if `rate` is under the minimum wage.
 * `holiday`: one holiday. `wages` and `days`: the wages in the period before it, without overtime, and
   the days worked in it. In Ontario, add the vacation pay that is payable for the period. `normal`: a normal day's pay, for an employee whose hours don't vary.
-  `commission`: `true` for the rule for commissions. `service`: what the place counts to qualify.
+  `commission`: `true` for the rule for commissions. `service`: what the place counts to qualify. Left out, the employee has enough.
   `absent`: `true` for an absence without reason on the working day before or after. `regularDay`:
   `false` in Alberta if the holiday isn't a day that the employee normally works. `minutes` and `rate`:
   time worked on the holiday. Gives `eligible`, `holidayPay`, `workedPay` and `total`.
 * `vacation`: `years` of employment completed, and `wages` of the year. Gives `weeks`, `share` as two
   numbers, and `pay`.
-* `reporting`: an employee who reports to work. `rate`, `minutes` worked, `scheduled` minutes, and
-  `date` or `minimumWage` where the minimum wage is used. Gives `paidMinutes` and `pay`.
-* `rules`: prints every rule and rate as JSON.
+* `reporting`: an employee who reports to work. `rate`, `minutes` worked, `scheduled` minutes (180 if left out),
+  and `date` or `minimumWage` where the minimum wage is used. Gives `paidMinutes` and `pay`.
+* `rules`: prints the rates, limits and brackets as JSON.
+
+`minimumWage` is used before `date` if a request has both.
 -/
 
 open Lean Employment
 
-def specVersion : String := "0.2.0"
+def specVersion : String := "0.2.1"
 
 def opt (j : Json) (k : String) : Option Int := (j.getObjVal? k).toOption.bind (·.getInt?.toOption)
 def has (j : Json) (k : String) : Bool := (j.getObjVal? k).isOk
@@ -56,6 +59,11 @@ def flag (j : Json) (k : String) (dflt : Bool) : Except String Bool :=
   | .ok (.bool b) => pure b
   | .ok _ => throw s!"{k} must be true or false"
 
+/-- The days in a month. -/
+def daysIn (y m : Nat) : Nat :=
+  if m == 2 then (if (y % 4 == 0 && y % 100 != 0) || y % 400 == 0 then 29 else 28)
+  else if m == 4 || m == 6 || m == 9 || m == 11 then 30 else 31
+
 def readDate (j : Json) : Except String (Option Nat) :=
   match j.getObjVal? "date" with
   | .error _ => pure none
@@ -65,7 +73,7 @@ def readDate (j : Json) : Except String (Option Nat) :=
     | [ys, ms, ds] =>
       match ys.toNat?, ms.toNat?, ds.toNat? with
       | some y, some m, some d =>
-        if ys.length == 4 && ms.length == 2 && ds.length == 2 && 1 ≤ m && m ≤ 12 && 1 ≤ d && d ≤ 31
+        if ys.length == 4 && ms.length == 2 && ds.length == 2 && 1 ≤ m && m ≤ 12 && 1 ≤ d && d ≤ daysIn y m
         then pure (some (y * 10000 + m * 100 + d)) else throw "date must be like 2026-12-18"
       | _, _, _ => throw "date must be like 2026-12-18"
     | _ => throw "date must be like 2026-12-18"

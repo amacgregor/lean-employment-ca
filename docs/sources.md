@@ -5,7 +5,7 @@ rule follows the law and the difference is listed below.
 
 | Place | Law | Read from |
 |---|---|---|
-| Canada Labour Code | Part III | canada.ca: federal labour standards pages on pay, hours of work, and vacations and holidays |
+| Canada Labour Code | Part III, and the Canada Labour Standards Regulations | The Code, current to November 29, 2026, the Regulations, and the canada.ca pages on pay, hours of work, and vacations and holidays |
 | Alberta | Employment Standards Code | alberta.ca: employment standards pages |
 | British Columbia | Employment Standards Act and Regulation | bclaws.gov.bc.ca, current to December 15, 2026 |
 | Manitoba | The Employment Standards Code | web2.gov.mb.ca, current to December 15, 2026, and gov.mb.ca fact sheets |
@@ -57,6 +57,9 @@ becomes $19.75.
   which rounds to $1,615.38. The rule gives $1,615.38. The page may round each week's pay up.
 * **Nunavut, vacation.** Three weeks are for "the years of employment following the first five", so the rule
   starts them when the sixth year is complete.
+* **Canada Labour Code, overtime.** The Code pays overtime for hours over 8 in a day or 40 in a week. The
+  canada.ca page says to take the greater of the daily and weekly totals. `Overtime.methods_agree` proves that
+  this counts each hour once.
 * **Manitoba, overtime.** The Code counts time over 8 hours in a day and over 40 in a week, each minute once.
   The fact sheet's examples match the greater of the two totals, which `Overtime.methods_agree` proves is the
   same.
