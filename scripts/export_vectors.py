@@ -4,7 +4,7 @@ import itertools, json, pathlib, subprocess
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 ORACLE = ROOT / ".lake/build/bin/oracle"
-PLACES = ["CA", "AB", "BC", "MB", "NB", "NL", "NS", "NU", "QC", "SK"]
+PLACES = ["CA", "AB", "BC", "MB", "NB", "NL", "NS", "NT", "NU", "ON", "PE", "QC", "SK", "YT"]
 
 
 def run(mode, requests):

@@ -1,20 +1,19 @@
 /-!
 # Units and jurisdictions
 
-Money is in cents and time in minutes, as integers. Ontario, Prince Edward Island, Yukon and the
-Northwest Territories are not here yet: we haven't read their rules.
+Money is in cents and time in minutes, as integers.
 -/
 
 namespace Employment
 
 inductive Place where
-  | CA | AB | BC | MB | NB | NL | NS | NU | QC | SK
+  | CA | AB | BC | MB | NB | NL | NS | NT | NU | ON | PE | QC | SK | YT
   deriving DecidableEq, Repr
 
 /-- `CA` is the Canada Labour Code, for employers that are federally regulated. -/
 def places : List (String × Place) :=
   [("CA", .CA), ("AB", .AB), ("BC", .BC), ("MB", .MB), ("NB", .NB), ("NL", .NL), ("NS", .NS),
-   ("NU", .NU), ("QC", .QC), ("SK", .SK)]
+   ("NT", .NT), ("NU", .NU), ("ON", .ON), ("PE", .PE), ("QC", .QC), ("SK", .SK), ("YT", .YT)]
 
 /-- `n / d`, rounded half up. -/
 def roundDiv (n d : Int) : Int := (2 * n + d) / (2 * d)

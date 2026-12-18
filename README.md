@@ -4,7 +4,7 @@ Canadian employment standards in Lean 4. It has the minimum wage, overtime, holi
 for reporting to work. The rules give gross pay. [lean-payroll-ca](https://github.com/amacgregor/lean-payroll-ca)
 takes gross pay and gives the deductions.
 
-Version 0.1.0 has the Canada Labour Code and nine provinces and territories:
+Version 0.2.0 has the Canada Labour Code, every province, and every territory:
 
 | | Minimum wage | Overtime | Holiday pay | Vacation | Reporting pay |
 |---|---|---|---|---|---|
@@ -15,12 +15,13 @@ Version 0.1.0 has the Canada Labour Code and nine provinces and territories:
 | New Brunswick | From April 2026 | Yes | Yes | Yes | Yes |
 | Newfoundland and Labrador | To March 2024, and from April 2026 | Yes | Yes | Yes | No rule found |
 | Nova Scotia | From October 2025 | Yes | Yes | Yes | Yes |
+| Northwest Territories | From September 2025 | Yes | Yes | Yes | Yes |
 | Nunavut | From 2024 to August 2026 | Yes | Yes | Yes | Yes |
+| Ontario | From 2024 | Yes | Yes | Yes | Yes |
+| Prince Edward Island | From 2024 | Yes | Yes | Yes | Yes |
 | Quebec | From May 2025 | Yes | Yes | Yes | Yes |
 | Saskatchewan | From October 2025 | Yes | Yes | Yes | Yes |
-
-Ontario, Prince Edward Island, Yukon and the Northwest Territories are missing. Their governments' sites refuse
-automated readers, and we haven't read their rules yet.
+| Yukon | From April 2025 | Yes | Yes | Not read | Yes |
 
 ## Use
 
@@ -59,7 +60,7 @@ python3 scripts/export_vectors.py   # rewrites vectors/
 python3 scripts/test_oracle.py
 ```
 
-[`vectors/`](vectors) has 2,217 requests with their results, and `errors.jsonl` has 40 requests that must be
+[`vectors/`](vectors) has 3,053 requests with their results, and `errors.jsonl` has 43 requests that must be
 refused. A library in another language passes when it gives the same answers.
 
 ## Limits

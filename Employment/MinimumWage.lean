@@ -8,6 +8,7 @@ the rates with the first day of each, and the last day for which the last one is
 a formula on a fixed day in 2027.
 
 Newfoundland and Labrador's $16.35 is from two law firms' summaries. The rest are from governments.
+`docs/sources.md` has the source of each.
 Special rates, such as for students, aren't here.
 -/
 
@@ -27,9 +28,14 @@ def row : Place → Row
   | .NB => ⟨[(20260401, some 1590)], 20270331⟩
   | .NL => ⟨[(20240101, some 1500), (20240401, none), (20260401, some 1635)], 20270331⟩
   | .NS => ⟨[(20251001, some 1650), (20260401, some 1675), (20261001, some 1700)], 20270331⟩
+  | .NT => ⟨[(20250901, some 1695), (20260901, some 1720)], 20270831⟩
   | .NU => ⟨[(20240101, some 1900), (20250901, some 1975)], 20260831⟩
+  | .ON => ⟨[(20240101, some 1655), (20241001, some 1720), (20251001, some 1760), (20261001, some 1795)], 20270930⟩
+  | .PE => ⟨[(20240101, some 1500), (20240401, some 1540), (20241001, some 1600), (20251001, some 1650),
+      (20260401, some 1700), (20261001, some 1730), (20270401, some 1760)], 20270930⟩
   | .QC => ⟨[(20250501, some 1610), (20260501, some 1660)], 20270430⟩
   | .SK => ⟨[(20251001, some 1535), (20261001, some 1570)], 20270930⟩
+  | .YT => ⟨[(20250401, some 1794), (20260401, some 1851)], 20270331⟩
 
 def rate (p : Place) (date : Nat) : Option Int :=
   if (row p).last < date then none
@@ -53,11 +59,12 @@ theorem increasing : places.all (fun (_, p) =>
 minimum wage and not the employee's own. `scheduled` is the length of the shift. We found no rule for
 Alberta or Newfoundland and Labrador. -/
 def reporting : Place → Int → Option (Int × Bool)
-  | .CA, _ | .QC, _ | .SK, _ => some (180, false)
+  | .CA, _ | .PE, _ | .QC, _ | .SK, _ => some (180, false)
   | .BC, s => some (if 480 < s then 240 else 120, false)
-  | .MB, s => some (min s 180, false)
+  | .MB, s | .ON, s => some (min s 180, false)
+  | .YT, _ => some (120, false)
   | .NB, _ | .NS, _ => some (180, true)
-  | .NU, _ => some (240, false)
+  | .NT, _ | .NU, _ => some (240, false)
   | .AB, _ | .NL, _ => none
 
 end Employment.MinimumWage

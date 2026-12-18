@@ -5,8 +5,8 @@ import Employment
 # The command-line program
 
 `oracle MODE` reads one JSON request on each line and writes one result. Money is in cents and time
-in minutes. Every request has `place`: `CA` (the Canada Labour Code), `AB`, `BC`, `MB`, `NB`, `NL`,
-`NS`, `NU`, `QC` or `SK`. A request that can't be answered gives `{"error": "..."}`.
+in minutes. Every request has `place`: `CA` (the Canada Labour Code), or the two letters of
+a province or territory. A request that can't be answered gives `{"error": "..."}`.
 
 * `minimum-wage`: `date`, as `"2026-12-18"`. Gives `rate`.
 * `overtime`: one week. `minutes` worked on each day, in order, and `rate`, the hourly wage.
@@ -15,7 +15,7 @@ in minutes. Every request has `place`: `CA` (the Canada Labour Code), `AB`, `BC`
   `minimumWage`: needed in New Brunswick and Newfoundland and Labrador. Gives the minutes that are
   `regular`, `half` (at 1.5 times) and `double`, the `overtimeRate`, and `pay`.
 * `holiday`: one holiday. `wages` and `days`: the wages in the period before it, without overtime, and
-  the days worked in it. `normal`: a normal day's pay, for an employee whose hours don't vary.
+  the days worked in it. In Ontario, add the vacation pay that is payable for the period. `normal`: a normal day's pay, for an employee whose hours don't vary.
   `commission`: `true` for the rule for commissions. `service`: what the place counts to qualify.
   `absent`: `true` for an absence without reason on the working day before or after. `regularDay`:
   `false` in Alberta if the holiday isn't a day that the employee normally works. `minutes` and `rate`:
@@ -29,7 +29,7 @@ in minutes. Every request has `place`: `CA` (the Canada Labour Code), `AB`, `BC`
 
 open Lean Employment
 
-def specVersion : String := "0.1.0"
+def specVersion : String := "0.2.0"
 
 def opt (j : Json) (k : String) : Option Int := (j.getObjVal? k).toOption.bind (·.getInt?.toOption)
 def has (j : Json) (k : String) : Bool := (j.getObjVal? k).isOk
@@ -120,7 +120,7 @@ def runHoliday (j : Json) : Except String Json := do
     | some (n, _), some s => decide (n ≤ s)
     | _, _ => true
   let eligible := enough && !(Holiday.shifts p && absent)
-  let share : Except String Int := do pure (Holiday.share (← need j "wages") commission)
+  let share : Except String Int := do pure (Holiday.share (← need j "wages") commission (p == .YT))
   let average : Except String Int := do
     let d ← need j "days"
     if d == 0 then throw "days must not be 0"
@@ -139,6 +139,7 @@ def runHoliday (j : Json) : Except String Json := do
     let rate ← need j "rate"
     if eligible then pure (Holiday.worked p holiday rate minutes)
     else if p == .BC then pure ⟨0, pay rate minutes⟩
+    else if p == .ON then pure ⟨0, pay rate minutes 3 2⟩
     else throw "we found no rule for work on a holiday by an employee who doesn't qualify"
   pure (Json.mkObj [("eligible", toJson eligible), ("holidayPay", toJson w.holiday), ("workedPay", toJson w.worked),
     ("total", toJson (w.holiday + w.worked))])
@@ -146,6 +147,7 @@ def runHoliday (j : Json) : Except String Json := do
 def runVacation (j : Json) : Except String Json := do
   let p ← check j ["years", "wages"] []
   let years ← need j "years"
+  if (Vacation.steps p).isEmpty then throw "we haven't read the vacation rule here"
   let s := Vacation.step p years.toNat
   pure (Json.mkObj [("weeks", toJson s.weeks), ("share", toJson [s.num, s.den]),
     ("pay", toJson (Vacation.pay p years.toNat (← need j "wages")))])

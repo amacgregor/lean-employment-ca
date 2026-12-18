@@ -39,10 +39,14 @@ def rule : Place → Rule
   | .NB => { day := none, week := 2640, minimum := true }
   | .NL => { day := none, week := 2400, minimum := true }
   | .NS => { day := none, week := 2880 }
+  | .NT => { day := some 480, week := 2400 }
   | .NU => { day := some 480, week := 2400, holiday := some 480 }
+  -- Ontario doesn't count the hours of a holiday that are paid at 1.5 times.
+  | .ON => { day := none, week := 2640, holiday := some 0 }
+  | .PE => { day := none, week := 2640 }
   -- Quebec counts the normal hours of a holiday as worked, which is the same as a shorter week.
   | .QC => { day := none, week := 2400, holiday := some 480 }
-  | .SK => { day := some 480, week := 2400, holiday := some 480 }
+  | .SK | .YT => { day := some 480, week := 2400, holiday := some 480 }
 
 def total (days : List Int) : Int := days.sum
 
@@ -132,6 +136,9 @@ example : [hours .SK [4, 8, 10, 8, 8, 8], hours .SK [8, 8, 8, 8, 8, 8]] = [(6, 0
 /-- Quebec: 45 hours, 48 hours, and 38 hours in a week with a holiday. -/
 example : [hours .QC [9, 9, 9, 9, 9], hours .QC [8, 8, 8, 8, 8, 8], hours .QC [9, 9, 10, 10] 1] =
     [(5, 0), (8, 0), (6, 0)] := by decide
+/-- Ontario: Ravi's 53 hours. Yukon: a day of 10 hours, and 36 hours in a week with a holiday. -/
+example : [hours .ON [8, 12, 9, 8, 8, 8], hours .YT [8, 8, 8, 10, 6], hours .YT [8, 8, 4, 8, 8] 1] =
+    [(9, 0), (2, 0), (4, 0)] := by decide
 /-- New Brunswick's overtime rate from April 2026, and Nova Scotia's for $20 an hour. -/
 example : (rate (rule .NB) 1590 1590, rate (rule .NS) 2000 1700) = (2385, 3000) := by decide
 

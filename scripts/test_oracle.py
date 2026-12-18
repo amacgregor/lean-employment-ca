@@ -40,6 +40,20 @@ KNOWN = [
     ("reporting", {"place": "SK", "rate": 1570, "minutes": 60}, {"pay": 4710}),
     ("reporting", {"place": "SK", "rate": 2000, "minutes": 60}, {"pay": 6000}),
     ("minimum-wage", {"place": "NU", "date": "2025-12-31"}, {"rate": 1975}),
+    ("overtime", {"place": "ON", "minutes": [480, 720, 540, 480, 480, 480], "rate": 2500}, {"pay": 143750}),
+    ("overtime", {"place": "YT", "minutes": [480, 480, 240, 480, 480], "rate": 2000, "holidays": 1}, {"regular": 1920, "half": 240, "pay": 76000}),
+    ("holiday", {"place": "ON", "wages": 149760}, {"holidayPay": 7488}),
+    ("holiday", {"place": "ON", "wages": 320000, "rate": 2000, "minutes": 480}, {"total": 40000}),
+    ("holiday", {"place": "YT", "wages": 106000}, {"holidayPay": 10600}),
+    ("holiday", {"place": "YT", "normal": 16000, "rate": 2000, "minutes": 480}, {"total": 40000}),
+    ("vacation", {"place": "ON", "years": 5, "wages": 1600000}, {"pay": 96000}),
+    ("reporting", {"place": "ON", "rate": 1795, "minutes": 120}, {"pay": 5385}),
+    ("minimum-wage", {"place": "ON", "date": "2026-12-18"}, {"rate": 1795}),
+    ("minimum-wage", {"place": "YT", "date": "2026-03-31"}, {"rate": 1794}),
+    ("minimum-wage", {"place": "NT", "date": "2026-12-18"}, {"rate": 1720}),
+    ("minimum-wage", {"place": "PE", "date": "2025-09-30"}, {"rate": 1600}),
+    ("minimum-wage", {"place": "PE", "date": "2025-10-01"}, {"rate": 1650}),
+    ("minimum-wage", {"place": "PE", "date": "2024-04-01"}, {"rate": 1540}),
 ]
 
 
