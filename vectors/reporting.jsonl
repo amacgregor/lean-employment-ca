@@ -1,0 +1,360 @@
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "CA", "rate": 1570}, "result": {"paidMinutes": 180, "pay": 4710}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "CA", "rate": 1570, "scheduled": 120}, "result": {"paidMinutes": 180, "pay": 4710}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "CA", "rate": 1570, "scheduled": 600}, "result": {"paidMinutes": 180, "pay": 4710}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "CA", "rate": 1570}, "result": {"paidMinutes": 180, "pay": 4710}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "CA", "rate": 1570, "scheduled": 120}, "result": {"paidMinutes": 180, "pay": 4710}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "CA", "rate": 1570, "scheduled": 600}, "result": {"paidMinutes": 180, "pay": 4710}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "CA", "rate": 1570}, "result": {"paidMinutes": 180, "pay": 4710}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "CA", "rate": 1570, "scheduled": 120}, "result": {"paidMinutes": 180, "pay": 4710}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "CA", "rate": 1570, "scheduled": 600}, "result": {"paidMinutes": 180, "pay": 4710}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "CA", "rate": 1570}, "result": {"paidMinutes": 200, "pay": 5233}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "CA", "rate": 1570, "scheduled": 120}, "result": {"paidMinutes": 200, "pay": 5233}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "CA", "rate": 1570, "scheduled": 600}, "result": {"paidMinutes": 200, "pay": 5233}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "CA", "rate": 1570}, "result": {"paidMinutes": 300, "pay": 7850}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "CA", "rate": 1570, "scheduled": 120}, "result": {"paidMinutes": 300, "pay": 7850}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "CA", "rate": 1570, "scheduled": 600}, "result": {"paidMinutes": 300, "pay": 7850}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "CA", "rate": 2000}, "result": {"paidMinutes": 180, "pay": 6000}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "CA", "rate": 2000, "scheduled": 120}, "result": {"paidMinutes": 180, "pay": 6000}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "CA", "rate": 2000, "scheduled": 600}, "result": {"paidMinutes": 180, "pay": 6000}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "CA", "rate": 2000}, "result": {"paidMinutes": 180, "pay": 6000}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "CA", "rate": 2000, "scheduled": 120}, "result": {"paidMinutes": 180, "pay": 6000}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "CA", "rate": 2000, "scheduled": 600}, "result": {"paidMinutes": 180, "pay": 6000}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "CA", "rate": 2000}, "result": {"paidMinutes": 180, "pay": 6000}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "CA", "rate": 2000, "scheduled": 120}, "result": {"paidMinutes": 180, "pay": 6000}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "CA", "rate": 2000, "scheduled": 600}, "result": {"paidMinutes": 180, "pay": 6000}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "CA", "rate": 2000}, "result": {"paidMinutes": 200, "pay": 6667}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "CA", "rate": 2000, "scheduled": 120}, "result": {"paidMinutes": 200, "pay": 6667}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "CA", "rate": 2000, "scheduled": 600}, "result": {"paidMinutes": 200, "pay": 6667}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "CA", "rate": 2000}, "result": {"paidMinutes": 300, "pay": 10000}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "CA", "rate": 2000, "scheduled": 120}, "result": {"paidMinutes": 300, "pay": 10000}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "CA", "rate": 2000, "scheduled": 600}, "result": {"paidMinutes": 300, "pay": 10000}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "CA", "rate": 4000}, "result": {"paidMinutes": 180, "pay": 12000}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "CA", "rate": 4000, "scheduled": 120}, "result": {"paidMinutes": 180, "pay": 12000}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "CA", "rate": 4000, "scheduled": 600}, "result": {"paidMinutes": 180, "pay": 12000}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "CA", "rate": 4000}, "result": {"paidMinutes": 180, "pay": 12000}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "CA", "rate": 4000, "scheduled": 120}, "result": {"paidMinutes": 180, "pay": 12000}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "CA", "rate": 4000, "scheduled": 600}, "result": {"paidMinutes": 180, "pay": 12000}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "CA", "rate": 4000}, "result": {"paidMinutes": 180, "pay": 12000}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "CA", "rate": 4000, "scheduled": 120}, "result": {"paidMinutes": 180, "pay": 12000}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "CA", "rate": 4000, "scheduled": 600}, "result": {"paidMinutes": 180, "pay": 12000}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "CA", "rate": 4000}, "result": {"paidMinutes": 200, "pay": 13333}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "CA", "rate": 4000, "scheduled": 120}, "result": {"paidMinutes": 200, "pay": 13333}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "CA", "rate": 4000, "scheduled": 600}, "result": {"paidMinutes": 200, "pay": 13333}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "CA", "rate": 4000}, "result": {"paidMinutes": 300, "pay": 20000}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "CA", "rate": 4000, "scheduled": 120}, "result": {"paidMinutes": 300, "pay": 20000}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "CA", "rate": 4000, "scheduled": 600}, "result": {"paidMinutes": 300, "pay": 20000}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "BC", "rate": 1570}, "result": {"paidMinutes": 120, "pay": 3140}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "BC", "rate": 1570, "scheduled": 120}, "result": {"paidMinutes": 120, "pay": 3140}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "BC", "rate": 1570, "scheduled": 600}, "result": {"paidMinutes": 240, "pay": 6280}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "BC", "rate": 1570}, "result": {"paidMinutes": 120, "pay": 3140}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "BC", "rate": 1570, "scheduled": 120}, "result": {"paidMinutes": 120, "pay": 3140}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "BC", "rate": 1570, "scheduled": 600}, "result": {"paidMinutes": 240, "pay": 6280}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "BC", "rate": 1570}, "result": {"paidMinutes": 120, "pay": 3140}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "BC", "rate": 1570, "scheduled": 120}, "result": {"paidMinutes": 120, "pay": 3140}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "BC", "rate": 1570, "scheduled": 600}, "result": {"paidMinutes": 240, "pay": 6280}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "BC", "rate": 1570}, "result": {"paidMinutes": 200, "pay": 5233}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "BC", "rate": 1570, "scheduled": 120}, "result": {"paidMinutes": 200, "pay": 5233}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "BC", "rate": 1570, "scheduled": 600}, "result": {"paidMinutes": 240, "pay": 6280}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "BC", "rate": 1570}, "result": {"paidMinutes": 300, "pay": 7850}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "BC", "rate": 1570, "scheduled": 120}, "result": {"paidMinutes": 300, "pay": 7850}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "BC", "rate": 1570, "scheduled": 600}, "result": {"paidMinutes": 300, "pay": 7850}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "BC", "rate": 2000}, "result": {"paidMinutes": 120, "pay": 4000}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "BC", "rate": 2000, "scheduled": 120}, "result": {"paidMinutes": 120, "pay": 4000}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "BC", "rate": 2000, "scheduled": 600}, "result": {"paidMinutes": 240, "pay": 8000}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "BC", "rate": 2000}, "result": {"paidMinutes": 120, "pay": 4000}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "BC", "rate": 2000, "scheduled": 120}, "result": {"paidMinutes": 120, "pay": 4000}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "BC", "rate": 2000, "scheduled": 600}, "result": {"paidMinutes": 240, "pay": 8000}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "BC", "rate": 2000}, "result": {"paidMinutes": 120, "pay": 4000}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "BC", "rate": 2000, "scheduled": 120}, "result": {"paidMinutes": 120, "pay": 4000}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "BC", "rate": 2000, "scheduled": 600}, "result": {"paidMinutes": 240, "pay": 8000}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "BC", "rate": 2000}, "result": {"paidMinutes": 200, "pay": 6667}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "BC", "rate": 2000, "scheduled": 120}, "result": {"paidMinutes": 200, "pay": 6667}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "BC", "rate": 2000, "scheduled": 600}, "result": {"paidMinutes": 240, "pay": 8000}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "BC", "rate": 2000}, "result": {"paidMinutes": 300, "pay": 10000}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "BC", "rate": 2000, "scheduled": 120}, "result": {"paidMinutes": 300, "pay": 10000}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "BC", "rate": 2000, "scheduled": 600}, "result": {"paidMinutes": 300, "pay": 10000}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "BC", "rate": 4000}, "result": {"paidMinutes": 120, "pay": 8000}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "BC", "rate": 4000, "scheduled": 120}, "result": {"paidMinutes": 120, "pay": 8000}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "BC", "rate": 4000, "scheduled": 600}, "result": {"paidMinutes": 240, "pay": 16000}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "BC", "rate": 4000}, "result": {"paidMinutes": 120, "pay": 8000}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "BC", "rate": 4000, "scheduled": 120}, "result": {"paidMinutes": 120, "pay": 8000}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "BC", "rate": 4000, "scheduled": 600}, "result": {"paidMinutes": 240, "pay": 16000}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "BC", "rate": 4000}, "result": {"paidMinutes": 120, "pay": 8000}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "BC", "rate": 4000, "scheduled": 120}, "result": {"paidMinutes": 120, "pay": 8000}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "BC", "rate": 4000, "scheduled": 600}, "result": {"paidMinutes": 240, "pay": 16000}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "BC", "rate": 4000}, "result": {"paidMinutes": 200, "pay": 13333}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "BC", "rate": 4000, "scheduled": 120}, "result": {"paidMinutes": 200, "pay": 13333}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "BC", "rate": 4000, "scheduled": 600}, "result": {"paidMinutes": 240, "pay": 16000}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "BC", "rate": 4000}, "result": {"paidMinutes": 300, "pay": 20000}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "BC", "rate": 4000, "scheduled": 120}, "result": {"paidMinutes": 300, "pay": 20000}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "BC", "rate": 4000, "scheduled": 600}, "result": {"paidMinutes": 300, "pay": 20000}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "MB", "rate": 1570}, "result": {"paidMinutes": 180, "pay": 4710}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "MB", "rate": 1570, "scheduled": 120}, "result": {"paidMinutes": 120, "pay": 3140}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "MB", "rate": 1570, "scheduled": 600}, "result": {"paidMinutes": 180, "pay": 4710}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "MB", "rate": 1570}, "result": {"paidMinutes": 180, "pay": 4710}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "MB", "rate": 1570, "scheduled": 120}, "result": {"paidMinutes": 120, "pay": 3140}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "MB", "rate": 1570, "scheduled": 600}, "result": {"paidMinutes": 180, "pay": 4710}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "MB", "rate": 1570}, "result": {"paidMinutes": 180, "pay": 4710}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "MB", "rate": 1570, "scheduled": 120}, "result": {"paidMinutes": 120, "pay": 3140}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "MB", "rate": 1570, "scheduled": 600}, "result": {"paidMinutes": 180, "pay": 4710}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "MB", "rate": 1570}, "result": {"paidMinutes": 200, "pay": 5233}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "MB", "rate": 1570, "scheduled": 120}, "result": {"paidMinutes": 200, "pay": 5233}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "MB", "rate": 1570, "scheduled": 600}, "result": {"paidMinutes": 200, "pay": 5233}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "MB", "rate": 1570}, "result": {"paidMinutes": 300, "pay": 7850}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "MB", "rate": 1570, "scheduled": 120}, "result": {"paidMinutes": 300, "pay": 7850}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "MB", "rate": 1570, "scheduled": 600}, "result": {"paidMinutes": 300, "pay": 7850}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "MB", "rate": 2000}, "result": {"paidMinutes": 180, "pay": 6000}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "MB", "rate": 2000, "scheduled": 120}, "result": {"paidMinutes": 120, "pay": 4000}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "MB", "rate": 2000, "scheduled": 600}, "result": {"paidMinutes": 180, "pay": 6000}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "MB", "rate": 2000}, "result": {"paidMinutes": 180, "pay": 6000}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "MB", "rate": 2000, "scheduled": 120}, "result": {"paidMinutes": 120, "pay": 4000}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "MB", "rate": 2000, "scheduled": 600}, "result": {"paidMinutes": 180, "pay": 6000}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "MB", "rate": 2000}, "result": {"paidMinutes": 180, "pay": 6000}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "MB", "rate": 2000, "scheduled": 120}, "result": {"paidMinutes": 120, "pay": 4000}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "MB", "rate": 2000, "scheduled": 600}, "result": {"paidMinutes": 180, "pay": 6000}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "MB", "rate": 2000}, "result": {"paidMinutes": 200, "pay": 6667}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "MB", "rate": 2000, "scheduled": 120}, "result": {"paidMinutes": 200, "pay": 6667}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "MB", "rate": 2000, "scheduled": 600}, "result": {"paidMinutes": 200, "pay": 6667}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "MB", "rate": 2000}, "result": {"paidMinutes": 300, "pay": 10000}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "MB", "rate": 2000, "scheduled": 120}, "result": {"paidMinutes": 300, "pay": 10000}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "MB", "rate": 2000, "scheduled": 600}, "result": {"paidMinutes": 300, "pay": 10000}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "MB", "rate": 4000}, "result": {"paidMinutes": 180, "pay": 12000}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "MB", "rate": 4000, "scheduled": 120}, "result": {"paidMinutes": 120, "pay": 8000}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "MB", "rate": 4000, "scheduled": 600}, "result": {"paidMinutes": 180, "pay": 12000}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "MB", "rate": 4000}, "result": {"paidMinutes": 180, "pay": 12000}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "MB", "rate": 4000, "scheduled": 120}, "result": {"paidMinutes": 120, "pay": 8000}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "MB", "rate": 4000, "scheduled": 600}, "result": {"paidMinutes": 180, "pay": 12000}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "MB", "rate": 4000}, "result": {"paidMinutes": 180, "pay": 12000}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "MB", "rate": 4000, "scheduled": 120}, "result": {"paidMinutes": 120, "pay": 8000}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "MB", "rate": 4000, "scheduled": 600}, "result": {"paidMinutes": 180, "pay": 12000}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "MB", "rate": 4000}, "result": {"paidMinutes": 200, "pay": 13333}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "MB", "rate": 4000, "scheduled": 120}, "result": {"paidMinutes": 200, "pay": 13333}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "MB", "rate": 4000, "scheduled": 600}, "result": {"paidMinutes": 200, "pay": 13333}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "MB", "rate": 4000}, "result": {"paidMinutes": 300, "pay": 20000}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "MB", "rate": 4000, "scheduled": 120}, "result": {"paidMinutes": 300, "pay": 20000}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "MB", "rate": 4000, "scheduled": 600}, "result": {"paidMinutes": 300, "pay": 20000}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "NB", "rate": 1570}, "result": {"paidMinutes": 0, "pay": 5025}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "NB", "rate": 1570, "scheduled": 120}, "result": {"paidMinutes": 0, "pay": 5025}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "NB", "rate": 1570, "scheduled": 600}, "result": {"paidMinutes": 0, "pay": 5025}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "NB", "rate": 1570}, "result": {"paidMinutes": 60, "pay": 5025}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "NB", "rate": 1570, "scheduled": 120}, "result": {"paidMinutes": 60, "pay": 5025}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "NB", "rate": 1570, "scheduled": 600}, "result": {"paidMinutes": 60, "pay": 5025}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "NB", "rate": 1570}, "result": {"paidMinutes": 120, "pay": 5025}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "NB", "rate": 1570, "scheduled": 120}, "result": {"paidMinutes": 120, "pay": 5025}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "NB", "rate": 1570, "scheduled": 600}, "result": {"paidMinutes": 120, "pay": 5025}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "NB", "rate": 1570}, "result": {"paidMinutes": 200, "pay": 5233}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "NB", "rate": 1570, "scheduled": 120}, "result": {"paidMinutes": 200, "pay": 5233}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "NB", "rate": 1570, "scheduled": 600}, "result": {"paidMinutes": 200, "pay": 5233}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "NB", "rate": 1570}, "result": {"paidMinutes": 300, "pay": 7850}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "NB", "rate": 1570, "scheduled": 120}, "result": {"paidMinutes": 300, "pay": 7850}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "NB", "rate": 1570, "scheduled": 600}, "result": {"paidMinutes": 300, "pay": 7850}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "NB", "rate": 2000}, "result": {"paidMinutes": 0, "pay": 5025}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "NB", "rate": 2000, "scheduled": 120}, "result": {"paidMinutes": 0, "pay": 5025}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "NB", "rate": 2000, "scheduled": 600}, "result": {"paidMinutes": 0, "pay": 5025}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "NB", "rate": 2000}, "result": {"paidMinutes": 60, "pay": 5025}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "NB", "rate": 2000, "scheduled": 120}, "result": {"paidMinutes": 60, "pay": 5025}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "NB", "rate": 2000, "scheduled": 600}, "result": {"paidMinutes": 60, "pay": 5025}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "NB", "rate": 2000}, "result": {"paidMinutes": 120, "pay": 5025}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "NB", "rate": 2000, "scheduled": 120}, "result": {"paidMinutes": 120, "pay": 5025}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "NB", "rate": 2000, "scheduled": 600}, "result": {"paidMinutes": 120, "pay": 5025}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "NB", "rate": 2000}, "result": {"paidMinutes": 200, "pay": 6667}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "NB", "rate": 2000, "scheduled": 120}, "result": {"paidMinutes": 200, "pay": 6667}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "NB", "rate": 2000, "scheduled": 600}, "result": {"paidMinutes": 200, "pay": 6667}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "NB", "rate": 2000}, "result": {"paidMinutes": 300, "pay": 10000}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "NB", "rate": 2000, "scheduled": 120}, "result": {"paidMinutes": 300, "pay": 10000}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "NB", "rate": 2000, "scheduled": 600}, "result": {"paidMinutes": 300, "pay": 10000}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "NB", "rate": 4000}, "result": {"paidMinutes": 0, "pay": 0}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "NB", "rate": 4000, "scheduled": 120}, "result": {"paidMinutes": 0, "pay": 0}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "NB", "rate": 4000, "scheduled": 600}, "result": {"paidMinutes": 0, "pay": 0}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "NB", "rate": 4000}, "result": {"paidMinutes": 60, "pay": 4000}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "NB", "rate": 4000, "scheduled": 120}, "result": {"paidMinutes": 60, "pay": 4000}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "NB", "rate": 4000, "scheduled": 600}, "result": {"paidMinutes": 60, "pay": 4000}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "NB", "rate": 4000}, "result": {"paidMinutes": 120, "pay": 8000}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "NB", "rate": 4000, "scheduled": 120}, "result": {"paidMinutes": 120, "pay": 8000}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "NB", "rate": 4000, "scheduled": 600}, "result": {"paidMinutes": 120, "pay": 8000}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "NB", "rate": 4000}, "result": {"paidMinutes": 200, "pay": 13333}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "NB", "rate": 4000, "scheduled": 120}, "result": {"paidMinutes": 200, "pay": 13333}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "NB", "rate": 4000, "scheduled": 600}, "result": {"paidMinutes": 200, "pay": 13333}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "NB", "rate": 4000}, "result": {"paidMinutes": 300, "pay": 20000}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "NB", "rate": 4000, "scheduled": 120}, "result": {"paidMinutes": 300, "pay": 20000}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "NB", "rate": 4000, "scheduled": 600}, "result": {"paidMinutes": 300, "pay": 20000}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "NS", "rate": 1570}, "result": {"paidMinutes": 0, "pay": 5025}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "NS", "rate": 1570, "scheduled": 120}, "result": {"paidMinutes": 0, "pay": 5025}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "NS", "rate": 1570, "scheduled": 600}, "result": {"paidMinutes": 0, "pay": 5025}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "NS", "rate": 1570}, "result": {"paidMinutes": 60, "pay": 5025}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "NS", "rate": 1570, "scheduled": 120}, "result": {"paidMinutes": 60, "pay": 5025}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "NS", "rate": 1570, "scheduled": 600}, "result": {"paidMinutes": 60, "pay": 5025}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "NS", "rate": 1570}, "result": {"paidMinutes": 120, "pay": 5025}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "NS", "rate": 1570, "scheduled": 120}, "result": {"paidMinutes": 120, "pay": 5025}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "NS", "rate": 1570, "scheduled": 600}, "result": {"paidMinutes": 120, "pay": 5025}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "NS", "rate": 1570}, "result": {"paidMinutes": 200, "pay": 5233}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "NS", "rate": 1570, "scheduled": 120}, "result": {"paidMinutes": 200, "pay": 5233}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "NS", "rate": 1570, "scheduled": 600}, "result": {"paidMinutes": 200, "pay": 5233}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "NS", "rate": 1570}, "result": {"paidMinutes": 300, "pay": 7850}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "NS", "rate": 1570, "scheduled": 120}, "result": {"paidMinutes": 300, "pay": 7850}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "NS", "rate": 1570, "scheduled": 600}, "result": {"paidMinutes": 300, "pay": 7850}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "NS", "rate": 2000}, "result": {"paidMinutes": 0, "pay": 5025}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "NS", "rate": 2000, "scheduled": 120}, "result": {"paidMinutes": 0, "pay": 5025}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "NS", "rate": 2000, "scheduled": 600}, "result": {"paidMinutes": 0, "pay": 5025}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "NS", "rate": 2000}, "result": {"paidMinutes": 60, "pay": 5025}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "NS", "rate": 2000, "scheduled": 120}, "result": {"paidMinutes": 60, "pay": 5025}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "NS", "rate": 2000, "scheduled": 600}, "result": {"paidMinutes": 60, "pay": 5025}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "NS", "rate": 2000}, "result": {"paidMinutes": 120, "pay": 5025}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "NS", "rate": 2000, "scheduled": 120}, "result": {"paidMinutes": 120, "pay": 5025}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "NS", "rate": 2000, "scheduled": 600}, "result": {"paidMinutes": 120, "pay": 5025}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "NS", "rate": 2000}, "result": {"paidMinutes": 200, "pay": 6667}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "NS", "rate": 2000, "scheduled": 120}, "result": {"paidMinutes": 200, "pay": 6667}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "NS", "rate": 2000, "scheduled": 600}, "result": {"paidMinutes": 200, "pay": 6667}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "NS", "rate": 2000}, "result": {"paidMinutes": 300, "pay": 10000}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "NS", "rate": 2000, "scheduled": 120}, "result": {"paidMinutes": 300, "pay": 10000}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "NS", "rate": 2000, "scheduled": 600}, "result": {"paidMinutes": 300, "pay": 10000}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "NS", "rate": 4000}, "result": {"paidMinutes": 0, "pay": 5025}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "NS", "rate": 4000, "scheduled": 120}, "result": {"paidMinutes": 0, "pay": 5025}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "NS", "rate": 4000, "scheduled": 600}, "result": {"paidMinutes": 0, "pay": 5025}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "NS", "rate": 4000}, "result": {"paidMinutes": 60, "pay": 5025}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "NS", "rate": 4000, "scheduled": 120}, "result": {"paidMinutes": 60, "pay": 5025}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "NS", "rate": 4000, "scheduled": 600}, "result": {"paidMinutes": 60, "pay": 5025}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "NS", "rate": 4000}, "result": {"paidMinutes": 120, "pay": 8000}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "NS", "rate": 4000, "scheduled": 120}, "result": {"paidMinutes": 120, "pay": 8000}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "NS", "rate": 4000, "scheduled": 600}, "result": {"paidMinutes": 120, "pay": 8000}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "NS", "rate": 4000}, "result": {"paidMinutes": 200, "pay": 13333}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "NS", "rate": 4000, "scheduled": 120}, "result": {"paidMinutes": 200, "pay": 13333}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "NS", "rate": 4000, "scheduled": 600}, "result": {"paidMinutes": 200, "pay": 13333}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "NS", "rate": 4000}, "result": {"paidMinutes": 300, "pay": 20000}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "NS", "rate": 4000, "scheduled": 120}, "result": {"paidMinutes": 300, "pay": 20000}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "NS", "rate": 4000, "scheduled": 600}, "result": {"paidMinutes": 300, "pay": 20000}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "NU", "rate": 1570}, "result": {"paidMinutes": 240, "pay": 6280}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "NU", "rate": 1570, "scheduled": 120}, "result": {"paidMinutes": 240, "pay": 6280}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "NU", "rate": 1570, "scheduled": 600}, "result": {"paidMinutes": 240, "pay": 6280}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "NU", "rate": 1570}, "result": {"paidMinutes": 240, "pay": 6280}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "NU", "rate": 1570, "scheduled": 120}, "result": {"paidMinutes": 240, "pay": 6280}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "NU", "rate": 1570, "scheduled": 600}, "result": {"paidMinutes": 240, "pay": 6280}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "NU", "rate": 1570}, "result": {"paidMinutes": 240, "pay": 6280}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "NU", "rate": 1570, "scheduled": 120}, "result": {"paidMinutes": 240, "pay": 6280}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "NU", "rate": 1570, "scheduled": 600}, "result": {"paidMinutes": 240, "pay": 6280}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "NU", "rate": 1570}, "result": {"paidMinutes": 240, "pay": 6280}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "NU", "rate": 1570, "scheduled": 120}, "result": {"paidMinutes": 240, "pay": 6280}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "NU", "rate": 1570, "scheduled": 600}, "result": {"paidMinutes": 240, "pay": 6280}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "NU", "rate": 1570}, "result": {"paidMinutes": 300, "pay": 7850}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "NU", "rate": 1570, "scheduled": 120}, "result": {"paidMinutes": 300, "pay": 7850}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "NU", "rate": 1570, "scheduled": 600}, "result": {"paidMinutes": 300, "pay": 7850}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "NU", "rate": 2000}, "result": {"paidMinutes": 240, "pay": 8000}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "NU", "rate": 2000, "scheduled": 120}, "result": {"paidMinutes": 240, "pay": 8000}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "NU", "rate": 2000, "scheduled": 600}, "result": {"paidMinutes": 240, "pay": 8000}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "NU", "rate": 2000}, "result": {"paidMinutes": 240, "pay": 8000}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "NU", "rate": 2000, "scheduled": 120}, "result": {"paidMinutes": 240, "pay": 8000}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "NU", "rate": 2000, "scheduled": 600}, "result": {"paidMinutes": 240, "pay": 8000}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "NU", "rate": 2000}, "result": {"paidMinutes": 240, "pay": 8000}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "NU", "rate": 2000, "scheduled": 120}, "result": {"paidMinutes": 240, "pay": 8000}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "NU", "rate": 2000, "scheduled": 600}, "result": {"paidMinutes": 240, "pay": 8000}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "NU", "rate": 2000}, "result": {"paidMinutes": 240, "pay": 8000}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "NU", "rate": 2000, "scheduled": 120}, "result": {"paidMinutes": 240, "pay": 8000}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "NU", "rate": 2000, "scheduled": 600}, "result": {"paidMinutes": 240, "pay": 8000}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "NU", "rate": 2000}, "result": {"paidMinutes": 300, "pay": 10000}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "NU", "rate": 2000, "scheduled": 120}, "result": {"paidMinutes": 300, "pay": 10000}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "NU", "rate": 2000, "scheduled": 600}, "result": {"paidMinutes": 300, "pay": 10000}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "NU", "rate": 4000}, "result": {"paidMinutes": 240, "pay": 16000}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "NU", "rate": 4000, "scheduled": 120}, "result": {"paidMinutes": 240, "pay": 16000}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "NU", "rate": 4000, "scheduled": 600}, "result": {"paidMinutes": 240, "pay": 16000}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "NU", "rate": 4000}, "result": {"paidMinutes": 240, "pay": 16000}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "NU", "rate": 4000, "scheduled": 120}, "result": {"paidMinutes": 240, "pay": 16000}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "NU", "rate": 4000, "scheduled": 600}, "result": {"paidMinutes": 240, "pay": 16000}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "NU", "rate": 4000}, "result": {"paidMinutes": 240, "pay": 16000}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "NU", "rate": 4000, "scheduled": 120}, "result": {"paidMinutes": 240, "pay": 16000}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "NU", "rate": 4000, "scheduled": 600}, "result": {"paidMinutes": 240, "pay": 16000}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "NU", "rate": 4000}, "result": {"paidMinutes": 240, "pay": 16000}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "NU", "rate": 4000, "scheduled": 120}, "result": {"paidMinutes": 240, "pay": 16000}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "NU", "rate": 4000, "scheduled": 600}, "result": {"paidMinutes": 240, "pay": 16000}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "NU", "rate": 4000}, "result": {"paidMinutes": 300, "pay": 20000}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "NU", "rate": 4000, "scheduled": 120}, "result": {"paidMinutes": 300, "pay": 20000}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "NU", "rate": 4000, "scheduled": 600}, "result": {"paidMinutes": 300, "pay": 20000}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "QC", "rate": 1570}, "result": {"paidMinutes": 180, "pay": 4710}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "QC", "rate": 1570, "scheduled": 120}, "result": {"paidMinutes": 180, "pay": 4710}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "QC", "rate": 1570, "scheduled": 600}, "result": {"paidMinutes": 180, "pay": 4710}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "QC", "rate": 1570}, "result": {"paidMinutes": 180, "pay": 4710}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "QC", "rate": 1570, "scheduled": 120}, "result": {"paidMinutes": 180, "pay": 4710}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "QC", "rate": 1570, "scheduled": 600}, "result": {"paidMinutes": 180, "pay": 4710}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "QC", "rate": 1570}, "result": {"paidMinutes": 180, "pay": 4710}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "QC", "rate": 1570, "scheduled": 120}, "result": {"paidMinutes": 180, "pay": 4710}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "QC", "rate": 1570, "scheduled": 600}, "result": {"paidMinutes": 180, "pay": 4710}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "QC", "rate": 1570}, "result": {"paidMinutes": 200, "pay": 5233}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "QC", "rate": 1570, "scheduled": 120}, "result": {"paidMinutes": 200, "pay": 5233}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "QC", "rate": 1570, "scheduled": 600}, "result": {"paidMinutes": 200, "pay": 5233}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "QC", "rate": 1570}, "result": {"paidMinutes": 300, "pay": 7850}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "QC", "rate": 1570, "scheduled": 120}, "result": {"paidMinutes": 300, "pay": 7850}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "QC", "rate": 1570, "scheduled": 600}, "result": {"paidMinutes": 300, "pay": 7850}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "QC", "rate": 2000}, "result": {"paidMinutes": 180, "pay": 6000}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "QC", "rate": 2000, "scheduled": 120}, "result": {"paidMinutes": 180, "pay": 6000}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "QC", "rate": 2000, "scheduled": 600}, "result": {"paidMinutes": 180, "pay": 6000}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "QC", "rate": 2000}, "result": {"paidMinutes": 180, "pay": 6000}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "QC", "rate": 2000, "scheduled": 120}, "result": {"paidMinutes": 180, "pay": 6000}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "QC", "rate": 2000, "scheduled": 600}, "result": {"paidMinutes": 180, "pay": 6000}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "QC", "rate": 2000}, "result": {"paidMinutes": 180, "pay": 6000}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "QC", "rate": 2000, "scheduled": 120}, "result": {"paidMinutes": 180, "pay": 6000}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "QC", "rate": 2000, "scheduled": 600}, "result": {"paidMinutes": 180, "pay": 6000}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "QC", "rate": 2000}, "result": {"paidMinutes": 200, "pay": 6667}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "QC", "rate": 2000, "scheduled": 120}, "result": {"paidMinutes": 200, "pay": 6667}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "QC", "rate": 2000, "scheduled": 600}, "result": {"paidMinutes": 200, "pay": 6667}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "QC", "rate": 2000}, "result": {"paidMinutes": 300, "pay": 10000}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "QC", "rate": 2000, "scheduled": 120}, "result": {"paidMinutes": 300, "pay": 10000}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "QC", "rate": 2000, "scheduled": 600}, "result": {"paidMinutes": 300, "pay": 10000}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "QC", "rate": 4000}, "result": {"paidMinutes": 180, "pay": 12000}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "QC", "rate": 4000, "scheduled": 120}, "result": {"paidMinutes": 180, "pay": 12000}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "QC", "rate": 4000, "scheduled": 600}, "result": {"paidMinutes": 180, "pay": 12000}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "QC", "rate": 4000}, "result": {"paidMinutes": 180, "pay": 12000}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "QC", "rate": 4000, "scheduled": 120}, "result": {"paidMinutes": 180, "pay": 12000}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "QC", "rate": 4000, "scheduled": 600}, "result": {"paidMinutes": 180, "pay": 12000}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "QC", "rate": 4000}, "result": {"paidMinutes": 180, "pay": 12000}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "QC", "rate": 4000, "scheduled": 120}, "result": {"paidMinutes": 180, "pay": 12000}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "QC", "rate": 4000, "scheduled": 600}, "result": {"paidMinutes": 180, "pay": 12000}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "QC", "rate": 4000}, "result": {"paidMinutes": 200, "pay": 13333}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "QC", "rate": 4000, "scheduled": 120}, "result": {"paidMinutes": 200, "pay": 13333}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "QC", "rate": 4000, "scheduled": 600}, "result": {"paidMinutes": 200, "pay": 13333}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "QC", "rate": 4000}, "result": {"paidMinutes": 300, "pay": 20000}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "QC", "rate": 4000, "scheduled": 120}, "result": {"paidMinutes": 300, "pay": 20000}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "QC", "rate": 4000, "scheduled": 600}, "result": {"paidMinutes": 300, "pay": 20000}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "SK", "rate": 1570}, "result": {"paidMinutes": 180, "pay": 4710}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "SK", "rate": 1570, "scheduled": 120}, "result": {"paidMinutes": 180, "pay": 4710}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "SK", "rate": 1570, "scheduled": 600}, "result": {"paidMinutes": 180, "pay": 4710}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "SK", "rate": 1570}, "result": {"paidMinutes": 180, "pay": 4710}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "SK", "rate": 1570, "scheduled": 120}, "result": {"paidMinutes": 180, "pay": 4710}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "SK", "rate": 1570, "scheduled": 600}, "result": {"paidMinutes": 180, "pay": 4710}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "SK", "rate": 1570}, "result": {"paidMinutes": 180, "pay": 4710}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "SK", "rate": 1570, "scheduled": 120}, "result": {"paidMinutes": 180, "pay": 4710}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "SK", "rate": 1570, "scheduled": 600}, "result": {"paidMinutes": 180, "pay": 4710}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "SK", "rate": 1570}, "result": {"paidMinutes": 200, "pay": 5233}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "SK", "rate": 1570, "scheduled": 120}, "result": {"paidMinutes": 200, "pay": 5233}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "SK", "rate": 1570, "scheduled": 600}, "result": {"paidMinutes": 200, "pay": 5233}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "SK", "rate": 1570}, "result": {"paidMinutes": 300, "pay": 7850}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "SK", "rate": 1570, "scheduled": 120}, "result": {"paidMinutes": 300, "pay": 7850}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "SK", "rate": 1570, "scheduled": 600}, "result": {"paidMinutes": 300, "pay": 7850}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "SK", "rate": 2000}, "result": {"paidMinutes": 180, "pay": 6000}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "SK", "rate": 2000, "scheduled": 120}, "result": {"paidMinutes": 180, "pay": 6000}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "SK", "rate": 2000, "scheduled": 600}, "result": {"paidMinutes": 180, "pay": 6000}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "SK", "rate": 2000}, "result": {"paidMinutes": 180, "pay": 6000}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "SK", "rate": 2000, "scheduled": 120}, "result": {"paidMinutes": 180, "pay": 6000}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "SK", "rate": 2000, "scheduled": 600}, "result": {"paidMinutes": 180, "pay": 6000}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "SK", "rate": 2000}, "result": {"paidMinutes": 180, "pay": 6000}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "SK", "rate": 2000, "scheduled": 120}, "result": {"paidMinutes": 180, "pay": 6000}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "SK", "rate": 2000, "scheduled": 600}, "result": {"paidMinutes": 180, "pay": 6000}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "SK", "rate": 2000}, "result": {"paidMinutes": 200, "pay": 6667}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "SK", "rate": 2000, "scheduled": 120}, "result": {"paidMinutes": 200, "pay": 6667}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "SK", "rate": 2000, "scheduled": 600}, "result": {"paidMinutes": 200, "pay": 6667}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "SK", "rate": 2000}, "result": {"paidMinutes": 300, "pay": 10000}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "SK", "rate": 2000, "scheduled": 120}, "result": {"paidMinutes": 300, "pay": 10000}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "SK", "rate": 2000, "scheduled": 600}, "result": {"paidMinutes": 300, "pay": 10000}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "SK", "rate": 4000}, "result": {"paidMinutes": 180, "pay": 12000}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "SK", "rate": 4000, "scheduled": 120}, "result": {"paidMinutes": 180, "pay": 12000}}
+{"request": {"minimumWage": 1675, "minutes": 0, "place": "SK", "rate": 4000, "scheduled": 600}, "result": {"paidMinutes": 180, "pay": 12000}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "SK", "rate": 4000}, "result": {"paidMinutes": 180, "pay": 12000}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "SK", "rate": 4000, "scheduled": 120}, "result": {"paidMinutes": 180, "pay": 12000}}
+{"request": {"minimumWage": 1675, "minutes": 60, "place": "SK", "rate": 4000, "scheduled": 600}, "result": {"paidMinutes": 180, "pay": 12000}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "SK", "rate": 4000}, "result": {"paidMinutes": 180, "pay": 12000}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "SK", "rate": 4000, "scheduled": 120}, "result": {"paidMinutes": 180, "pay": 12000}}
+{"request": {"minimumWage": 1675, "minutes": 120, "place": "SK", "rate": 4000, "scheduled": 600}, "result": {"paidMinutes": 180, "pay": 12000}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "SK", "rate": 4000}, "result": {"paidMinutes": 200, "pay": 13333}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "SK", "rate": 4000, "scheduled": 120}, "result": {"paidMinutes": 200, "pay": 13333}}
+{"request": {"minimumWage": 1675, "minutes": 200, "place": "SK", "rate": 4000, "scheduled": 600}, "result": {"paidMinutes": 200, "pay": 13333}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "SK", "rate": 4000}, "result": {"paidMinutes": 300, "pay": 20000}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "SK", "rate": 4000, "scheduled": 120}, "result": {"paidMinutes": 300, "pay": 20000}}
+{"request": {"minimumWage": 1675, "minutes": 300, "place": "SK", "rate": 4000, "scheduled": 600}, "result": {"paidMinutes": 300, "pay": 20000}}

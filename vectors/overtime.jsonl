@@ -1,0 +1,552 @@
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480], "place": "CA", "rate": 1775}, "result": {"double": 0, "half": 0, "overtimeRate": 2663, "pay": 71000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480], "place": "CA", "rate": 2000}, "result": {"double": 0, "half": 0, "overtimeRate": 3000, "pay": 80000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480], "place": "CA", "rate": 3333}, "result": {"double": 0, "half": 0, "overtimeRate": 5000, "pay": 133320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 540, 540, 540], "place": "CA", "rate": 1775}, "result": {"double": 0, "half": 300, "overtimeRate": 2663, "pay": 84315, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 540, 540, 540], "place": "CA", "rate": 2000}, "result": {"double": 0, "half": 300, "overtimeRate": 3000, "pay": 95000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 540, 540, 540], "place": "CA", "rate": 3333}, "result": {"double": 0, "half": 300, "overtimeRate": 5000, "pay": 158320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480, 480], "place": "CA", "rate": 1775}, "result": {"double": 0, "half": 480, "overtimeRate": 2663, "pay": 92304, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480, 480], "place": "CA", "rate": 2000}, "result": {"double": 0, "half": 480, "overtimeRate": 3000, "pay": 104000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480, 480], "place": "CA", "rate": 3333}, "result": {"double": 0, "half": 480, "overtimeRate": 5000, "pay": 173320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [600, 360, 600, 360, 600], "place": "CA", "rate": 1775}, "result": {"double": 0, "half": 360, "overtimeRate": 2663, "pay": 79878, "regular": 2160}}
+{"request": {"minimumWage": 1700, "minutes": [600, 360, 600, 360, 600], "place": "CA", "rate": 2000}, "result": {"double": 0, "half": 360, "overtimeRate": 3000, "pay": 90000, "regular": 2160}}
+{"request": {"minimumWage": 1700, "minutes": [600, 360, 600, 360, 600], "place": "CA", "rate": 3333}, "result": {"double": 0, "half": 360, "overtimeRate": 5000, "pay": 149988, "regular": 2160}}
+{"request": {"minimumWage": 1700, "minutes": [420, 360, 480, 420, 420, 480], "place": "CA", "rate": 1775}, "result": {"double": 0, "half": 180, "overtimeRate": 2663, "pay": 78989, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [420, 360, 480, 420, 420, 480], "place": "CA", "rate": 2000}, "result": {"double": 0, "half": 180, "overtimeRate": 3000, "pay": 89000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [420, 360, 480, 420, 420, 480], "place": "CA", "rate": 3333}, "result": {"double": 0, "half": 180, "overtimeRate": 5000, "pay": 148320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [480, 600, 360, 780], "place": "CA", "rate": 1775}, "result": {"double": 0, "half": 420, "overtimeRate": 2663, "pay": 71891, "regular": 1800}}
+{"request": {"minimumWage": 1700, "minutes": [480, 600, 360, 780], "place": "CA", "rate": 2000}, "result": {"double": 0, "half": 420, "overtimeRate": 3000, "pay": 81000, "regular": 1800}}
+{"request": {"minimumWage": 1700, "minutes": [480, 600, 360, 780], "place": "CA", "rate": 3333}, "result": {"double": 0, "half": 420, "overtimeRate": 5000, "pay": 134990, "regular": 1800}}
+{"request": {"minimumWage": 1700, "minutes": [360, 600, 240, 840, 480, 480, 240], "place": "CA", "rate": 1775}, "result": {"double": 0, "half": 840, "overtimeRate": 2663, "pay": 108282, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [360, 600, 240, 840, 480, 480, 240], "place": "CA", "rate": 2000}, "result": {"double": 0, "half": 840, "overtimeRate": 3000, "pay": 122000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [360, 600, 240, 840, 480, 480, 240], "place": "CA", "rate": 3333}, "result": {"double": 0, "half": 840, "overtimeRate": 5000, "pay": 203320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [660, 660, 600, 720, 600, 420], "place": "CA", "rate": 1775}, "result": {"double": 0, "half": 1260, "overtimeRate": 2663, "pay": 126923, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [660, 660, 600, 720, 600, 420], "place": "CA", "rate": 2000}, "result": {"double": 0, "half": 1260, "overtimeRate": 3000, "pay": 143000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [660, 660, 600, 720, 600, 420], "place": "CA", "rate": 3333}, "result": {"double": 0, "half": 1260, "overtimeRate": 5000, "pay": 238320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [240, 480, 600, 480, 480, 480], "place": "CA", "rate": 1775}, "result": {"double": 0, "half": 360, "overtimeRate": 2663, "pay": 86978, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [240, 480, 600, 480, 480, 480], "place": "CA", "rate": 2000}, "result": {"double": 0, "half": 360, "overtimeRate": 3000, "pay": 98000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [240, 480, 600, 480, 480, 480], "place": "CA", "rate": 3333}, "result": {"double": 0, "half": 360, "overtimeRate": 5000, "pay": 163320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [721, 1], "place": "CA", "rate": 1775}, "result": {"double": 0, "half": 241, "overtimeRate": 2663, "pay": 24926, "regular": 481}}
+{"request": {"minimumWage": 1700, "minutes": [721, 1], "place": "CA", "rate": 2000}, "result": {"double": 0, "half": 241, "overtimeRate": 3000, "pay": 28083, "regular": 481}}
+{"request": {"minimumWage": 1700, "minutes": [721, 1], "place": "CA", "rate": 3333}, "result": {"double": 0, "half": 241, "overtimeRate": 5000, "pay": 46803, "regular": 481}}
+{"request": {"minimumWage": 1700, "minutes": [1440, 1440, 1440, 1440, 1440, 1440, 1440], "place": "CA", "rate": 1775}, "result": {"double": 0, "half": 7680, "overtimeRate": 2663, "pay": 411864, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [1440, 1440, 1440, 1440, 1440, 1440, 1440], "place": "CA", "rate": 2000}, "result": {"double": 0, "half": 7680, "overtimeRate": 3000, "pay": 464000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [1440, 1440, 1440, 1440, 1440, 1440, 1440], "place": "CA", "rate": 3333}, "result": {"double": 0, "half": 7680, "overtimeRate": 5000, "pay": 773320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [0], "place": "CA", "rate": 1775}, "result": {"double": 0, "half": 0, "overtimeRate": 2663, "pay": 0, "regular": 0}}
+{"request": {"minimumWage": 1700, "minutes": [0], "place": "CA", "rate": 2000}, "result": {"double": 0, "half": 0, "overtimeRate": 3000, "pay": 0, "regular": 0}}
+{"request": {"minimumWage": 1700, "minutes": [0], "place": "CA", "rate": 3333}, "result": {"double": 0, "half": 0, "overtimeRate": 5000, "pay": 0, "regular": 0}}
+{"request": {"minimumWage": 1700, "minutes": [528, 528, 528, 528, 528], "place": "CA", "rate": 1775}, "result": {"double": 0, "half": 240, "overtimeRate": 2663, "pay": 81652, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [528, 528, 528, 528, 528], "place": "CA", "rate": 2000}, "result": {"double": 0, "half": 240, "overtimeRate": 3000, "pay": 92000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [528, 528, 528, 528, 528], "place": "CA", "rate": 3333}, "result": {"double": 0, "half": 240, "overtimeRate": 5000, "pay": 153320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [576, 576, 576, 576, 576], "place": "CA", "rate": 1775}, "result": {"double": 0, "half": 480, "overtimeRate": 2663, "pay": 92304, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [576, 576, 576, 576, 576], "place": "CA", "rate": 2000}, "result": {"double": 0, "half": 480, "overtimeRate": 3000, "pay": 104000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [576, 576, 576, 576, 576], "place": "CA", "rate": 3333}, "result": {"double": 0, "half": 480, "overtimeRate": 5000, "pay": 173320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [481, 479, 480, 480, 480], "place": "CA", "rate": 1775}, "result": {"double": 0, "half": 1, "overtimeRate": 2663, "pay": 71014, "regular": 2399}}
+{"request": {"minimumWage": 1700, "minutes": [481, 479, 480, 480, 480], "place": "CA", "rate": 2000}, "result": {"double": 0, "half": 1, "overtimeRate": 3000, "pay": 80017, "regular": 2399}}
+{"request": {"minimumWage": 1700, "minutes": [481, 479, 480, 480, 480], "place": "CA", "rate": 3333}, "result": {"double": 0, "half": 1, "overtimeRate": 5000, "pay": 133347, "regular": 2399}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 600, 600], "place": "CA", "rate": 1775}, "result": {"double": 0, "half": 360, "overtimeRate": 2663, "pay": 72778, "regular": 1920}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 600, 600], "place": "CA", "rate": 2000}, "result": {"double": 0, "half": 360, "overtimeRate": 3000, "pay": 82000, "regular": 1920}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 600, 600], "place": "CA", "rate": 3333}, "result": {"double": 0, "half": 360, "overtimeRate": 5000, "pay": 136656, "regular": 1920}}
+{"request": {"minimumWage": 1700, "minutes": [485, 485, 485, 485, 485, 485], "place": "CA", "rate": 1775}, "result": {"double": 0, "half": 510, "overtimeRate": 2663, "pay": 93636, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [485, 485, 485, 485, 485, 485], "place": "CA", "rate": 2000}, "result": {"double": 0, "half": 510, "overtimeRate": 3000, "pay": 105500, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [485, 485, 485, 485, 485, 485], "place": "CA", "rate": 3333}, "result": {"double": 0, "half": 510, "overtimeRate": 5000, "pay": 175820, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480], "place": "AB", "rate": 1775}, "result": {"double": 0, "half": 0, "overtimeRate": 2663, "pay": 71000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480], "place": "AB", "rate": 2000}, "result": {"double": 0, "half": 0, "overtimeRate": 3000, "pay": 80000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480], "place": "AB", "rate": 3333}, "result": {"double": 0, "half": 0, "overtimeRate": 5000, "pay": 133320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 540, 540, 540], "place": "AB", "rate": 1775}, "result": {"double": 0, "half": 300, "overtimeRate": 2663, "pay": 84315, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 540, 540, 540], "place": "AB", "rate": 2000}, "result": {"double": 0, "half": 300, "overtimeRate": 3000, "pay": 95000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 540, 540, 540], "place": "AB", "rate": 3333}, "result": {"double": 0, "half": 300, "overtimeRate": 5000, "pay": 158320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480, 480], "place": "AB", "rate": 1775}, "result": {"double": 0, "half": 240, "overtimeRate": 2663, "pay": 88752, "regular": 2640}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480, 480], "place": "AB", "rate": 2000}, "result": {"double": 0, "half": 240, "overtimeRate": 3000, "pay": 100000, "regular": 2640}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480, 480], "place": "AB", "rate": 3333}, "result": {"double": 0, "half": 240, "overtimeRate": 5000, "pay": 166652, "regular": 2640}}
+{"request": {"minimumWage": 1700, "minutes": [600, 360, 600, 360, 600], "place": "AB", "rate": 1775}, "result": {"double": 0, "half": 360, "overtimeRate": 2663, "pay": 79878, "regular": 2160}}
+{"request": {"minimumWage": 1700, "minutes": [600, 360, 600, 360, 600], "place": "AB", "rate": 2000}, "result": {"double": 0, "half": 360, "overtimeRate": 3000, "pay": 90000, "regular": 2160}}
+{"request": {"minimumWage": 1700, "minutes": [600, 360, 600, 360, 600], "place": "AB", "rate": 3333}, "result": {"double": 0, "half": 360, "overtimeRate": 5000, "pay": 149988, "regular": 2160}}
+{"request": {"minimumWage": 1700, "minutes": [420, 360, 480, 420, 420, 480], "place": "AB", "rate": 1775}, "result": {"double": 0, "half": 0, "overtimeRate": 2663, "pay": 76325, "regular": 2580}}
+{"request": {"minimumWage": 1700, "minutes": [420, 360, 480, 420, 420, 480], "place": "AB", "rate": 2000}, "result": {"double": 0, "half": 0, "overtimeRate": 3000, "pay": 86000, "regular": 2580}}
+{"request": {"minimumWage": 1700, "minutes": [420, 360, 480, 420, 420, 480], "place": "AB", "rate": 3333}, "result": {"double": 0, "half": 0, "overtimeRate": 5000, "pay": 143319, "regular": 2580}}
+{"request": {"minimumWage": 1700, "minutes": [480, 600, 360, 780], "place": "AB", "rate": 1775}, "result": {"double": 0, "half": 420, "overtimeRate": 2663, "pay": 71891, "regular": 1800}}
+{"request": {"minimumWage": 1700, "minutes": [480, 600, 360, 780], "place": "AB", "rate": 2000}, "result": {"double": 0, "half": 420, "overtimeRate": 3000, "pay": 81000, "regular": 1800}}
+{"request": {"minimumWage": 1700, "minutes": [480, 600, 360, 780], "place": "AB", "rate": 3333}, "result": {"double": 0, "half": 420, "overtimeRate": 5000, "pay": 134990, "regular": 1800}}
+{"request": {"minimumWage": 1700, "minutes": [360, 600, 240, 840, 480, 480, 240], "place": "AB", "rate": 1775}, "result": {"double": 0, "half": 600, "overtimeRate": 2663, "pay": 104730, "regular": 2640}}
+{"request": {"minimumWage": 1700, "minutes": [360, 600, 240, 840, 480, 480, 240], "place": "AB", "rate": 2000}, "result": {"double": 0, "half": 600, "overtimeRate": 3000, "pay": 118000, "regular": 2640}}
+{"request": {"minimumWage": 1700, "minutes": [360, 600, 240, 840, 480, 480, 240], "place": "AB", "rate": 3333}, "result": {"double": 0, "half": 600, "overtimeRate": 5000, "pay": 196652, "regular": 2640}}
+{"request": {"minimumWage": 1700, "minutes": [660, 660, 600, 720, 600, 420], "place": "AB", "rate": 1775}, "result": {"double": 0, "half": 1020, "overtimeRate": 2663, "pay": 123371, "regular": 2640}}
+{"request": {"minimumWage": 1700, "minutes": [660, 660, 600, 720, 600, 420], "place": "AB", "rate": 2000}, "result": {"double": 0, "half": 1020, "overtimeRate": 3000, "pay": 139000, "regular": 2640}}
+{"request": {"minimumWage": 1700, "minutes": [660, 660, 600, 720, 600, 420], "place": "AB", "rate": 3333}, "result": {"double": 0, "half": 1020, "overtimeRate": 5000, "pay": 231652, "regular": 2640}}
+{"request": {"minimumWage": 1700, "minutes": [240, 480, 600, 480, 480, 480], "place": "AB", "rate": 1775}, "result": {"double": 0, "half": 120, "overtimeRate": 2663, "pay": 83426, "regular": 2640}}
+{"request": {"minimumWage": 1700, "minutes": [240, 480, 600, 480, 480, 480], "place": "AB", "rate": 2000}, "result": {"double": 0, "half": 120, "overtimeRate": 3000, "pay": 94000, "regular": 2640}}
+{"request": {"minimumWage": 1700, "minutes": [240, 480, 600, 480, 480, 480], "place": "AB", "rate": 3333}, "result": {"double": 0, "half": 120, "overtimeRate": 5000, "pay": 156652, "regular": 2640}}
+{"request": {"minimumWage": 1700, "minutes": [721, 1], "place": "AB", "rate": 1775}, "result": {"double": 0, "half": 241, "overtimeRate": 2663, "pay": 24926, "regular": 481}}
+{"request": {"minimumWage": 1700, "minutes": [721, 1], "place": "AB", "rate": 2000}, "result": {"double": 0, "half": 241, "overtimeRate": 3000, "pay": 28083, "regular": 481}}
+{"request": {"minimumWage": 1700, "minutes": [721, 1], "place": "AB", "rate": 3333}, "result": {"double": 0, "half": 241, "overtimeRate": 5000, "pay": 46803, "regular": 481}}
+{"request": {"minimumWage": 1700, "minutes": [1440, 1440, 1440, 1440, 1440, 1440, 1440], "place": "AB", "rate": 1775}, "result": {"double": 0, "half": 7440, "overtimeRate": 2663, "pay": 408312, "regular": 2640}}
+{"request": {"minimumWage": 1700, "minutes": [1440, 1440, 1440, 1440, 1440, 1440, 1440], "place": "AB", "rate": 2000}, "result": {"double": 0, "half": 7440, "overtimeRate": 3000, "pay": 460000, "regular": 2640}}
+{"request": {"minimumWage": 1700, "minutes": [1440, 1440, 1440, 1440, 1440, 1440, 1440], "place": "AB", "rate": 3333}, "result": {"double": 0, "half": 7440, "overtimeRate": 5000, "pay": 766652, "regular": 2640}}
+{"request": {"minimumWage": 1700, "minutes": [0], "place": "AB", "rate": 1775}, "result": {"double": 0, "half": 0, "overtimeRate": 2663, "pay": 0, "regular": 0}}
+{"request": {"minimumWage": 1700, "minutes": [0], "place": "AB", "rate": 2000}, "result": {"double": 0, "half": 0, "overtimeRate": 3000, "pay": 0, "regular": 0}}
+{"request": {"minimumWage": 1700, "minutes": [0], "place": "AB", "rate": 3333}, "result": {"double": 0, "half": 0, "overtimeRate": 5000, "pay": 0, "regular": 0}}
+{"request": {"minimumWage": 1700, "minutes": [528, 528, 528, 528, 528], "place": "AB", "rate": 1775}, "result": {"double": 0, "half": 240, "overtimeRate": 2663, "pay": 81652, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [528, 528, 528, 528, 528], "place": "AB", "rate": 2000}, "result": {"double": 0, "half": 240, "overtimeRate": 3000, "pay": 92000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [528, 528, 528, 528, 528], "place": "AB", "rate": 3333}, "result": {"double": 0, "half": 240, "overtimeRate": 5000, "pay": 153320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [576, 576, 576, 576, 576], "place": "AB", "rate": 1775}, "result": {"double": 0, "half": 480, "overtimeRate": 2663, "pay": 92304, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [576, 576, 576, 576, 576], "place": "AB", "rate": 2000}, "result": {"double": 0, "half": 480, "overtimeRate": 3000, "pay": 104000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [576, 576, 576, 576, 576], "place": "AB", "rate": 3333}, "result": {"double": 0, "half": 480, "overtimeRate": 5000, "pay": 173320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [481, 479, 480, 480, 480], "place": "AB", "rate": 1775}, "result": {"double": 0, "half": 1, "overtimeRate": 2663, "pay": 71014, "regular": 2399}}
+{"request": {"minimumWage": 1700, "minutes": [481, 479, 480, 480, 480], "place": "AB", "rate": 2000}, "result": {"double": 0, "half": 1, "overtimeRate": 3000, "pay": 80017, "regular": 2399}}
+{"request": {"minimumWage": 1700, "minutes": [481, 479, 480, 480, 480], "place": "AB", "rate": 3333}, "result": {"double": 0, "half": 1, "overtimeRate": 5000, "pay": 133347, "regular": 2399}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 600, 600], "place": "AB", "rate": 1775}, "result": {"double": 0, "half": 360, "overtimeRate": 2663, "pay": 72778, "regular": 1920}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 600, 600], "place": "AB", "rate": 2000}, "result": {"double": 0, "half": 360, "overtimeRate": 3000, "pay": 82000, "regular": 1920}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 600, 600], "place": "AB", "rate": 3333}, "result": {"double": 0, "half": 360, "overtimeRate": 5000, "pay": 136656, "regular": 1920}}
+{"request": {"minimumWage": 1700, "minutes": [485, 485, 485, 485, 485, 485], "place": "AB", "rate": 1775}, "result": {"double": 0, "half": 270, "overtimeRate": 2663, "pay": 90084, "regular": 2640}}
+{"request": {"minimumWage": 1700, "minutes": [485, 485, 485, 485, 485, 485], "place": "AB", "rate": 2000}, "result": {"double": 0, "half": 270, "overtimeRate": 3000, "pay": 101500, "regular": 2640}}
+{"request": {"minimumWage": 1700, "minutes": [485, 485, 485, 485, 485, 485], "place": "AB", "rate": 3333}, "result": {"double": 0, "half": 270, "overtimeRate": 5000, "pay": 169152, "regular": 2640}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480], "place": "BC", "rate": 1775}, "result": {"double": 0, "half": 0, "overtimeRate": 2663, "pay": 71000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480], "place": "BC", "rate": 2000}, "result": {"double": 0, "half": 0, "overtimeRate": 3000, "pay": 80000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480], "place": "BC", "rate": 3333}, "result": {"double": 0, "half": 0, "overtimeRate": 5000, "pay": 133320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 540, 540, 540], "place": "BC", "rate": 1775}, "result": {"double": 0, "half": 300, "overtimeRate": 2663, "pay": 84315, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 540, 540, 540], "place": "BC", "rate": 2000}, "result": {"double": 0, "half": 300, "overtimeRate": 3000, "pay": 95000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 540, 540, 540], "place": "BC", "rate": 3333}, "result": {"double": 0, "half": 300, "overtimeRate": 5000, "pay": 158320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480, 480], "place": "BC", "rate": 1775}, "result": {"double": 0, "half": 480, "overtimeRate": 2663, "pay": 92304, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480, 480], "place": "BC", "rate": 2000}, "result": {"double": 0, "half": 480, "overtimeRate": 3000, "pay": 104000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480, 480], "place": "BC", "rate": 3333}, "result": {"double": 0, "half": 480, "overtimeRate": 5000, "pay": 173320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [600, 360, 600, 360, 600], "place": "BC", "rate": 1775}, "result": {"double": 0, "half": 360, "overtimeRate": 2663, "pay": 79878, "regular": 2160}}
+{"request": {"minimumWage": 1700, "minutes": [600, 360, 600, 360, 600], "place": "BC", "rate": 2000}, "result": {"double": 0, "half": 360, "overtimeRate": 3000, "pay": 90000, "regular": 2160}}
+{"request": {"minimumWage": 1700, "minutes": [600, 360, 600, 360, 600], "place": "BC", "rate": 3333}, "result": {"double": 0, "half": 360, "overtimeRate": 5000, "pay": 149988, "regular": 2160}}
+{"request": {"minimumWage": 1700, "minutes": [420, 360, 480, 420, 420, 480], "place": "BC", "rate": 1775}, "result": {"double": 0, "half": 180, "overtimeRate": 2663, "pay": 78989, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [420, 360, 480, 420, 420, 480], "place": "BC", "rate": 2000}, "result": {"double": 0, "half": 180, "overtimeRate": 3000, "pay": 89000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [420, 360, 480, 420, 420, 480], "place": "BC", "rate": 3333}, "result": {"double": 0, "half": 180, "overtimeRate": 5000, "pay": 148320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [480, 600, 360, 780], "place": "BC", "rate": 1775}, "result": {"double": 60, "half": 360, "overtimeRate": 2663, "pay": 72778, "regular": 1800}}
+{"request": {"minimumWage": 1700, "minutes": [480, 600, 360, 780], "place": "BC", "rate": 2000}, "result": {"double": 60, "half": 360, "overtimeRate": 3000, "pay": 82000, "regular": 1800}}
+{"request": {"minimumWage": 1700, "minutes": [480, 600, 360, 780], "place": "BC", "rate": 3333}, "result": {"double": 60, "half": 360, "overtimeRate": 5000, "pay": 136656, "regular": 1800}}
+{"request": {"minimumWage": 1700, "minutes": [360, 600, 240, 840, 480, 480, 240], "place": "BC", "rate": 1775}, "result": {"double": 120, "half": 720, "overtimeRate": 2663, "pay": 110056, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [360, 600, 240, 840, 480, 480, 240], "place": "BC", "rate": 2000}, "result": {"double": 120, "half": 720, "overtimeRate": 3000, "pay": 124000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [360, 600, 240, 840, 480, 480, 240], "place": "BC", "rate": 3333}, "result": {"double": 120, "half": 720, "overtimeRate": 5000, "pay": 206652, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [660, 660, 600, 720, 600, 420], "place": "BC", "rate": 1775}, "result": {"double": 0, "half": 1260, "overtimeRate": 2663, "pay": 126923, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [660, 660, 600, 720, 600, 420], "place": "BC", "rate": 2000}, "result": {"double": 0, "half": 1260, "overtimeRate": 3000, "pay": 143000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [660, 660, 600, 720, 600, 420], "place": "BC", "rate": 3333}, "result": {"double": 0, "half": 1260, "overtimeRate": 5000, "pay": 238320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [240, 480, 600, 480, 480, 480], "place": "BC", "rate": 1775}, "result": {"double": 0, "half": 360, "overtimeRate": 2663, "pay": 86978, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [240, 480, 600, 480, 480, 480], "place": "BC", "rate": 2000}, "result": {"double": 0, "half": 360, "overtimeRate": 3000, "pay": 98000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [240, 480, 600, 480, 480, 480], "place": "BC", "rate": 3333}, "result": {"double": 0, "half": 360, "overtimeRate": 5000, "pay": 163320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [721, 1], "place": "BC", "rate": 1775}, "result": {"double": 1, "half": 240, "overtimeRate": 2663, "pay": 24941, "regular": 481}}
+{"request": {"minimumWage": 1700, "minutes": [721, 1], "place": "BC", "rate": 2000}, "result": {"double": 1, "half": 240, "overtimeRate": 3000, "pay": 28100, "regular": 481}}
+{"request": {"minimumWage": 1700, "minutes": [721, 1], "place": "BC", "rate": 3333}, "result": {"double": 1, "half": 240, "overtimeRate": 5000, "pay": 46831, "regular": 481}}
+{"request": {"minimumWage": 1700, "minutes": [1440, 1440, 1440, 1440, 1440, 1440, 1440], "place": "BC", "rate": 1775}, "result": {"double": 5040, "half": 2640, "overtimeRate": 2663, "pay": 486372, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [1440, 1440, 1440, 1440, 1440, 1440, 1440], "place": "BC", "rate": 2000}, "result": {"double": 5040, "half": 2640, "overtimeRate": 3000, "pay": 548000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [1440, 1440, 1440, 1440, 1440, 1440, 1440], "place": "BC", "rate": 3333}, "result": {"double": 5040, "half": 2640, "overtimeRate": 5000, "pay": 913264, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [0], "place": "BC", "rate": 1775}, "result": {"double": 0, "half": 0, "overtimeRate": 2663, "pay": 0, "regular": 0}}
+{"request": {"minimumWage": 1700, "minutes": [0], "place": "BC", "rate": 2000}, "result": {"double": 0, "half": 0, "overtimeRate": 3000, "pay": 0, "regular": 0}}
+{"request": {"minimumWage": 1700, "minutes": [0], "place": "BC", "rate": 3333}, "result": {"double": 0, "half": 0, "overtimeRate": 5000, "pay": 0, "regular": 0}}
+{"request": {"minimumWage": 1700, "minutes": [528, 528, 528, 528, 528], "place": "BC", "rate": 1775}, "result": {"double": 0, "half": 240, "overtimeRate": 2663, "pay": 81652, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [528, 528, 528, 528, 528], "place": "BC", "rate": 2000}, "result": {"double": 0, "half": 240, "overtimeRate": 3000, "pay": 92000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [528, 528, 528, 528, 528], "place": "BC", "rate": 3333}, "result": {"double": 0, "half": 240, "overtimeRate": 5000, "pay": 153320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [576, 576, 576, 576, 576], "place": "BC", "rate": 1775}, "result": {"double": 0, "half": 480, "overtimeRate": 2663, "pay": 92304, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [576, 576, 576, 576, 576], "place": "BC", "rate": 2000}, "result": {"double": 0, "half": 480, "overtimeRate": 3000, "pay": 104000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [576, 576, 576, 576, 576], "place": "BC", "rate": 3333}, "result": {"double": 0, "half": 480, "overtimeRate": 5000, "pay": 173320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [481, 479, 480, 480, 480], "place": "BC", "rate": 1775}, "result": {"double": 0, "half": 1, "overtimeRate": 2663, "pay": 71014, "regular": 2399}}
+{"request": {"minimumWage": 1700, "minutes": [481, 479, 480, 480, 480], "place": "BC", "rate": 2000}, "result": {"double": 0, "half": 1, "overtimeRate": 3000, "pay": 80017, "regular": 2399}}
+{"request": {"minimumWage": 1700, "minutes": [481, 479, 480, 480, 480], "place": "BC", "rate": 3333}, "result": {"double": 0, "half": 1, "overtimeRate": 5000, "pay": 133347, "regular": 2399}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 600, 600], "place": "BC", "rate": 1775}, "result": {"double": 0, "half": 360, "overtimeRate": 2663, "pay": 72778, "regular": 1920}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 600, 600], "place": "BC", "rate": 2000}, "result": {"double": 0, "half": 360, "overtimeRate": 3000, "pay": 82000, "regular": 1920}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 600, 600], "place": "BC", "rate": 3333}, "result": {"double": 0, "half": 360, "overtimeRate": 5000, "pay": 136656, "regular": 1920}}
+{"request": {"minimumWage": 1700, "minutes": [485, 485, 485, 485, 485, 485], "place": "BC", "rate": 1775}, "result": {"double": 0, "half": 510, "overtimeRate": 2663, "pay": 93636, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [485, 485, 485, 485, 485, 485], "place": "BC", "rate": 2000}, "result": {"double": 0, "half": 510, "overtimeRate": 3000, "pay": 105500, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [485, 485, 485, 485, 485, 485], "place": "BC", "rate": 3333}, "result": {"double": 0, "half": 510, "overtimeRate": 5000, "pay": 175820, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480], "place": "MB", "rate": 1775}, "result": {"double": 0, "half": 0, "overtimeRate": 2663, "pay": 71000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480], "place": "MB", "rate": 2000}, "result": {"double": 0, "half": 0, "overtimeRate": 3000, "pay": 80000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480], "place": "MB", "rate": 3333}, "result": {"double": 0, "half": 0, "overtimeRate": 5000, "pay": 133320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 540, 540, 540], "place": "MB", "rate": 1775}, "result": {"double": 0, "half": 300, "overtimeRate": 2663, "pay": 84315, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 540, 540, 540], "place": "MB", "rate": 2000}, "result": {"double": 0, "half": 300, "overtimeRate": 3000, "pay": 95000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 540, 540, 540], "place": "MB", "rate": 3333}, "result": {"double": 0, "half": 300, "overtimeRate": 5000, "pay": 158320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480, 480], "place": "MB", "rate": 1775}, "result": {"double": 0, "half": 480, "overtimeRate": 2663, "pay": 92304, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480, 480], "place": "MB", "rate": 2000}, "result": {"double": 0, "half": 480, "overtimeRate": 3000, "pay": 104000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480, 480], "place": "MB", "rate": 3333}, "result": {"double": 0, "half": 480, "overtimeRate": 5000, "pay": 173320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [600, 360, 600, 360, 600], "place": "MB", "rate": 1775}, "result": {"double": 0, "half": 360, "overtimeRate": 2663, "pay": 79878, "regular": 2160}}
+{"request": {"minimumWage": 1700, "minutes": [600, 360, 600, 360, 600], "place": "MB", "rate": 2000}, "result": {"double": 0, "half": 360, "overtimeRate": 3000, "pay": 90000, "regular": 2160}}
+{"request": {"minimumWage": 1700, "minutes": [600, 360, 600, 360, 600], "place": "MB", "rate": 3333}, "result": {"double": 0, "half": 360, "overtimeRate": 5000, "pay": 149988, "regular": 2160}}
+{"request": {"minimumWage": 1700, "minutes": [420, 360, 480, 420, 420, 480], "place": "MB", "rate": 1775}, "result": {"double": 0, "half": 180, "overtimeRate": 2663, "pay": 78989, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [420, 360, 480, 420, 420, 480], "place": "MB", "rate": 2000}, "result": {"double": 0, "half": 180, "overtimeRate": 3000, "pay": 89000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [420, 360, 480, 420, 420, 480], "place": "MB", "rate": 3333}, "result": {"double": 0, "half": 180, "overtimeRate": 5000, "pay": 148320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [480, 600, 360, 780], "place": "MB", "rate": 1775}, "result": {"double": 0, "half": 420, "overtimeRate": 2663, "pay": 71891, "regular": 1800}}
+{"request": {"minimumWage": 1700, "minutes": [480, 600, 360, 780], "place": "MB", "rate": 2000}, "result": {"double": 0, "half": 420, "overtimeRate": 3000, "pay": 81000, "regular": 1800}}
+{"request": {"minimumWage": 1700, "minutes": [480, 600, 360, 780], "place": "MB", "rate": 3333}, "result": {"double": 0, "half": 420, "overtimeRate": 5000, "pay": 134990, "regular": 1800}}
+{"request": {"minimumWage": 1700, "minutes": [360, 600, 240, 840, 480, 480, 240], "place": "MB", "rate": 1775}, "result": {"double": 0, "half": 840, "overtimeRate": 2663, "pay": 108282, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [360, 600, 240, 840, 480, 480, 240], "place": "MB", "rate": 2000}, "result": {"double": 0, "half": 840, "overtimeRate": 3000, "pay": 122000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [360, 600, 240, 840, 480, 480, 240], "place": "MB", "rate": 3333}, "result": {"double": 0, "half": 840, "overtimeRate": 5000, "pay": 203320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [660, 660, 600, 720, 600, 420], "place": "MB", "rate": 1775}, "result": {"double": 0, "half": 1260, "overtimeRate": 2663, "pay": 126923, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [660, 660, 600, 720, 600, 420], "place": "MB", "rate": 2000}, "result": {"double": 0, "half": 1260, "overtimeRate": 3000, "pay": 143000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [660, 660, 600, 720, 600, 420], "place": "MB", "rate": 3333}, "result": {"double": 0, "half": 1260, "overtimeRate": 5000, "pay": 238320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [240, 480, 600, 480, 480, 480], "place": "MB", "rate": 1775}, "result": {"double": 0, "half": 360, "overtimeRate": 2663, "pay": 86978, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [240, 480, 600, 480, 480, 480], "place": "MB", "rate": 2000}, "result": {"double": 0, "half": 360, "overtimeRate": 3000, "pay": 98000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [240, 480, 600, 480, 480, 480], "place": "MB", "rate": 3333}, "result": {"double": 0, "half": 360, "overtimeRate": 5000, "pay": 163320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [721, 1], "place": "MB", "rate": 1775}, "result": {"double": 0, "half": 241, "overtimeRate": 2663, "pay": 24926, "regular": 481}}
+{"request": {"minimumWage": 1700, "minutes": [721, 1], "place": "MB", "rate": 2000}, "result": {"double": 0, "half": 241, "overtimeRate": 3000, "pay": 28083, "regular": 481}}
+{"request": {"minimumWage": 1700, "minutes": [721, 1], "place": "MB", "rate": 3333}, "result": {"double": 0, "half": 241, "overtimeRate": 5000, "pay": 46803, "regular": 481}}
+{"request": {"minimumWage": 1700, "minutes": [1440, 1440, 1440, 1440, 1440, 1440, 1440], "place": "MB", "rate": 1775}, "result": {"double": 0, "half": 7680, "overtimeRate": 2663, "pay": 411864, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [1440, 1440, 1440, 1440, 1440, 1440, 1440], "place": "MB", "rate": 2000}, "result": {"double": 0, "half": 7680, "overtimeRate": 3000, "pay": 464000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [1440, 1440, 1440, 1440, 1440, 1440, 1440], "place": "MB", "rate": 3333}, "result": {"double": 0, "half": 7680, "overtimeRate": 5000, "pay": 773320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [0], "place": "MB", "rate": 1775}, "result": {"double": 0, "half": 0, "overtimeRate": 2663, "pay": 0, "regular": 0}}
+{"request": {"minimumWage": 1700, "minutes": [0], "place": "MB", "rate": 2000}, "result": {"double": 0, "half": 0, "overtimeRate": 3000, "pay": 0, "regular": 0}}
+{"request": {"minimumWage": 1700, "minutes": [0], "place": "MB", "rate": 3333}, "result": {"double": 0, "half": 0, "overtimeRate": 5000, "pay": 0, "regular": 0}}
+{"request": {"minimumWage": 1700, "minutes": [528, 528, 528, 528, 528], "place": "MB", "rate": 1775}, "result": {"double": 0, "half": 240, "overtimeRate": 2663, "pay": 81652, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [528, 528, 528, 528, 528], "place": "MB", "rate": 2000}, "result": {"double": 0, "half": 240, "overtimeRate": 3000, "pay": 92000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [528, 528, 528, 528, 528], "place": "MB", "rate": 3333}, "result": {"double": 0, "half": 240, "overtimeRate": 5000, "pay": 153320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [576, 576, 576, 576, 576], "place": "MB", "rate": 1775}, "result": {"double": 0, "half": 480, "overtimeRate": 2663, "pay": 92304, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [576, 576, 576, 576, 576], "place": "MB", "rate": 2000}, "result": {"double": 0, "half": 480, "overtimeRate": 3000, "pay": 104000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [576, 576, 576, 576, 576], "place": "MB", "rate": 3333}, "result": {"double": 0, "half": 480, "overtimeRate": 5000, "pay": 173320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [481, 479, 480, 480, 480], "place": "MB", "rate": 1775}, "result": {"double": 0, "half": 1, "overtimeRate": 2663, "pay": 71014, "regular": 2399}}
+{"request": {"minimumWage": 1700, "minutes": [481, 479, 480, 480, 480], "place": "MB", "rate": 2000}, "result": {"double": 0, "half": 1, "overtimeRate": 3000, "pay": 80017, "regular": 2399}}
+{"request": {"minimumWage": 1700, "minutes": [481, 479, 480, 480, 480], "place": "MB", "rate": 3333}, "result": {"double": 0, "half": 1, "overtimeRate": 5000, "pay": 133347, "regular": 2399}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 600, 600], "place": "MB", "rate": 1775}, "result": {"double": 0, "half": 360, "overtimeRate": 2663, "pay": 72778, "regular": 1920}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 600, 600], "place": "MB", "rate": 2000}, "result": {"double": 0, "half": 360, "overtimeRate": 3000, "pay": 82000, "regular": 1920}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 600, 600], "place": "MB", "rate": 3333}, "result": {"double": 0, "half": 360, "overtimeRate": 5000, "pay": 136656, "regular": 1920}}
+{"request": {"minimumWage": 1700, "minutes": [485, 485, 485, 485, 485, 485], "place": "MB", "rate": 1775}, "result": {"double": 0, "half": 510, "overtimeRate": 2663, "pay": 93636, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [485, 485, 485, 485, 485, 485], "place": "MB", "rate": 2000}, "result": {"double": 0, "half": 510, "overtimeRate": 3000, "pay": 105500, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [485, 485, 485, 485, 485, 485], "place": "MB", "rate": 3333}, "result": {"double": 0, "half": 510, "overtimeRate": 5000, "pay": 175820, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480], "place": "NB", "rate": 1775}, "result": {"double": 0, "half": 0, "overtimeRate": 2550, "pay": 71000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480], "place": "NB", "rate": 2000}, "result": {"double": 0, "half": 0, "overtimeRate": 2550, "pay": 80000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480], "place": "NB", "rate": 3333}, "result": {"double": 0, "half": 0, "overtimeRate": 3333, "pay": 133320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 540, 540, 540], "place": "NB", "rate": 1775}, "result": {"double": 0, "half": 60, "overtimeRate": 2550, "pay": 80650, "regular": 2640}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 540, 540, 540], "place": "NB", "rate": 2000}, "result": {"double": 0, "half": 60, "overtimeRate": 2550, "pay": 90550, "regular": 2640}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 540, 540, 540], "place": "NB", "rate": 3333}, "result": {"double": 0, "half": 60, "overtimeRate": 3333, "pay": 149985, "regular": 2640}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480, 480], "place": "NB", "rate": 1775}, "result": {"double": 0, "half": 240, "overtimeRate": 2550, "pay": 88300, "regular": 2640}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480, 480], "place": "NB", "rate": 2000}, "result": {"double": 0, "half": 240, "overtimeRate": 2550, "pay": 98200, "regular": 2640}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480, 480], "place": "NB", "rate": 3333}, "result": {"double": 0, "half": 240, "overtimeRate": 3333, "pay": 159984, "regular": 2640}}
+{"request": {"minimumWage": 1700, "minutes": [600, 360, 600, 360, 600], "place": "NB", "rate": 1775}, "result": {"double": 0, "half": 0, "overtimeRate": 2550, "pay": 74550, "regular": 2520}}
+{"request": {"minimumWage": 1700, "minutes": [600, 360, 600, 360, 600], "place": "NB", "rate": 2000}, "result": {"double": 0, "half": 0, "overtimeRate": 2550, "pay": 84000, "regular": 2520}}
+{"request": {"minimumWage": 1700, "minutes": [600, 360, 600, 360, 600], "place": "NB", "rate": 3333}, "result": {"double": 0, "half": 0, "overtimeRate": 3333, "pay": 139986, "regular": 2520}}
+{"request": {"minimumWage": 1700, "minutes": [420, 360, 480, 420, 420, 480], "place": "NB", "rate": 1775}, "result": {"double": 0, "half": 0, "overtimeRate": 2550, "pay": 76325, "regular": 2580}}
+{"request": {"minimumWage": 1700, "minutes": [420, 360, 480, 420, 420, 480], "place": "NB", "rate": 2000}, "result": {"double": 0, "half": 0, "overtimeRate": 2550, "pay": 86000, "regular": 2580}}
+{"request": {"minimumWage": 1700, "minutes": [420, 360, 480, 420, 420, 480], "place": "NB", "rate": 3333}, "result": {"double": 0, "half": 0, "overtimeRate": 3333, "pay": 143319, "regular": 2580}}
+{"request": {"minimumWage": 1700, "minutes": [480, 600, 360, 780], "place": "NB", "rate": 1775}, "result": {"double": 0, "half": 0, "overtimeRate": 2550, "pay": 65675, "regular": 2220}}
+{"request": {"minimumWage": 1700, "minutes": [480, 600, 360, 780], "place": "NB", "rate": 2000}, "result": {"double": 0, "half": 0, "overtimeRate": 2550, "pay": 74000, "regular": 2220}}
+{"request": {"minimumWage": 1700, "minutes": [480, 600, 360, 780], "place": "NB", "rate": 3333}, "result": {"double": 0, "half": 0, "overtimeRate": 3333, "pay": 123321, "regular": 2220}}
+{"request": {"minimumWage": 1700, "minutes": [360, 600, 240, 840, 480, 480, 240], "place": "NB", "rate": 1775}, "result": {"double": 0, "half": 600, "overtimeRate": 2550, "pay": 103600, "regular": 2640}}
+{"request": {"minimumWage": 1700, "minutes": [360, 600, 240, 840, 480, 480, 240], "place": "NB", "rate": 2000}, "result": {"double": 0, "half": 600, "overtimeRate": 2550, "pay": 113500, "regular": 2640}}
+{"request": {"minimumWage": 1700, "minutes": [360, 600, 240, 840, 480, 480, 240], "place": "NB", "rate": 3333}, "result": {"double": 0, "half": 600, "overtimeRate": 3333, "pay": 179982, "regular": 2640}}
+{"request": {"minimumWage": 1700, "minutes": [660, 660, 600, 720, 600, 420], "place": "NB", "rate": 1775}, "result": {"double": 0, "half": 1020, "overtimeRate": 2550, "pay": 121450, "regular": 2640}}
+{"request": {"minimumWage": 1700, "minutes": [660, 660, 600, 720, 600, 420], "place": "NB", "rate": 2000}, "result": {"double": 0, "half": 1020, "overtimeRate": 2550, "pay": 131350, "regular": 2640}}
+{"request": {"minimumWage": 1700, "minutes": [660, 660, 600, 720, 600, 420], "place": "NB", "rate": 3333}, "result": {"double": 0, "half": 1020, "overtimeRate": 3333, "pay": 203313, "regular": 2640}}
+{"request": {"minimumWage": 1700, "minutes": [240, 480, 600, 480, 480, 480], "place": "NB", "rate": 1775}, "result": {"double": 0, "half": 120, "overtimeRate": 2550, "pay": 83200, "regular": 2640}}
+{"request": {"minimumWage": 1700, "minutes": [240, 480, 600, 480, 480, 480], "place": "NB", "rate": 2000}, "result": {"double": 0, "half": 120, "overtimeRate": 2550, "pay": 93100, "regular": 2640}}
+{"request": {"minimumWage": 1700, "minutes": [240, 480, 600, 480, 480, 480], "place": "NB", "rate": 3333}, "result": {"double": 0, "half": 120, "overtimeRate": 3333, "pay": 153318, "regular": 2640}}
+{"request": {"minimumWage": 1700, "minutes": [721, 1], "place": "NB", "rate": 1775}, "result": {"double": 0, "half": 0, "overtimeRate": 2550, "pay": 21359, "regular": 722}}
+{"request": {"minimumWage": 1700, "minutes": [721, 1], "place": "NB", "rate": 2000}, "result": {"double": 0, "half": 0, "overtimeRate": 2550, "pay": 24067, "regular": 722}}
+{"request": {"minimumWage": 1700, "minutes": [721, 1], "place": "NB", "rate": 3333}, "result": {"double": 0, "half": 0, "overtimeRate": 3333, "pay": 40107, "regular": 722}}
+{"request": {"minimumWage": 1700, "minutes": [1440, 1440, 1440, 1440, 1440, 1440, 1440], "place": "NB", "rate": 1775}, "result": {"double": 0, "half": 7440, "overtimeRate": 2550, "pay": 394300, "regular": 2640}}
+{"request": {"minimumWage": 1700, "minutes": [1440, 1440, 1440, 1440, 1440, 1440, 1440], "place": "NB", "rate": 2000}, "result": {"double": 0, "half": 7440, "overtimeRate": 2550, "pay": 404200, "regular": 2640}}
+{"request": {"minimumWage": 1700, "minutes": [1440, 1440, 1440, 1440, 1440, 1440, 1440], "place": "NB", "rate": 3333}, "result": {"double": 0, "half": 7440, "overtimeRate": 3333, "pay": 559944, "regular": 2640}}
+{"request": {"minimumWage": 1700, "minutes": [0], "place": "NB", "rate": 1775}, "result": {"double": 0, "half": 0, "overtimeRate": 2550, "pay": 0, "regular": 0}}
+{"request": {"minimumWage": 1700, "minutes": [0], "place": "NB", "rate": 2000}, "result": {"double": 0, "half": 0, "overtimeRate": 2550, "pay": 0, "regular": 0}}
+{"request": {"minimumWage": 1700, "minutes": [0], "place": "NB", "rate": 3333}, "result": {"double": 0, "half": 0, "overtimeRate": 3333, "pay": 0, "regular": 0}}
+{"request": {"minimumWage": 1700, "minutes": [528, 528, 528, 528, 528], "place": "NB", "rate": 1775}, "result": {"double": 0, "half": 0, "overtimeRate": 2550, "pay": 78100, "regular": 2640}}
+{"request": {"minimumWage": 1700, "minutes": [528, 528, 528, 528, 528], "place": "NB", "rate": 2000}, "result": {"double": 0, "half": 0, "overtimeRate": 2550, "pay": 88000, "regular": 2640}}
+{"request": {"minimumWage": 1700, "minutes": [528, 528, 528, 528, 528], "place": "NB", "rate": 3333}, "result": {"double": 0, "half": 0, "overtimeRate": 3333, "pay": 146652, "regular": 2640}}
+{"request": {"minimumWage": 1700, "minutes": [576, 576, 576, 576, 576], "place": "NB", "rate": 1775}, "result": {"double": 0, "half": 240, "overtimeRate": 2550, "pay": 88300, "regular": 2640}}
+{"request": {"minimumWage": 1700, "minutes": [576, 576, 576, 576, 576], "place": "NB", "rate": 2000}, "result": {"double": 0, "half": 240, "overtimeRate": 2550, "pay": 98200, "regular": 2640}}
+{"request": {"minimumWage": 1700, "minutes": [576, 576, 576, 576, 576], "place": "NB", "rate": 3333}, "result": {"double": 0, "half": 240, "overtimeRate": 3333, "pay": 159984, "regular": 2640}}
+{"request": {"minimumWage": 1700, "minutes": [481, 479, 480, 480, 480], "place": "NB", "rate": 1775}, "result": {"double": 0, "half": 0, "overtimeRate": 2550, "pay": 71000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [481, 479, 480, 480, 480], "place": "NB", "rate": 2000}, "result": {"double": 0, "half": 0, "overtimeRate": 2550, "pay": 80000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [481, 479, 480, 480, 480], "place": "NB", "rate": 3333}, "result": {"double": 0, "half": 0, "overtimeRate": 3333, "pay": 133320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 600, 600], "place": "NB", "rate": 1775}, "result": {"double": 0, "half": 0, "overtimeRate": 2550, "pay": 67450, "regular": 2280}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 600, 600], "place": "NB", "rate": 2000}, "result": {"double": 0, "half": 0, "overtimeRate": 2550, "pay": 76000, "regular": 2280}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 600, 600], "place": "NB", "rate": 3333}, "result": {"double": 0, "half": 0, "overtimeRate": 3333, "pay": 126654, "regular": 2280}}
+{"request": {"minimumWage": 1700, "minutes": [485, 485, 485, 485, 485, 485], "place": "NB", "rate": 1775}, "result": {"double": 0, "half": 270, "overtimeRate": 2550, "pay": 89575, "regular": 2640}}
+{"request": {"minimumWage": 1700, "minutes": [485, 485, 485, 485, 485, 485], "place": "NB", "rate": 2000}, "result": {"double": 0, "half": 270, "overtimeRate": 2550, "pay": 99475, "regular": 2640}}
+{"request": {"minimumWage": 1700, "minutes": [485, 485, 485, 485, 485, 485], "place": "NB", "rate": 3333}, "result": {"double": 0, "half": 270, "overtimeRate": 3333, "pay": 161651, "regular": 2640}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480], "place": "NL", "rate": 1775}, "result": {"double": 0, "half": 0, "overtimeRate": 2550, "pay": 71000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480], "place": "NL", "rate": 2000}, "result": {"double": 0, "half": 0, "overtimeRate": 2550, "pay": 80000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480], "place": "NL", "rate": 3333}, "result": {"double": 0, "half": 0, "overtimeRate": 3333, "pay": 133320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 540, 540, 540], "place": "NL", "rate": 1775}, "result": {"double": 0, "half": 300, "overtimeRate": 2550, "pay": 83750, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 540, 540, 540], "place": "NL", "rate": 2000}, "result": {"double": 0, "half": 300, "overtimeRate": 2550, "pay": 92750, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 540, 540, 540], "place": "NL", "rate": 3333}, "result": {"double": 0, "half": 300, "overtimeRate": 3333, "pay": 149985, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480, 480], "place": "NL", "rate": 1775}, "result": {"double": 0, "half": 480, "overtimeRate": 2550, "pay": 91400, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480, 480], "place": "NL", "rate": 2000}, "result": {"double": 0, "half": 480, "overtimeRate": 2550, "pay": 100400, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480, 480], "place": "NL", "rate": 3333}, "result": {"double": 0, "half": 480, "overtimeRate": 3333, "pay": 159984, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [600, 360, 600, 360, 600], "place": "NL", "rate": 1775}, "result": {"double": 0, "half": 120, "overtimeRate": 2550, "pay": 76100, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [600, 360, 600, 360, 600], "place": "NL", "rate": 2000}, "result": {"double": 0, "half": 120, "overtimeRate": 2550, "pay": 85100, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [600, 360, 600, 360, 600], "place": "NL", "rate": 3333}, "result": {"double": 0, "half": 120, "overtimeRate": 3333, "pay": 139986, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [420, 360, 480, 420, 420, 480], "place": "NL", "rate": 1775}, "result": {"double": 0, "half": 180, "overtimeRate": 2550, "pay": 78650, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [420, 360, 480, 420, 420, 480], "place": "NL", "rate": 2000}, "result": {"double": 0, "half": 180, "overtimeRate": 2550, "pay": 87650, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [420, 360, 480, 420, 420, 480], "place": "NL", "rate": 3333}, "result": {"double": 0, "half": 180, "overtimeRate": 3333, "pay": 143319, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [480, 600, 360, 780], "place": "NL", "rate": 1775}, "result": {"double": 0, "half": 0, "overtimeRate": 2550, "pay": 65675, "regular": 2220}}
+{"request": {"minimumWage": 1700, "minutes": [480, 600, 360, 780], "place": "NL", "rate": 2000}, "result": {"double": 0, "half": 0, "overtimeRate": 2550, "pay": 74000, "regular": 2220}}
+{"request": {"minimumWage": 1700, "minutes": [480, 600, 360, 780], "place": "NL", "rate": 3333}, "result": {"double": 0, "half": 0, "overtimeRate": 3333, "pay": 123321, "regular": 2220}}
+{"request": {"minimumWage": 1700, "minutes": [360, 600, 240, 840, 480, 480, 240], "place": "NL", "rate": 1775}, "result": {"double": 0, "half": 840, "overtimeRate": 2550, "pay": 106700, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [360, 600, 240, 840, 480, 480, 240], "place": "NL", "rate": 2000}, "result": {"double": 0, "half": 840, "overtimeRate": 2550, "pay": 115700, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [360, 600, 240, 840, 480, 480, 240], "place": "NL", "rate": 3333}, "result": {"double": 0, "half": 840, "overtimeRate": 3333, "pay": 179982, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [660, 660, 600, 720, 600, 420], "place": "NL", "rate": 1775}, "result": {"double": 0, "half": 1260, "overtimeRate": 2550, "pay": 124550, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [660, 660, 600, 720, 600, 420], "place": "NL", "rate": 2000}, "result": {"double": 0, "half": 1260, "overtimeRate": 2550, "pay": 133550, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [660, 660, 600, 720, 600, 420], "place": "NL", "rate": 3333}, "result": {"double": 0, "half": 1260, "overtimeRate": 3333, "pay": 203313, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [240, 480, 600, 480, 480, 480], "place": "NL", "rate": 1775}, "result": {"double": 0, "half": 360, "overtimeRate": 2550, "pay": 86300, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [240, 480, 600, 480, 480, 480], "place": "NL", "rate": 2000}, "result": {"double": 0, "half": 360, "overtimeRate": 2550, "pay": 95300, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [240, 480, 600, 480, 480, 480], "place": "NL", "rate": 3333}, "result": {"double": 0, "half": 360, "overtimeRate": 3333, "pay": 153318, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [721, 1], "place": "NL", "rate": 1775}, "result": {"double": 0, "half": 0, "overtimeRate": 2550, "pay": 21359, "regular": 722}}
+{"request": {"minimumWage": 1700, "minutes": [721, 1], "place": "NL", "rate": 2000}, "result": {"double": 0, "half": 0, "overtimeRate": 2550, "pay": 24067, "regular": 722}}
+{"request": {"minimumWage": 1700, "minutes": [721, 1], "place": "NL", "rate": 3333}, "result": {"double": 0, "half": 0, "overtimeRate": 3333, "pay": 40107, "regular": 722}}
+{"request": {"minimumWage": 1700, "minutes": [1440, 1440, 1440, 1440, 1440, 1440, 1440], "place": "NL", "rate": 1775}, "result": {"double": 0, "half": 7680, "overtimeRate": 2550, "pay": 397400, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [1440, 1440, 1440, 1440, 1440, 1440, 1440], "place": "NL", "rate": 2000}, "result": {"double": 0, "half": 7680, "overtimeRate": 2550, "pay": 406400, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [1440, 1440, 1440, 1440, 1440, 1440, 1440], "place": "NL", "rate": 3333}, "result": {"double": 0, "half": 7680, "overtimeRate": 3333, "pay": 559944, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [0], "place": "NL", "rate": 1775}, "result": {"double": 0, "half": 0, "overtimeRate": 2550, "pay": 0, "regular": 0}}
+{"request": {"minimumWage": 1700, "minutes": [0], "place": "NL", "rate": 2000}, "result": {"double": 0, "half": 0, "overtimeRate": 2550, "pay": 0, "regular": 0}}
+{"request": {"minimumWage": 1700, "minutes": [0], "place": "NL", "rate": 3333}, "result": {"double": 0, "half": 0, "overtimeRate": 3333, "pay": 0, "regular": 0}}
+{"request": {"minimumWage": 1700, "minutes": [528, 528, 528, 528, 528], "place": "NL", "rate": 1775}, "result": {"double": 0, "half": 240, "overtimeRate": 2550, "pay": 81200, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [528, 528, 528, 528, 528], "place": "NL", "rate": 2000}, "result": {"double": 0, "half": 240, "overtimeRate": 2550, "pay": 90200, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [528, 528, 528, 528, 528], "place": "NL", "rate": 3333}, "result": {"double": 0, "half": 240, "overtimeRate": 3333, "pay": 146652, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [576, 576, 576, 576, 576], "place": "NL", "rate": 1775}, "result": {"double": 0, "half": 480, "overtimeRate": 2550, "pay": 91400, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [576, 576, 576, 576, 576], "place": "NL", "rate": 2000}, "result": {"double": 0, "half": 480, "overtimeRate": 2550, "pay": 100400, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [576, 576, 576, 576, 576], "place": "NL", "rate": 3333}, "result": {"double": 0, "half": 480, "overtimeRate": 3333, "pay": 159984, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [481, 479, 480, 480, 480], "place": "NL", "rate": 1775}, "result": {"double": 0, "half": 0, "overtimeRate": 2550, "pay": 71000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [481, 479, 480, 480, 480], "place": "NL", "rate": 2000}, "result": {"double": 0, "half": 0, "overtimeRate": 2550, "pay": 80000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [481, 479, 480, 480, 480], "place": "NL", "rate": 3333}, "result": {"double": 0, "half": 0, "overtimeRate": 3333, "pay": 133320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 600, 600], "place": "NL", "rate": 1775}, "result": {"double": 0, "half": 0, "overtimeRate": 2550, "pay": 67450, "regular": 2280}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 600, 600], "place": "NL", "rate": 2000}, "result": {"double": 0, "half": 0, "overtimeRate": 2550, "pay": 76000, "regular": 2280}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 600, 600], "place": "NL", "rate": 3333}, "result": {"double": 0, "half": 0, "overtimeRate": 3333, "pay": 126654, "regular": 2280}}
+{"request": {"minimumWage": 1700, "minutes": [485, 485, 485, 485, 485, 485], "place": "NL", "rate": 1775}, "result": {"double": 0, "half": 510, "overtimeRate": 2550, "pay": 92675, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [485, 485, 485, 485, 485, 485], "place": "NL", "rate": 2000}, "result": {"double": 0, "half": 510, "overtimeRate": 2550, "pay": 101675, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [485, 485, 485, 485, 485, 485], "place": "NL", "rate": 3333}, "result": {"double": 0, "half": 510, "overtimeRate": 3333, "pay": 161651, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480], "place": "NS", "rate": 1775}, "result": {"double": 0, "half": 0, "overtimeRate": 2663, "pay": 71000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480], "place": "NS", "rate": 2000}, "result": {"double": 0, "half": 0, "overtimeRate": 3000, "pay": 80000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480], "place": "NS", "rate": 3333}, "result": {"double": 0, "half": 0, "overtimeRate": 5000, "pay": 133320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 540, 540, 540], "place": "NS", "rate": 1775}, "result": {"double": 0, "half": 0, "overtimeRate": 2663, "pay": 79875, "regular": 2700}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 540, 540, 540], "place": "NS", "rate": 2000}, "result": {"double": 0, "half": 0, "overtimeRate": 3000, "pay": 90000, "regular": 2700}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 540, 540, 540], "place": "NS", "rate": 3333}, "result": {"double": 0, "half": 0, "overtimeRate": 5000, "pay": 149985, "regular": 2700}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480, 480], "place": "NS", "rate": 1775}, "result": {"double": 0, "half": 0, "overtimeRate": 2663, "pay": 85200, "regular": 2880}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480, 480], "place": "NS", "rate": 2000}, "result": {"double": 0, "half": 0, "overtimeRate": 3000, "pay": 96000, "regular": 2880}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480, 480], "place": "NS", "rate": 3333}, "result": {"double": 0, "half": 0, "overtimeRate": 5000, "pay": 159984, "regular": 2880}}
+{"request": {"minimumWage": 1700, "minutes": [600, 360, 600, 360, 600], "place": "NS", "rate": 1775}, "result": {"double": 0, "half": 0, "overtimeRate": 2663, "pay": 74550, "regular": 2520}}
+{"request": {"minimumWage": 1700, "minutes": [600, 360, 600, 360, 600], "place": "NS", "rate": 2000}, "result": {"double": 0, "half": 0, "overtimeRate": 3000, "pay": 84000, "regular": 2520}}
+{"request": {"minimumWage": 1700, "minutes": [600, 360, 600, 360, 600], "place": "NS", "rate": 3333}, "result": {"double": 0, "half": 0, "overtimeRate": 5000, "pay": 139986, "regular": 2520}}
+{"request": {"minimumWage": 1700, "minutes": [420, 360, 480, 420, 420, 480], "place": "NS", "rate": 1775}, "result": {"double": 0, "half": 0, "overtimeRate": 2663, "pay": 76325, "regular": 2580}}
+{"request": {"minimumWage": 1700, "minutes": [420, 360, 480, 420, 420, 480], "place": "NS", "rate": 2000}, "result": {"double": 0, "half": 0, "overtimeRate": 3000, "pay": 86000, "regular": 2580}}
+{"request": {"minimumWage": 1700, "minutes": [420, 360, 480, 420, 420, 480], "place": "NS", "rate": 3333}, "result": {"double": 0, "half": 0, "overtimeRate": 5000, "pay": 143319, "regular": 2580}}
+{"request": {"minimumWage": 1700, "minutes": [480, 600, 360, 780], "place": "NS", "rate": 1775}, "result": {"double": 0, "half": 0, "overtimeRate": 2663, "pay": 65675, "regular": 2220}}
+{"request": {"minimumWage": 1700, "minutes": [480, 600, 360, 780], "place": "NS", "rate": 2000}, "result": {"double": 0, "half": 0, "overtimeRate": 3000, "pay": 74000, "regular": 2220}}
+{"request": {"minimumWage": 1700, "minutes": [480, 600, 360, 780], "place": "NS", "rate": 3333}, "result": {"double": 0, "half": 0, "overtimeRate": 5000, "pay": 123321, "regular": 2220}}
+{"request": {"minimumWage": 1700, "minutes": [360, 600, 240, 840, 480, 480, 240], "place": "NS", "rate": 1775}, "result": {"double": 0, "half": 360, "overtimeRate": 2663, "pay": 101178, "regular": 2880}}
+{"request": {"minimumWage": 1700, "minutes": [360, 600, 240, 840, 480, 480, 240], "place": "NS", "rate": 2000}, "result": {"double": 0, "half": 360, "overtimeRate": 3000, "pay": 114000, "regular": 2880}}
+{"request": {"minimumWage": 1700, "minutes": [360, 600, 240, 840, 480, 480, 240], "place": "NS", "rate": 3333}, "result": {"double": 0, "half": 360, "overtimeRate": 5000, "pay": 189984, "regular": 2880}}
+{"request": {"minimumWage": 1700, "minutes": [660, 660, 600, 720, 600, 420], "place": "NS", "rate": 1775}, "result": {"double": 0, "half": 780, "overtimeRate": 2663, "pay": 119819, "regular": 2880}}
+{"request": {"minimumWage": 1700, "minutes": [660, 660, 600, 720, 600, 420], "place": "NS", "rate": 2000}, "result": {"double": 0, "half": 780, "overtimeRate": 3000, "pay": 135000, "regular": 2880}}
+{"request": {"minimumWage": 1700, "minutes": [660, 660, 600, 720, 600, 420], "place": "NS", "rate": 3333}, "result": {"double": 0, "half": 780, "overtimeRate": 5000, "pay": 224984, "regular": 2880}}
+{"request": {"minimumWage": 1700, "minutes": [240, 480, 600, 480, 480, 480], "place": "NS", "rate": 1775}, "result": {"double": 0, "half": 0, "overtimeRate": 2663, "pay": 81650, "regular": 2760}}
+{"request": {"minimumWage": 1700, "minutes": [240, 480, 600, 480, 480, 480], "place": "NS", "rate": 2000}, "result": {"double": 0, "half": 0, "overtimeRate": 3000, "pay": 92000, "regular": 2760}}
+{"request": {"minimumWage": 1700, "minutes": [240, 480, 600, 480, 480, 480], "place": "NS", "rate": 3333}, "result": {"double": 0, "half": 0, "overtimeRate": 5000, "pay": 153318, "regular": 2760}}
+{"request": {"minimumWage": 1700, "minutes": [721, 1], "place": "NS", "rate": 1775}, "result": {"double": 0, "half": 0, "overtimeRate": 2663, "pay": 21359, "regular": 722}}
+{"request": {"minimumWage": 1700, "minutes": [721, 1], "place": "NS", "rate": 2000}, "result": {"double": 0, "half": 0, "overtimeRate": 3000, "pay": 24067, "regular": 722}}
+{"request": {"minimumWage": 1700, "minutes": [721, 1], "place": "NS", "rate": 3333}, "result": {"double": 0, "half": 0, "overtimeRate": 5000, "pay": 40107, "regular": 722}}
+{"request": {"minimumWage": 1700, "minutes": [1440, 1440, 1440, 1440, 1440, 1440, 1440], "place": "NS", "rate": 1775}, "result": {"double": 0, "half": 7200, "overtimeRate": 2663, "pay": 404760, "regular": 2880}}
+{"request": {"minimumWage": 1700, "minutes": [1440, 1440, 1440, 1440, 1440, 1440, 1440], "place": "NS", "rate": 2000}, "result": {"double": 0, "half": 7200, "overtimeRate": 3000, "pay": 456000, "regular": 2880}}
+{"request": {"minimumWage": 1700, "minutes": [1440, 1440, 1440, 1440, 1440, 1440, 1440], "place": "NS", "rate": 3333}, "result": {"double": 0, "half": 7200, "overtimeRate": 5000, "pay": 759984, "regular": 2880}}
+{"request": {"minimumWage": 1700, "minutes": [0], "place": "NS", "rate": 1775}, "result": {"double": 0, "half": 0, "overtimeRate": 2663, "pay": 0, "regular": 0}}
+{"request": {"minimumWage": 1700, "minutes": [0], "place": "NS", "rate": 2000}, "result": {"double": 0, "half": 0, "overtimeRate": 3000, "pay": 0, "regular": 0}}
+{"request": {"minimumWage": 1700, "minutes": [0], "place": "NS", "rate": 3333}, "result": {"double": 0, "half": 0, "overtimeRate": 5000, "pay": 0, "regular": 0}}
+{"request": {"minimumWage": 1700, "minutes": [528, 528, 528, 528, 528], "place": "NS", "rate": 1775}, "result": {"double": 0, "half": 0, "overtimeRate": 2663, "pay": 78100, "regular": 2640}}
+{"request": {"minimumWage": 1700, "minutes": [528, 528, 528, 528, 528], "place": "NS", "rate": 2000}, "result": {"double": 0, "half": 0, "overtimeRate": 3000, "pay": 88000, "regular": 2640}}
+{"request": {"minimumWage": 1700, "minutes": [528, 528, 528, 528, 528], "place": "NS", "rate": 3333}, "result": {"double": 0, "half": 0, "overtimeRate": 5000, "pay": 146652, "regular": 2640}}
+{"request": {"minimumWage": 1700, "minutes": [576, 576, 576, 576, 576], "place": "NS", "rate": 1775}, "result": {"double": 0, "half": 0, "overtimeRate": 2663, "pay": 85200, "regular": 2880}}
+{"request": {"minimumWage": 1700, "minutes": [576, 576, 576, 576, 576], "place": "NS", "rate": 2000}, "result": {"double": 0, "half": 0, "overtimeRate": 3000, "pay": 96000, "regular": 2880}}
+{"request": {"minimumWage": 1700, "minutes": [576, 576, 576, 576, 576], "place": "NS", "rate": 3333}, "result": {"double": 0, "half": 0, "overtimeRate": 5000, "pay": 159984, "regular": 2880}}
+{"request": {"minimumWage": 1700, "minutes": [481, 479, 480, 480, 480], "place": "NS", "rate": 1775}, "result": {"double": 0, "half": 0, "overtimeRate": 2663, "pay": 71000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [481, 479, 480, 480, 480], "place": "NS", "rate": 2000}, "result": {"double": 0, "half": 0, "overtimeRate": 3000, "pay": 80000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [481, 479, 480, 480, 480], "place": "NS", "rate": 3333}, "result": {"double": 0, "half": 0, "overtimeRate": 5000, "pay": 133320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 600, 600], "place": "NS", "rate": 1775}, "result": {"double": 0, "half": 0, "overtimeRate": 2663, "pay": 67450, "regular": 2280}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 600, 600], "place": "NS", "rate": 2000}, "result": {"double": 0, "half": 0, "overtimeRate": 3000, "pay": 76000, "regular": 2280}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 600, 600], "place": "NS", "rate": 3333}, "result": {"double": 0, "half": 0, "overtimeRate": 5000, "pay": 126654, "regular": 2280}}
+{"request": {"minimumWage": 1700, "minutes": [485, 485, 485, 485, 485, 485], "place": "NS", "rate": 1775}, "result": {"double": 0, "half": 30, "overtimeRate": 2663, "pay": 86532, "regular": 2880}}
+{"request": {"minimumWage": 1700, "minutes": [485, 485, 485, 485, 485, 485], "place": "NS", "rate": 2000}, "result": {"double": 0, "half": 30, "overtimeRate": 3000, "pay": 97500, "regular": 2880}}
+{"request": {"minimumWage": 1700, "minutes": [485, 485, 485, 485, 485, 485], "place": "NS", "rate": 3333}, "result": {"double": 0, "half": 30, "overtimeRate": 5000, "pay": 162484, "regular": 2880}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480], "place": "NU", "rate": 1775}, "result": {"double": 0, "half": 0, "overtimeRate": 2663, "pay": 71000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480], "place": "NU", "rate": 2000}, "result": {"double": 0, "half": 0, "overtimeRate": 3000, "pay": 80000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480], "place": "NU", "rate": 3333}, "result": {"double": 0, "half": 0, "overtimeRate": 5000, "pay": 133320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 540, 540, 540], "place": "NU", "rate": 1775}, "result": {"double": 0, "half": 300, "overtimeRate": 2663, "pay": 84315, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 540, 540, 540], "place": "NU", "rate": 2000}, "result": {"double": 0, "half": 300, "overtimeRate": 3000, "pay": 95000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 540, 540, 540], "place": "NU", "rate": 3333}, "result": {"double": 0, "half": 300, "overtimeRate": 5000, "pay": 158320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480, 480], "place": "NU", "rate": 1775}, "result": {"double": 0, "half": 480, "overtimeRate": 2663, "pay": 92304, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480, 480], "place": "NU", "rate": 2000}, "result": {"double": 0, "half": 480, "overtimeRate": 3000, "pay": 104000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480, 480], "place": "NU", "rate": 3333}, "result": {"double": 0, "half": 480, "overtimeRate": 5000, "pay": 173320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [600, 360, 600, 360, 600], "place": "NU", "rate": 1775}, "result": {"double": 0, "half": 360, "overtimeRate": 2663, "pay": 79878, "regular": 2160}}
+{"request": {"minimumWage": 1700, "minutes": [600, 360, 600, 360, 600], "place": "NU", "rate": 2000}, "result": {"double": 0, "half": 360, "overtimeRate": 3000, "pay": 90000, "regular": 2160}}
+{"request": {"minimumWage": 1700, "minutes": [600, 360, 600, 360, 600], "place": "NU", "rate": 3333}, "result": {"double": 0, "half": 360, "overtimeRate": 5000, "pay": 149988, "regular": 2160}}
+{"request": {"minimumWage": 1700, "minutes": [420, 360, 480, 420, 420, 480], "place": "NU", "rate": 1775}, "result": {"double": 0, "half": 180, "overtimeRate": 2663, "pay": 78989, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [420, 360, 480, 420, 420, 480], "place": "NU", "rate": 2000}, "result": {"double": 0, "half": 180, "overtimeRate": 3000, "pay": 89000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [420, 360, 480, 420, 420, 480], "place": "NU", "rate": 3333}, "result": {"double": 0, "half": 180, "overtimeRate": 5000, "pay": 148320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [480, 600, 360, 780], "place": "NU", "rate": 1775}, "result": {"double": 0, "half": 420, "overtimeRate": 2663, "pay": 71891, "regular": 1800}}
+{"request": {"minimumWage": 1700, "minutes": [480, 600, 360, 780], "place": "NU", "rate": 2000}, "result": {"double": 0, "half": 420, "overtimeRate": 3000, "pay": 81000, "regular": 1800}}
+{"request": {"minimumWage": 1700, "minutes": [480, 600, 360, 780], "place": "NU", "rate": 3333}, "result": {"double": 0, "half": 420, "overtimeRate": 5000, "pay": 134990, "regular": 1800}}
+{"request": {"minimumWage": 1700, "minutes": [360, 600, 240, 840, 480, 480, 240], "place": "NU", "rate": 1775}, "result": {"double": 0, "half": 840, "overtimeRate": 2663, "pay": 108282, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [360, 600, 240, 840, 480, 480, 240], "place": "NU", "rate": 2000}, "result": {"double": 0, "half": 840, "overtimeRate": 3000, "pay": 122000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [360, 600, 240, 840, 480, 480, 240], "place": "NU", "rate": 3333}, "result": {"double": 0, "half": 840, "overtimeRate": 5000, "pay": 203320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [660, 660, 600, 720, 600, 420], "place": "NU", "rate": 1775}, "result": {"double": 0, "half": 1260, "overtimeRate": 2663, "pay": 126923, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [660, 660, 600, 720, 600, 420], "place": "NU", "rate": 2000}, "result": {"double": 0, "half": 1260, "overtimeRate": 3000, "pay": 143000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [660, 660, 600, 720, 600, 420], "place": "NU", "rate": 3333}, "result": {"double": 0, "half": 1260, "overtimeRate": 5000, "pay": 238320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [240, 480, 600, 480, 480, 480], "place": "NU", "rate": 1775}, "result": {"double": 0, "half": 360, "overtimeRate": 2663, "pay": 86978, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [240, 480, 600, 480, 480, 480], "place": "NU", "rate": 2000}, "result": {"double": 0, "half": 360, "overtimeRate": 3000, "pay": 98000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [240, 480, 600, 480, 480, 480], "place": "NU", "rate": 3333}, "result": {"double": 0, "half": 360, "overtimeRate": 5000, "pay": 163320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [721, 1], "place": "NU", "rate": 1775}, "result": {"double": 0, "half": 241, "overtimeRate": 2663, "pay": 24926, "regular": 481}}
+{"request": {"minimumWage": 1700, "minutes": [721, 1], "place": "NU", "rate": 2000}, "result": {"double": 0, "half": 241, "overtimeRate": 3000, "pay": 28083, "regular": 481}}
+{"request": {"minimumWage": 1700, "minutes": [721, 1], "place": "NU", "rate": 3333}, "result": {"double": 0, "half": 241, "overtimeRate": 5000, "pay": 46803, "regular": 481}}
+{"request": {"minimumWage": 1700, "minutes": [1440, 1440, 1440, 1440, 1440, 1440, 1440], "place": "NU", "rate": 1775}, "result": {"double": 0, "half": 7680, "overtimeRate": 2663, "pay": 411864, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [1440, 1440, 1440, 1440, 1440, 1440, 1440], "place": "NU", "rate": 2000}, "result": {"double": 0, "half": 7680, "overtimeRate": 3000, "pay": 464000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [1440, 1440, 1440, 1440, 1440, 1440, 1440], "place": "NU", "rate": 3333}, "result": {"double": 0, "half": 7680, "overtimeRate": 5000, "pay": 773320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [0], "place": "NU", "rate": 1775}, "result": {"double": 0, "half": 0, "overtimeRate": 2663, "pay": 0, "regular": 0}}
+{"request": {"minimumWage": 1700, "minutes": [0], "place": "NU", "rate": 2000}, "result": {"double": 0, "half": 0, "overtimeRate": 3000, "pay": 0, "regular": 0}}
+{"request": {"minimumWage": 1700, "minutes": [0], "place": "NU", "rate": 3333}, "result": {"double": 0, "half": 0, "overtimeRate": 5000, "pay": 0, "regular": 0}}
+{"request": {"minimumWage": 1700, "minutes": [528, 528, 528, 528, 528], "place": "NU", "rate": 1775}, "result": {"double": 0, "half": 240, "overtimeRate": 2663, "pay": 81652, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [528, 528, 528, 528, 528], "place": "NU", "rate": 2000}, "result": {"double": 0, "half": 240, "overtimeRate": 3000, "pay": 92000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [528, 528, 528, 528, 528], "place": "NU", "rate": 3333}, "result": {"double": 0, "half": 240, "overtimeRate": 5000, "pay": 153320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [576, 576, 576, 576, 576], "place": "NU", "rate": 1775}, "result": {"double": 0, "half": 480, "overtimeRate": 2663, "pay": 92304, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [576, 576, 576, 576, 576], "place": "NU", "rate": 2000}, "result": {"double": 0, "half": 480, "overtimeRate": 3000, "pay": 104000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [576, 576, 576, 576, 576], "place": "NU", "rate": 3333}, "result": {"double": 0, "half": 480, "overtimeRate": 5000, "pay": 173320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [481, 479, 480, 480, 480], "place": "NU", "rate": 1775}, "result": {"double": 0, "half": 1, "overtimeRate": 2663, "pay": 71014, "regular": 2399}}
+{"request": {"minimumWage": 1700, "minutes": [481, 479, 480, 480, 480], "place": "NU", "rate": 2000}, "result": {"double": 0, "half": 1, "overtimeRate": 3000, "pay": 80017, "regular": 2399}}
+{"request": {"minimumWage": 1700, "minutes": [481, 479, 480, 480, 480], "place": "NU", "rate": 3333}, "result": {"double": 0, "half": 1, "overtimeRate": 5000, "pay": 133347, "regular": 2399}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 600, 600], "place": "NU", "rate": 1775}, "result": {"double": 0, "half": 360, "overtimeRate": 2663, "pay": 72778, "regular": 1920}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 600, 600], "place": "NU", "rate": 2000}, "result": {"double": 0, "half": 360, "overtimeRate": 3000, "pay": 82000, "regular": 1920}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 600, 600], "place": "NU", "rate": 3333}, "result": {"double": 0, "half": 360, "overtimeRate": 5000, "pay": 136656, "regular": 1920}}
+{"request": {"minimumWage": 1700, "minutes": [485, 485, 485, 485, 485, 485], "place": "NU", "rate": 1775}, "result": {"double": 0, "half": 510, "overtimeRate": 2663, "pay": 93636, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [485, 485, 485, 485, 485, 485], "place": "NU", "rate": 2000}, "result": {"double": 0, "half": 510, "overtimeRate": 3000, "pay": 105500, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [485, 485, 485, 485, 485, 485], "place": "NU", "rate": 3333}, "result": {"double": 0, "half": 510, "overtimeRate": 5000, "pay": 175820, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480], "place": "QC", "rate": 1775}, "result": {"double": 0, "half": 0, "overtimeRate": 2663, "pay": 71000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480], "place": "QC", "rate": 2000}, "result": {"double": 0, "half": 0, "overtimeRate": 3000, "pay": 80000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480], "place": "QC", "rate": 3333}, "result": {"double": 0, "half": 0, "overtimeRate": 5000, "pay": 133320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 540, 540, 540], "place": "QC", "rate": 1775}, "result": {"double": 0, "half": 300, "overtimeRate": 2663, "pay": 84315, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 540, 540, 540], "place": "QC", "rate": 2000}, "result": {"double": 0, "half": 300, "overtimeRate": 3000, "pay": 95000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 540, 540, 540], "place": "QC", "rate": 3333}, "result": {"double": 0, "half": 300, "overtimeRate": 5000, "pay": 158320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480, 480], "place": "QC", "rate": 1775}, "result": {"double": 0, "half": 480, "overtimeRate": 2663, "pay": 92304, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480, 480], "place": "QC", "rate": 2000}, "result": {"double": 0, "half": 480, "overtimeRate": 3000, "pay": 104000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480, 480], "place": "QC", "rate": 3333}, "result": {"double": 0, "half": 480, "overtimeRate": 5000, "pay": 173320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [600, 360, 600, 360, 600], "place": "QC", "rate": 1775}, "result": {"double": 0, "half": 120, "overtimeRate": 2663, "pay": 76326, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [600, 360, 600, 360, 600], "place": "QC", "rate": 2000}, "result": {"double": 0, "half": 120, "overtimeRate": 3000, "pay": 86000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [600, 360, 600, 360, 600], "place": "QC", "rate": 3333}, "result": {"double": 0, "half": 120, "overtimeRate": 5000, "pay": 143320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [420, 360, 480, 420, 420, 480], "place": "QC", "rate": 1775}, "result": {"double": 0, "half": 180, "overtimeRate": 2663, "pay": 78989, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [420, 360, 480, 420, 420, 480], "place": "QC", "rate": 2000}, "result": {"double": 0, "half": 180, "overtimeRate": 3000, "pay": 89000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [420, 360, 480, 420, 420, 480], "place": "QC", "rate": 3333}, "result": {"double": 0, "half": 180, "overtimeRate": 5000, "pay": 148320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [480, 600, 360, 780], "place": "QC", "rate": 1775}, "result": {"double": 0, "half": 0, "overtimeRate": 2663, "pay": 65675, "regular": 2220}}
+{"request": {"minimumWage": 1700, "minutes": [480, 600, 360, 780], "place": "QC", "rate": 2000}, "result": {"double": 0, "half": 0, "overtimeRate": 3000, "pay": 74000, "regular": 2220}}
+{"request": {"minimumWage": 1700, "minutes": [480, 600, 360, 780], "place": "QC", "rate": 3333}, "result": {"double": 0, "half": 0, "overtimeRate": 5000, "pay": 123321, "regular": 2220}}
+{"request": {"minimumWage": 1700, "minutes": [360, 600, 240, 840, 480, 480, 240], "place": "QC", "rate": 1775}, "result": {"double": 0, "half": 840, "overtimeRate": 2663, "pay": 108282, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [360, 600, 240, 840, 480, 480, 240], "place": "QC", "rate": 2000}, "result": {"double": 0, "half": 840, "overtimeRate": 3000, "pay": 122000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [360, 600, 240, 840, 480, 480, 240], "place": "QC", "rate": 3333}, "result": {"double": 0, "half": 840, "overtimeRate": 5000, "pay": 203320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [660, 660, 600, 720, 600, 420], "place": "QC", "rate": 1775}, "result": {"double": 0, "half": 1260, "overtimeRate": 2663, "pay": 126923, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [660, 660, 600, 720, 600, 420], "place": "QC", "rate": 2000}, "result": {"double": 0, "half": 1260, "overtimeRate": 3000, "pay": 143000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [660, 660, 600, 720, 600, 420], "place": "QC", "rate": 3333}, "result": {"double": 0, "half": 1260, "overtimeRate": 5000, "pay": 238320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [240, 480, 600, 480, 480, 480], "place": "QC", "rate": 1775}, "result": {"double": 0, "half": 360, "overtimeRate": 2663, "pay": 86978, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [240, 480, 600, 480, 480, 480], "place": "QC", "rate": 2000}, "result": {"double": 0, "half": 360, "overtimeRate": 3000, "pay": 98000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [240, 480, 600, 480, 480, 480], "place": "QC", "rate": 3333}, "result": {"double": 0, "half": 360, "overtimeRate": 5000, "pay": 163320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [721, 1], "place": "QC", "rate": 1775}, "result": {"double": 0, "half": 0, "overtimeRate": 2663, "pay": 21359, "regular": 722}}
+{"request": {"minimumWage": 1700, "minutes": [721, 1], "place": "QC", "rate": 2000}, "result": {"double": 0, "half": 0, "overtimeRate": 3000, "pay": 24067, "regular": 722}}
+{"request": {"minimumWage": 1700, "minutes": [721, 1], "place": "QC", "rate": 3333}, "result": {"double": 0, "half": 0, "overtimeRate": 5000, "pay": 40107, "regular": 722}}
+{"request": {"minimumWage": 1700, "minutes": [1440, 1440, 1440, 1440, 1440, 1440, 1440], "place": "QC", "rate": 1775}, "result": {"double": 0, "half": 7680, "overtimeRate": 2663, "pay": 411864, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [1440, 1440, 1440, 1440, 1440, 1440, 1440], "place": "QC", "rate": 2000}, "result": {"double": 0, "half": 7680, "overtimeRate": 3000, "pay": 464000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [1440, 1440, 1440, 1440, 1440, 1440, 1440], "place": "QC", "rate": 3333}, "result": {"double": 0, "half": 7680, "overtimeRate": 5000, "pay": 773320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [0], "place": "QC", "rate": 1775}, "result": {"double": 0, "half": 0, "overtimeRate": 2663, "pay": 0, "regular": 0}}
+{"request": {"minimumWage": 1700, "minutes": [0], "place": "QC", "rate": 2000}, "result": {"double": 0, "half": 0, "overtimeRate": 3000, "pay": 0, "regular": 0}}
+{"request": {"minimumWage": 1700, "minutes": [0], "place": "QC", "rate": 3333}, "result": {"double": 0, "half": 0, "overtimeRate": 5000, "pay": 0, "regular": 0}}
+{"request": {"minimumWage": 1700, "minutes": [528, 528, 528, 528, 528], "place": "QC", "rate": 1775}, "result": {"double": 0, "half": 240, "overtimeRate": 2663, "pay": 81652, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [528, 528, 528, 528, 528], "place": "QC", "rate": 2000}, "result": {"double": 0, "half": 240, "overtimeRate": 3000, "pay": 92000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [528, 528, 528, 528, 528], "place": "QC", "rate": 3333}, "result": {"double": 0, "half": 240, "overtimeRate": 5000, "pay": 153320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [576, 576, 576, 576, 576], "place": "QC", "rate": 1775}, "result": {"double": 0, "half": 480, "overtimeRate": 2663, "pay": 92304, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [576, 576, 576, 576, 576], "place": "QC", "rate": 2000}, "result": {"double": 0, "half": 480, "overtimeRate": 3000, "pay": 104000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [576, 576, 576, 576, 576], "place": "QC", "rate": 3333}, "result": {"double": 0, "half": 480, "overtimeRate": 5000, "pay": 173320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [481, 479, 480, 480, 480], "place": "QC", "rate": 1775}, "result": {"double": 0, "half": 0, "overtimeRate": 2663, "pay": 71000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [481, 479, 480, 480, 480], "place": "QC", "rate": 2000}, "result": {"double": 0, "half": 0, "overtimeRate": 3000, "pay": 80000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [481, 479, 480, 480, 480], "place": "QC", "rate": 3333}, "result": {"double": 0, "half": 0, "overtimeRate": 5000, "pay": 133320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 600, 600], "place": "QC", "rate": 1775}, "result": {"double": 0, "half": 0, "overtimeRate": 2663, "pay": 67450, "regular": 2280}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 600, 600], "place": "QC", "rate": 2000}, "result": {"double": 0, "half": 0, "overtimeRate": 3000, "pay": 76000, "regular": 2280}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 600, 600], "place": "QC", "rate": 3333}, "result": {"double": 0, "half": 0, "overtimeRate": 5000, "pay": 126654, "regular": 2280}}
+{"request": {"minimumWage": 1700, "minutes": [485, 485, 485, 485, 485, 485], "place": "QC", "rate": 1775}, "result": {"double": 0, "half": 510, "overtimeRate": 2663, "pay": 93636, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [485, 485, 485, 485, 485, 485], "place": "QC", "rate": 2000}, "result": {"double": 0, "half": 510, "overtimeRate": 3000, "pay": 105500, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [485, 485, 485, 485, 485, 485], "place": "QC", "rate": 3333}, "result": {"double": 0, "half": 510, "overtimeRate": 5000, "pay": 175820, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480], "place": "SK", "rate": 1775}, "result": {"double": 0, "half": 0, "overtimeRate": 2663, "pay": 71000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480], "place": "SK", "rate": 2000}, "result": {"double": 0, "half": 0, "overtimeRate": 3000, "pay": 80000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480], "place": "SK", "rate": 3333}, "result": {"double": 0, "half": 0, "overtimeRate": 5000, "pay": 133320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 540, 540, 540], "place": "SK", "rate": 1775}, "result": {"double": 0, "half": 300, "overtimeRate": 2663, "pay": 84315, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 540, 540, 540], "place": "SK", "rate": 2000}, "result": {"double": 0, "half": 300, "overtimeRate": 3000, "pay": 95000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 540, 540, 540], "place": "SK", "rate": 3333}, "result": {"double": 0, "half": 300, "overtimeRate": 5000, "pay": 158320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480, 480], "place": "SK", "rate": 1775}, "result": {"double": 0, "half": 480, "overtimeRate": 2663, "pay": 92304, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480, 480], "place": "SK", "rate": 2000}, "result": {"double": 0, "half": 480, "overtimeRate": 3000, "pay": 104000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [480, 480, 480, 480, 480, 480], "place": "SK", "rate": 3333}, "result": {"double": 0, "half": 480, "overtimeRate": 5000, "pay": 173320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [600, 360, 600, 360, 600], "place": "SK", "rate": 1775}, "result": {"double": 0, "half": 360, "overtimeRate": 2663, "pay": 79878, "regular": 2160}}
+{"request": {"minimumWage": 1700, "minutes": [600, 360, 600, 360, 600], "place": "SK", "rate": 2000}, "result": {"double": 0, "half": 360, "overtimeRate": 3000, "pay": 90000, "regular": 2160}}
+{"request": {"minimumWage": 1700, "minutes": [600, 360, 600, 360, 600], "place": "SK", "rate": 3333}, "result": {"double": 0, "half": 360, "overtimeRate": 5000, "pay": 149988, "regular": 2160}}
+{"request": {"minimumWage": 1700, "minutes": [420, 360, 480, 420, 420, 480], "place": "SK", "rate": 1775}, "result": {"double": 0, "half": 180, "overtimeRate": 2663, "pay": 78989, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [420, 360, 480, 420, 420, 480], "place": "SK", "rate": 2000}, "result": {"double": 0, "half": 180, "overtimeRate": 3000, "pay": 89000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [420, 360, 480, 420, 420, 480], "place": "SK", "rate": 3333}, "result": {"double": 0, "half": 180, "overtimeRate": 5000, "pay": 148320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [480, 600, 360, 780], "place": "SK", "rate": 1775}, "result": {"double": 0, "half": 420, "overtimeRate": 2663, "pay": 71891, "regular": 1800}}
+{"request": {"minimumWage": 1700, "minutes": [480, 600, 360, 780], "place": "SK", "rate": 2000}, "result": {"double": 0, "half": 420, "overtimeRate": 3000, "pay": 81000, "regular": 1800}}
+{"request": {"minimumWage": 1700, "minutes": [480, 600, 360, 780], "place": "SK", "rate": 3333}, "result": {"double": 0, "half": 420, "overtimeRate": 5000, "pay": 134990, "regular": 1800}}
+{"request": {"minimumWage": 1700, "minutes": [360, 600, 240, 840, 480, 480, 240], "place": "SK", "rate": 1775}, "result": {"double": 0, "half": 840, "overtimeRate": 2663, "pay": 108282, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [360, 600, 240, 840, 480, 480, 240], "place": "SK", "rate": 2000}, "result": {"double": 0, "half": 840, "overtimeRate": 3000, "pay": 122000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [360, 600, 240, 840, 480, 480, 240], "place": "SK", "rate": 3333}, "result": {"double": 0, "half": 840, "overtimeRate": 5000, "pay": 203320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [660, 660, 600, 720, 600, 420], "place": "SK", "rate": 1775}, "result": {"double": 0, "half": 1260, "overtimeRate": 2663, "pay": 126923, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [660, 660, 600, 720, 600, 420], "place": "SK", "rate": 2000}, "result": {"double": 0, "half": 1260, "overtimeRate": 3000, "pay": 143000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [660, 660, 600, 720, 600, 420], "place": "SK", "rate": 3333}, "result": {"double": 0, "half": 1260, "overtimeRate": 5000, "pay": 238320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [240, 480, 600, 480, 480, 480], "place": "SK", "rate": 1775}, "result": {"double": 0, "half": 360, "overtimeRate": 2663, "pay": 86978, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [240, 480, 600, 480, 480, 480], "place": "SK", "rate": 2000}, "result": {"double": 0, "half": 360, "overtimeRate": 3000, "pay": 98000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [240, 480, 600, 480, 480, 480], "place": "SK", "rate": 3333}, "result": {"double": 0, "half": 360, "overtimeRate": 5000, "pay": 163320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [721, 1], "place": "SK", "rate": 1775}, "result": {"double": 0, "half": 241, "overtimeRate": 2663, "pay": 24926, "regular": 481}}
+{"request": {"minimumWage": 1700, "minutes": [721, 1], "place": "SK", "rate": 2000}, "result": {"double": 0, "half": 241, "overtimeRate": 3000, "pay": 28083, "regular": 481}}
+{"request": {"minimumWage": 1700, "minutes": [721, 1], "place": "SK", "rate": 3333}, "result": {"double": 0, "half": 241, "overtimeRate": 5000, "pay": 46803, "regular": 481}}
+{"request": {"minimumWage": 1700, "minutes": [1440, 1440, 1440, 1440, 1440, 1440, 1440], "place": "SK", "rate": 1775}, "result": {"double": 0, "half": 7680, "overtimeRate": 2663, "pay": 411864, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [1440, 1440, 1440, 1440, 1440, 1440, 1440], "place": "SK", "rate": 2000}, "result": {"double": 0, "half": 7680, "overtimeRate": 3000, "pay": 464000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [1440, 1440, 1440, 1440, 1440, 1440, 1440], "place": "SK", "rate": 3333}, "result": {"double": 0, "half": 7680, "overtimeRate": 5000, "pay": 773320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [0], "place": "SK", "rate": 1775}, "result": {"double": 0, "half": 0, "overtimeRate": 2663, "pay": 0, "regular": 0}}
+{"request": {"minimumWage": 1700, "minutes": [0], "place": "SK", "rate": 2000}, "result": {"double": 0, "half": 0, "overtimeRate": 3000, "pay": 0, "regular": 0}}
+{"request": {"minimumWage": 1700, "minutes": [0], "place": "SK", "rate": 3333}, "result": {"double": 0, "half": 0, "overtimeRate": 5000, "pay": 0, "regular": 0}}
+{"request": {"minimumWage": 1700, "minutes": [528, 528, 528, 528, 528], "place": "SK", "rate": 1775}, "result": {"double": 0, "half": 240, "overtimeRate": 2663, "pay": 81652, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [528, 528, 528, 528, 528], "place": "SK", "rate": 2000}, "result": {"double": 0, "half": 240, "overtimeRate": 3000, "pay": 92000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [528, 528, 528, 528, 528], "place": "SK", "rate": 3333}, "result": {"double": 0, "half": 240, "overtimeRate": 5000, "pay": 153320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [576, 576, 576, 576, 576], "place": "SK", "rate": 1775}, "result": {"double": 0, "half": 480, "overtimeRate": 2663, "pay": 92304, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [576, 576, 576, 576, 576], "place": "SK", "rate": 2000}, "result": {"double": 0, "half": 480, "overtimeRate": 3000, "pay": 104000, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [576, 576, 576, 576, 576], "place": "SK", "rate": 3333}, "result": {"double": 0, "half": 480, "overtimeRate": 5000, "pay": 173320, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [481, 479, 480, 480, 480], "place": "SK", "rate": 1775}, "result": {"double": 0, "half": 1, "overtimeRate": 2663, "pay": 71014, "regular": 2399}}
+{"request": {"minimumWage": 1700, "minutes": [481, 479, 480, 480, 480], "place": "SK", "rate": 2000}, "result": {"double": 0, "half": 1, "overtimeRate": 3000, "pay": 80017, "regular": 2399}}
+{"request": {"minimumWage": 1700, "minutes": [481, 479, 480, 480, 480], "place": "SK", "rate": 3333}, "result": {"double": 0, "half": 1, "overtimeRate": 5000, "pay": 133347, "regular": 2399}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 600, 600], "place": "SK", "rate": 1775}, "result": {"double": 0, "half": 360, "overtimeRate": 2663, "pay": 72778, "regular": 1920}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 600, 600], "place": "SK", "rate": 2000}, "result": {"double": 0, "half": 360, "overtimeRate": 3000, "pay": 82000, "regular": 1920}}
+{"request": {"minimumWage": 1700, "minutes": [540, 540, 600, 600], "place": "SK", "rate": 3333}, "result": {"double": 0, "half": 360, "overtimeRate": 5000, "pay": 136656, "regular": 1920}}
+{"request": {"minimumWage": 1700, "minutes": [485, 485, 485, 485, 485, 485], "place": "SK", "rate": 1775}, "result": {"double": 0, "half": 510, "overtimeRate": 2663, "pay": 93636, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [485, 485, 485, 485, 485, 485], "place": "SK", "rate": 2000}, "result": {"double": 0, "half": 510, "overtimeRate": 3000, "pay": 105500, "regular": 2400}}
+{"request": {"minimumWage": 1700, "minutes": [485, 485, 485, 485, 485, 485], "place": "SK", "rate": 3333}, "result": {"double": 0, "half": 510, "overtimeRate": 5000, "pay": 175820, "regular": 2400}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [480, 480, 480, 480, 480], "place": "CA", "rate": 1775}, "result": {"double": 0, "half": 480, "overtimeRate": 2663, "pay": 78104, "regular": 1920, "underMinimum": true}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [540, 540, 540, 540, 540], "place": "CA", "rate": 1775}, "result": {"double": 0, "half": 780, "overtimeRate": 2663, "pay": 91419, "regular": 1920, "underMinimum": true}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [480, 480, 480, 480, 480, 480], "place": "CA", "rate": 1775}, "result": {"double": 0, "half": 960, "overtimeRate": 2663, "pay": 99408, "regular": 1920, "underMinimum": true}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [600, 360, 600, 360, 600], "place": "CA", "rate": 1775}, "result": {"double": 0, "half": 600, "overtimeRate": 2663, "pay": 83430, "regular": 1920, "underMinimum": true}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [420, 360, 480, 420, 420, 480], "place": "CA", "rate": 1775}, "result": {"double": 0, "half": 660, "overtimeRate": 2663, "pay": 86093, "regular": 1920, "underMinimum": true}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [480, 600, 360, 780], "place": "CA", "rate": 1775}, "result": {"double": 0, "half": 420, "overtimeRate": 2663, "pay": 71891, "regular": 1800, "underMinimum": true}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [360, 600, 240, 840, 480, 480, 240], "place": "CA", "rate": 1775}, "result": {"double": 0, "half": 1320, "overtimeRate": 2663, "pay": 115386, "regular": 1920, "underMinimum": true}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [660, 660, 600, 720, 600, 420], "place": "CA", "rate": 1775}, "result": {"double": 0, "half": 1740, "overtimeRate": 2663, "pay": 134027, "regular": 1920, "underMinimum": true}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [540, 540, 600, 600], "place": "CA", "rate": 1775}, "result": {"double": 0, "half": 360, "overtimeRate": 2663, "pay": 72778, "regular": 1920, "underMinimum": true}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [485, 485, 485, 485, 485, 485], "place": "CA", "rate": 1775}, "result": {"double": 0, "half": 990, "overtimeRate": 2663, "pay": 100740, "regular": 1920, "underMinimum": true}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [480, 480, 480, 480, 480], "place": "AB", "rate": 1775}, "result": {"double": 0, "half": 0, "overtimeRate": 2663, "pay": 71000, "regular": 2400}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [540, 540, 540, 540, 540], "place": "AB", "rate": 1775}, "result": {"double": 0, "half": 300, "overtimeRate": 2663, "pay": 84315, "regular": 2400}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [480, 480, 480, 480, 480, 480], "place": "AB", "rate": 1775}, "result": {"double": 0, "half": 240, "overtimeRate": 2663, "pay": 88752, "regular": 2640}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [600, 360, 600, 360, 600], "place": "AB", "rate": 1775}, "result": {"double": 0, "half": 360, "overtimeRate": 2663, "pay": 79878, "regular": 2160}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [420, 360, 480, 420, 420, 480], "place": "AB", "rate": 1775}, "result": {"double": 0, "half": 0, "overtimeRate": 2663, "pay": 76325, "regular": 2580}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [480, 600, 360, 780], "place": "AB", "rate": 1775}, "result": {"double": 0, "half": 420, "overtimeRate": 2663, "pay": 71891, "regular": 1800}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [360, 600, 240, 840, 480, 480, 240], "place": "AB", "rate": 1775}, "result": {"double": 0, "half": 600, "overtimeRate": 2663, "pay": 104730, "regular": 2640}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [660, 660, 600, 720, 600, 420], "place": "AB", "rate": 1775}, "result": {"double": 0, "half": 1020, "overtimeRate": 2663, "pay": 123371, "regular": 2640}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [540, 540, 600, 600], "place": "AB", "rate": 1775}, "result": {"double": 0, "half": 360, "overtimeRate": 2663, "pay": 72778, "regular": 1920}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [485, 485, 485, 485, 485, 485], "place": "AB", "rate": 1775}, "result": {"double": 0, "half": 270, "overtimeRate": 2663, "pay": 90084, "regular": 2640}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [480, 480, 480, 480, 480], "place": "QC", "rate": 1775}, "result": {"double": 0, "half": 480, "overtimeRate": 2663, "pay": 78104, "regular": 1920}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [540, 540, 540, 540, 540], "place": "QC", "rate": 1775}, "result": {"double": 0, "half": 780, "overtimeRate": 2663, "pay": 91419, "regular": 1920}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [480, 480, 480, 480, 480, 480], "place": "QC", "rate": 1775}, "result": {"double": 0, "half": 960, "overtimeRate": 2663, "pay": 99408, "regular": 1920}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [600, 360, 600, 360, 600], "place": "QC", "rate": 1775}, "result": {"double": 0, "half": 600, "overtimeRate": 2663, "pay": 83430, "regular": 1920}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [420, 360, 480, 420, 420, 480], "place": "QC", "rate": 1775}, "result": {"double": 0, "half": 660, "overtimeRate": 2663, "pay": 86093, "regular": 1920}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [480, 600, 360, 780], "place": "QC", "rate": 1775}, "result": {"double": 0, "half": 300, "overtimeRate": 2663, "pay": 70115, "regular": 1920}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [360, 600, 240, 840, 480, 480, 240], "place": "QC", "rate": 1775}, "result": {"double": 0, "half": 1320, "overtimeRate": 2663, "pay": 115386, "regular": 1920}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [660, 660, 600, 720, 600, 420], "place": "QC", "rate": 1775}, "result": {"double": 0, "half": 1740, "overtimeRate": 2663, "pay": 134027, "regular": 1920}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [540, 540, 600, 600], "place": "QC", "rate": 1775}, "result": {"double": 0, "half": 360, "overtimeRate": 2663, "pay": 72778, "regular": 1920}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [485, 485, 485, 485, 485, 485], "place": "QC", "rate": 1775}, "result": {"double": 0, "half": 990, "overtimeRate": 2663, "pay": 100740, "regular": 1920}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [480, 480, 480, 480, 480], "place": "SK", "rate": 1775}, "result": {"double": 0, "half": 480, "overtimeRate": 2663, "pay": 78104, "regular": 1920}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [540, 540, 540, 540, 540], "place": "SK", "rate": 1775}, "result": {"double": 0, "half": 780, "overtimeRate": 2663, "pay": 91419, "regular": 1920}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [480, 480, 480, 480, 480, 480], "place": "SK", "rate": 1775}, "result": {"double": 0, "half": 960, "overtimeRate": 2663, "pay": 99408, "regular": 1920}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [600, 360, 600, 360, 600], "place": "SK", "rate": 1775}, "result": {"double": 0, "half": 600, "overtimeRate": 2663, "pay": 83430, "regular": 1920}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [420, 360, 480, 420, 420, 480], "place": "SK", "rate": 1775}, "result": {"double": 0, "half": 660, "overtimeRate": 2663, "pay": 86093, "regular": 1920}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [480, 600, 360, 780], "place": "SK", "rate": 1775}, "result": {"double": 0, "half": 420, "overtimeRate": 2663, "pay": 71891, "regular": 1800}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [360, 600, 240, 840, 480, 480, 240], "place": "SK", "rate": 1775}, "result": {"double": 0, "half": 1320, "overtimeRate": 2663, "pay": 115386, "regular": 1920}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [660, 660, 600, 720, 600, 420], "place": "SK", "rate": 1775}, "result": {"double": 0, "half": 1740, "overtimeRate": 2663, "pay": 134027, "regular": 1920}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [540, 540, 600, 600], "place": "SK", "rate": 1775}, "result": {"double": 0, "half": 360, "overtimeRate": 2663, "pay": 72778, "regular": 1920}}
+{"request": {"date": "2026-12-01", "holidays": 1, "minutes": [485, 485, 485, 485, 485, 485], "place": "SK", "rate": 1775}, "result": {"double": 0, "half": 990, "overtimeRate": 2663, "pay": 100740, "regular": 1920}}
+{"request": {"holidayMinutes": 360, "holidays": 1, "minutes": [540, 540, 540, 540], "place": "QC", "rate": 2000}, "result": {"double": 0, "half": 120, "overtimeRate": 3000, "pay": 74000, "regular": 2040}}
+{"request": {"holidays": 2, "minutes": [600, 600, 600], "place": "CA", "rate": 2000}, "result": {"double": 0, "half": 360, "overtimeRate": 3000, "pay": 66000, "regular": 1440}}

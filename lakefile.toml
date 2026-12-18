@@ -1,0 +1,9 @@
+name = "lean-employment-ca"
+defaultTargets = ["Employment", "oracle"]
+
+[[lean_lib]]
+name = "Employment"
+
+[[lean_exe]]
+name = "oracle"
+root = "Oracle"

@@ -1,0 +1,541 @@
+{
+ "places": {
+  "AB": {
+   "holiday": {
+    "commissions": false,
+    "method": "Employment.Holiday.Method.average",
+    "service": [
+     30,
+     "days worked in the 12 months before"
+    ],
+    "shifts": true
+   },
+   "minimumWage": {
+    "last": 20271231,
+    "rates": [
+     [
+      20240101,
+      1500
+     ]
+    ]
+   },
+   "overtime": {
+    "day": 480,
+    "double": null,
+    "holiday": 0,
+    "onMinimumWage": false,
+    "week": 2640
+   },
+   "reporting": null,
+   "vacation": [
+    {
+     "share": [
+      4,
+      100
+     ],
+     "weeks": 2,
+     "years": 0
+    },
+    {
+     "share": [
+      6,
+      100
+     ],
+     "weeks": 3,
+     "years": 5
+    }
+   ]
+  },
+  "BC": {
+   "holiday": {
+    "commissions": false,
+    "method": "Employment.Holiday.Method.average",
+    "service": [
+     15,
+     "days with wages in the 30 days before, after 30 days of employment"
+    ],
+    "shifts": false
+   },
+   "minimumWage": {
+    "last": 20270531,
+    "rates": [
+     [
+      20240101,
+      1675
+     ],
+     [
+      20240601,
+      1740
+     ],
+     [
+      20250601,
+      1785
+     ],
+     [
+      20260601,
+      1825
+     ]
+    ]
+   },
+   "overtime": {
+    "day": 480,
+    "double": 720,
+    "holiday": null,
+    "onMinimumWage": false,
+    "week": 2400
+   },
+   "reporting": {
+    "minutes": 120,
+    "onMinimumWage": false
+   },
+   "vacation": [
+    {
+     "share": [
+      4,
+      100
+     ],
+     "weeks": 2,
+     "years": 0
+    },
+    {
+     "share": [
+      6,
+      100
+     ],
+     "weeks": 3,
+     "years": 5
+    }
+   ]
+  },
+  "CA": {
+   "holiday": {
+    "commissions": true,
+    "method": "Employment.Holiday.Method.share",
+    "service": null,
+    "shifts": false
+   },
+   "minimumWage": {
+    "last": 20270331,
+    "rates": [
+     [
+      20250401,
+      1775
+     ],
+     [
+      20260401,
+      1815
+     ]
+    ]
+   },
+   "overtime": {
+    "day": 480,
+    "double": null,
+    "holiday": 480,
+    "onMinimumWage": false,
+    "week": 2400
+   },
+   "reporting": {
+    "minutes": 180,
+    "onMinimumWage": false
+   },
+   "vacation": [
+    {
+     "share": [
+      4,
+      100
+     ],
+     "weeks": 2,
+     "years": 0
+    },
+    {
+     "share": [
+      6,
+      100
+     ],
+     "weeks": 3,
+     "years": 5
+    },
+    {
+     "share": [
+      8,
+      100
+     ],
+     "weeks": 4,
+     "years": 10
+    }
+   ]
+  },
+  "MB": {
+   "holiday": {
+    "commissions": false,
+    "method": "Employment.Holiday.Method.normalOrShare",
+    "service": null,
+    "shifts": true
+   },
+   "minimumWage": {
+    "last": 20270930,
+    "rates": [
+     [
+      20240101,
+      1530
+     ],
+     [
+      20241001,
+      1580
+     ],
+     [
+      20251001,
+      1600
+     ],
+     [
+      20261001,
+      1640
+     ]
+    ]
+   },
+   "overtime": {
+    "day": 480,
+    "double": null,
+    "holiday": null,
+    "onMinimumWage": false,
+    "week": 2400
+   },
+   "reporting": {
+    "minutes": 180,
+    "onMinimumWage": false
+   },
+   "vacation": [
+    {
+     "share": [
+      4,
+      100
+     ],
+     "weeks": 2,
+     "years": 0
+    },
+    {
+     "share": [
+      6,
+      100
+     ],
+     "weeks": 3,
+     "years": 5
+    }
+   ]
+  },
+  "NB": {
+   "holiday": {
+    "commissions": false,
+    "method": "Employment.Holiday.Method.normalOrAverage",
+    "service": [
+     90,
+     "days of employment in the 12 months before"
+    ],
+    "shifts": true
+   },
+   "minimumWage": {
+    "last": 20270331,
+    "rates": [
+     [
+      20260401,
+      1590
+     ]
+    ]
+   },
+   "overtime": {
+    "day": null,
+    "double": null,
+    "holiday": null,
+    "onMinimumWage": true,
+    "week": 2640
+   },
+   "reporting": {
+    "minutes": 180,
+    "onMinimumWage": true
+   },
+   "vacation": [
+    {
+     "share": [
+      4,
+      100
+     ],
+     "weeks": 2,
+     "years": 0
+    },
+    {
+     "share": [
+      6,
+      100
+     ],
+     "weeks": 3,
+     "years": 8
+    }
+   ]
+  },
+  "NL": {
+   "holiday": {
+    "commissions": false,
+    "method": "Employment.Holiday.Method.normalOrAverage",
+    "service": [
+     30,
+     "days of employment"
+    ],
+    "shifts": true
+   },
+   "minimumWage": {
+    "last": 20270331,
+    "rates": [
+     [
+      20240101,
+      1500
+     ],
+     [
+      20240401,
+      null
+     ],
+     [
+      20260401,
+      1635
+     ]
+    ]
+   },
+   "overtime": {
+    "day": null,
+    "double": null,
+    "holiday": null,
+    "onMinimumWage": true,
+    "week": 2400
+   },
+   "reporting": null,
+   "vacation": [
+    {
+     "share": [
+      4,
+      100
+     ],
+     "weeks": 2,
+     "years": 0
+    },
+    {
+     "share": [
+      6,
+      100
+     ],
+     "weeks": 3,
+     "years": 15
+    }
+   ]
+  },
+  "NS": {
+   "holiday": {
+    "commissions": false,
+    "method": "Employment.Holiday.Method.normalOrAverage",
+    "service": [
+     15,
+     "days with pay in the 30 days before"
+    ],
+    "shifts": true
+   },
+   "minimumWage": {
+    "last": 20270331,
+    "rates": [
+     [
+      20251001,
+      1650
+     ],
+     [
+      20260401,
+      1675
+     ],
+     [
+      20261001,
+      1700
+     ]
+    ]
+   },
+   "overtime": {
+    "day": null,
+    "double": null,
+    "holiday": null,
+    "onMinimumWage": false,
+    "week": 2880
+   },
+   "reporting": {
+    "minutes": 180,
+    "onMinimumWage": true
+   },
+   "vacation": [
+    {
+     "share": [
+      4,
+      100
+     ],
+     "weeks": 2,
+     "years": 0
+    },
+    {
+     "share": [
+      6,
+      100
+     ],
+     "weeks": 3,
+     "years": 8
+    }
+   ]
+  },
+  "NU": {
+   "holiday": {
+    "commissions": false,
+    "method": "Employment.Holiday.Method.normalOrAverage",
+    "service": [
+     30,
+     "days worked in the 12 months before"
+    ],
+    "shifts": true
+   },
+   "minimumWage": {
+    "last": 20260831,
+    "rates": [
+     [
+      20240101,
+      1900
+     ],
+     [
+      20250901,
+      1975
+     ]
+    ]
+   },
+   "overtime": {
+    "day": 480,
+    "double": null,
+    "holiday": 480,
+    "onMinimumWage": false,
+    "week": 2400
+   },
+   "reporting": {
+    "minutes": 240,
+    "onMinimumWage": false
+   },
+   "vacation": [
+    {
+     "share": [
+      4,
+      100
+     ],
+     "weeks": 2,
+     "years": 0
+    },
+    {
+     "share": [
+      6,
+      100
+     ],
+     "weeks": 3,
+     "years": 6
+    }
+   ]
+  },
+  "QC": {
+   "holiday": {
+    "commissions": true,
+    "method": "Employment.Holiday.Method.share",
+    "service": null,
+    "shifts": true
+   },
+   "minimumWage": {
+    "last": 20270430,
+    "rates": [
+     [
+      20250501,
+      1610
+     ],
+     [
+      20260501,
+      1660
+     ]
+    ]
+   },
+   "overtime": {
+    "day": null,
+    "double": null,
+    "holiday": 480,
+    "onMinimumWage": false,
+    "week": 2400
+   },
+   "reporting": {
+    "minutes": 180,
+    "onMinimumWage": false
+   },
+   "vacation": [
+    {
+     "share": [
+      4,
+      100
+     ],
+     "weeks": 2,
+     "years": 0
+    },
+    {
+     "share": [
+      6,
+      100
+     ],
+     "weeks": 3,
+     "years": 3
+    }
+   ]
+  },
+  "SK": {
+   "holiday": {
+    "commissions": false,
+    "method": "Employment.Holiday.Method.share",
+    "service": null,
+    "shifts": false
+   },
+   "minimumWage": {
+    "last": 20270930,
+    "rates": [
+     [
+      20251001,
+      1535
+     ],
+     [
+      20261001,
+      1570
+     ]
+    ]
+   },
+   "overtime": {
+    "day": 480,
+    "double": null,
+    "holiday": 480,
+    "onMinimumWage": false,
+    "week": 2400
+   },
+   "reporting": {
+    "minutes": 180,
+    "onMinimumWage": false
+   },
+   "vacation": [
+    {
+     "share": [
+      3,
+      52
+     ],
+     "weeks": 3,
+     "years": 0
+    },
+    {
+     "share": [
+      4,
+      52
+     ],
+     "weeks": 4,
+     "years": 10
+    }
+   ]
+  }
+ },
+ "specVersion": "0.1.0"
+}

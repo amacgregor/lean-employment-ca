@@ -1,0 +1,138 @@
+import Employment.MinimumWage
+
+/-!
+# Overtime in one week
+
+Each place has a standard week, and most have a standard day too. There are two ways to put daily
+and weekly overtime together:
+
+* The greater of the two totals (the federal page, Alberta and Saskatchewan).
+* Daily overtime, then what is over the standard week when each day counts only up to the standard
+  day (British Columbia, section 40(3)).
+
+`methods_agree` proves that they always give the same number of minutes.
+
+New Brunswick and Newfoundland and Labrador set overtime at 1.5 times the minimum wage, and not the
+employee's own. An employee who earns more than that keeps their own rate.
+
+Not covered: averaging agreements, banked time, and the jobs with other limits or none.
+-/
+
+namespace Employment.Overtime
+
+structure Rule where
+  /-- The standard day, if there is one, and the standard week. -/
+  day : Option Int
+  week : Int
+  /-- From this many minutes in a day the rate is double. -/
+  double : Option Int := none
+  /-- Whether overtime is 1.5 times the minimum wage. -/
+  minimum : Bool := false
+  /-- How much shorter the standard week is for each holiday in it. -/
+  holiday : Option Int := none
+
+def rule : Place → Rule
+  | .CA => { day := some 480, week := 2400, holiday := some 480 }
+  | .AB => { day := some 480, week := 2640, holiday := some 0 }
+  | .BC => { day := some 480, week := 2400, double := some 720 }
+  | .MB => { day := some 480, week := 2400 }
+  | .NB => { day := none, week := 2640, minimum := true }
+  | .NL => { day := none, week := 2400, minimum := true }
+  | .NS => { day := none, week := 2880 }
+  | .NU => { day := some 480, week := 2400, holiday := some 480 }
+  -- Quebec counts the normal hours of a holiday as worked, which is the same as a shorter week.
+  | .QC => { day := none, week := 2400, holiday := some 480 }
+  | .SK => { day := some 480, week := 2400, holiday := some 480 }
+
+def total (days : List Int) : Int := days.sum
+
+/-- What is over `top` in each day. -/
+def over (top : Int) (days : List Int) : Int := (days.map fun d => max 0 (d - top)).sum
+
+def greater (day week : Int) (days : List Int) : Int := max (over day days) (total days - week)
+
+def capped (day week : Int) (days : List Int) : Int :=
+  over day days + max 0 ((days.map (min day)).sum - week)
+
+structure Split where
+  regular : Int
+  /-- At 1.5 times, and at double. -/
+  half : Int
+  double : Int
+  deriving DecidableEq, Repr
+
+/-- `short` is how much shorter the standard week is. -/
+def split (r : Rule) (short : Int) (days : List Int) : Split :=
+  let week := r.week - short
+  let all := match r.day with
+    | some d => greater d week days
+    | none => max 0 (total days - week)
+  let double := (r.double.map (over · days)).getD 0
+  { regular := total days - all, half := all - double, double }
+
+/-- The overtime rate. `minimum` is the minimum wage. -/
+def rate (r : Rule) (own minimum : Int) : Int :=
+  if r.minimum then max own (roundDiv (3 * minimum) 2) else roundDiv (3 * own) 2
+
+/-! ## Theorems -/
+
+theorem over_capped (top : Int) (days : List Int) : (days.map (min top)).sum = total days - over top days := by
+  induction days with
+  | nil => simp [total, over]
+  | cons d ds ih =>
+    simp only [total, over, List.map_cons, List.sum_cons] at *
+    omega
+
+theorem over_nonneg (top : Int) (days : List Int) : 0 ≤ over top days := by
+  induction days with
+  | nil => simp [over]
+  | cons d ds ih =>
+    simp only [over, List.map_cons, List.sum_cons] at *
+    omega
+
+/-- The two ways to put daily and weekly overtime together are the same. -/
+theorem methods_agree (day week : Int) (days : List Int) : capped day week days = greater day week days := by
+  unfold capped greater
+  rw [over_capped]
+  omega
+
+theorem over_antitone (a b : Int) (h : a ≤ b) (days : List Int) : over b days ≤ over a days := by
+  induction days with
+  | nil => simp [over]
+  | cons d ds ih =>
+    simp only [over, List.map_cons, List.sum_cons] at *
+    omega
+
+/-- Every minute is paid once, and double time is never more than the overtime. -/
+theorem split_total (p : Place) (short : Int) (days : List Int) :
+    let s := split (rule p) short days
+    s.regular + s.half + s.double = total days ∧ 0 ≤ s.half ∧ 0 ≤ s.double := by
+  have h1 := over_nonneg 720 days
+  have h2 := over_nonneg 480 days
+  have h3 := over_antitone 480 720 (by omega) days
+  cases p <;> simp [split, rule, greater] <;> omega
+
+/-! ## Examples from the governments' pages, in hours -/
+
+def hours (p : Place) (xs : List Int) (holidays : Int := 0) : Int × Int :=
+  let r := rule p
+  let s := split r (holidays * r.holiday.getD 0) (xs.map (60 * ·))
+  (s.half / 60, s.double / 60)
+
+/-- British Columbia: daily, weekly, and both. -/
+example : [hours .BC [8, 10, 6, 13], hours .BC [8, 7, 8, 8, 7, 7], hours .BC [6, 10, 4, 14, 8, 8, 4]] =
+    [(6, 1), (5, 0), (12, 2)] := by decide
+/-- Alberta, weeks 1 of the two examples of banked time. -/
+example : [hours .AB [9, 8, 10, 8, 6], hours .AB [11, 11, 10, 12, 10, 7]] = [(3, 0), (17, 0)] := by decide
+/-- Manitoba. -/
+example : [hours .MB [8, 8, 8, 8, 8, 8], hours .MB [10, 6, 10, 6, 10], hours .MB [7, 6, 8, 7, 7, 8]] =
+    [(8, 0), (6, 0), (3, 0)] := by decide
+/-- Saskatchewan. -/
+example : [hours .SK [4, 8, 10, 8, 8, 8], hours .SK [8, 8, 8, 8, 8, 8]] = [(6, 0), (8, 0)] := by decide
+/-- Quebec: 45 hours, 48 hours, and 38 hours in a week with a holiday. -/
+example : [hours .QC [9, 9, 9, 9, 9], hours .QC [8, 8, 8, 8, 8, 8], hours .QC [9, 9, 10, 10] 1] =
+    [(5, 0), (8, 0), (6, 0)] := by decide
+/-- New Brunswick's overtime rate from April 2026, and Nova Scotia's for $20 an hour. -/
+example : (rate (rule .NB) 1590 1590, rate (rule .NS) 2000 1700) = (2385, 3000) := by decide
+
+end Employment.Overtime

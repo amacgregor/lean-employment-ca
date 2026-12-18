@@ -1,0 +1,75 @@
+#!/usr/bin/env python3
+"""Checks the oracle against vectors/: every stored result, every refusal, and the governments' examples."""
+import json, pathlib, subprocess, sys
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+ORACLE = ROOT / ".lake/build/bin/oracle"
+
+
+def run(mode, requests):
+    text = "".join(json.dumps(r) + "\n" for r in requests)
+    out = subprocess.run([ORACLE, mode], input=text, capture_output=True, text=True, check=True).stdout
+    return [json.loads(line) for line in out.splitlines()]
+
+
+# Figures printed on the governments' pages. docs/sources.md has where each is from.
+KNOWN = [
+    ("overtime", {"place": "QC", "minutes": [540] * 5, "rate": 2000}, {"pay": 95000}),
+    ("overtime", {"place": "QC", "minutes": [480] * 6, "rate": 2800}, {"pay": 145600}),
+    ("overtime", {"place": "QC", "minutes": [540, 540, 600, 600], "rate": 1775, "holidays": 1},
+     {"regular": 1920, "half": 360, "overtimeRate": 2663, "pay": 72778}),
+    ("overtime", {"place": "BC", "minutes": [480, 600, 360, 780], "rate": 2000}, {"half": 360, "double": 60}),
+    ("overtime", {"place": "BC", "minutes": [360, 600, 240, 840, 480, 480, 240], "rate": 2000}, {"half": 720, "double": 120}),
+    ("overtime", {"place": "AB", "minutes": [660, 660, 600, 720, 600, 420], "rate": 2000}, {"half": 1020}),
+    ("overtime", {"place": "MB", "minutes": [420, 360, 480, 420, 420, 480], "rate": 2000}, {"regular": 2400, "half": 180}),
+    ("overtime", {"place": "SK", "minutes": [240, 480, 600, 480, 480, 480], "rate": 2000}, {"half": 360}),
+    ("overtime", {"place": "NB", "minutes": [2700 // 5] * 5, "rate": 1590, "date": "2026-12-01"}, {"overtimeRate": 2385}),
+    ("overtime", {"place": "NS", "minutes": [600] * 5, "rate": 1800, "minimumWage": 1700}, {"overtimeRate": 2700}),
+    ("holiday", {"place": "QC", "wages": 288000}, {"holidayPay": 14400}),
+    ("holiday", {"place": "QC", "wages": 239200}, {"holidayPay": 11960}),
+    ("holiday", {"place": "SK", "wages": 340000}, {"holidayPay": 17000}),
+    ("holiday", {"place": "MB", "wages": 120000}, {"holidayPay": 6000}),
+    ("holiday", {"place": "AB", "wages": 400000, "days": 20, "rate": 2500, "minutes": 480}, {"total": 50000}),
+    ("holiday", {"place": "AB", "wages": 400000, "days": 20, "regularDay": False, "rate": 2500, "minutes": 480}, {"total": 30000}),
+    ("holiday", {"place": "NS", "wages": 204000, "days": 17}, {"holidayPay": 12000}),
+    ("holiday", {"place": "SK", "wages": 314000, "rate": 1570, "minutes": 180}, {"workedPay": 7065}),
+    ("vacation", {"place": "QC", "years": 2, "wages": 2560000}, {"pay": 102400}),
+    ("vacation", {"place": "QC", "years": 3, "wages": 4500000}, {"pay": 270000}),
+    ("vacation", {"place": "SK", "years": 10, "wages": 2800000}, {"pay": 215385}),
+    ("reporting", {"place": "NS", "rate": 2000, "minutes": 60, "minimumWage": 1675}, {"pay": 5025}),
+    ("reporting", {"place": "SK", "rate": 1570, "minutes": 60}, {"pay": 4710}),
+    ("reporting", {"place": "SK", "rate": 2000, "minutes": 60}, {"pay": 6000}),
+    ("minimum-wage", {"place": "NU", "date": "2025-12-31"}, {"rate": 1975}),
+]
+
+
+def main():
+    bad = 0
+    stored = 0
+    for path in sorted((ROOT / "vectors").glob("*.jsonl")):
+        lines = [json.loads(line) for line in path.read_text().splitlines()]
+        if path.name == "errors.jsonl":
+            for line in lines:
+                got = run(line["mode"], [line["request"]])[0]
+                if got != {"error": line["error"]}:
+                    bad += 1
+                    print("refusal:", line, got)
+            refused = len(lines)
+            continue
+        results = run(path.stem, [line["request"] for line in lines])
+        for line, got in zip(lines, results):
+            stored += 1
+            if got != line["result"]:
+                bad += 1
+                print(path.name, line["request"], got)
+    for mode, request, want in KNOWN:
+        got = run(mode, [request])[0]
+        if any(got.get(k) != v for k, v in want.items()):
+            bad += 1
+            print("known:", mode, request, got)
+    print(f"{stored} stored results, {refused} refusals and {len(KNOWN)} published figures: "
+          + ("all as expected" if not bad else f"{bad} wrong"))
+    sys.exit(1 if bad else 0)
+
+
+main()
