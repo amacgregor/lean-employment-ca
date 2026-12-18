@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -16,7 +17,14 @@ def default_readiness_path() -> Path:
     return Path(__file__).resolve().parent.parent / "docs" / "readiness.json"
 
 
-def load_readiness(path: Path) -> dict:
+def repo_root_for(readiness_path: Path) -> Path:
+    parent = readiness_path.resolve().parent
+    if parent.name == "docs":
+        return parent.parent
+    return parent
+
+
+def load_readiness(path: Path):
     try:
         return json.loads(path.read_text(encoding="utf-8"))
     except FileNotFoundError:
@@ -25,11 +33,64 @@ def load_readiness(path: Path) -> dict:
         sys.exit(f"error: invalid JSON in {path}: {exc}")
 
 
-def validate(data: dict) -> list[str]:
+def check_evidence(
+    evidence: list[str],
+    iprefix: str,
+    repo_root: Path,
+    file_cache: dict[Path, str],
+) -> list[str]:
+    errors: list[str] = []
+    for edx, entry in enumerate(evidence):
+        if not isinstance(entry, str) or not entry.strip():
+            errors.append(f"{iprefix}.evidence[{edx}] must be a non-empty string")
+            continue
+        if ":" in entry:
+            rel_path, symbol = entry.split(":", 1)
+        else:
+            rel_path, symbol = entry, None
+
+        target = repo_root / rel_path
+        if not target.exists():
+            errors.append(f"{iprefix}.evidence[{edx}] path not found: {rel_path}")
+            continue
+
+        if symbol is not None:
+            if not symbol.strip():
+                errors.append(f"{iprefix}.evidence[{edx}] has empty symbol after ':'")
+                continue
+            if not target.is_file():
+                errors.append(
+                    f"{iprefix}.evidence[{edx}] cannot check symbol in non-file: {rel_path}"
+                )
+                continue
+            if target not in file_cache:
+                try:
+                    file_cache[target] = target.read_text(encoding="utf-8")
+                except OSError as exc:
+                    errors.append(
+                        f"{iprefix}.evidence[{edx}] could not read {rel_path}: {exc}"
+                    )
+                    continue
+            text = file_cache[target]
+            if re.fullmatch(r"[A-Za-z0-9_'.]+", symbol):
+                found = re.search(rf"(?<![A-Za-z0-9_']){re.escape(symbol)}(?![A-Za-z0-9_'])", text) is not None
+            else:
+                found = symbol in text
+            if not found:
+                errors.append(
+                    f"{iprefix}.evidence[{edx}] symbol {symbol!r} not found in {rel_path}"
+                )
+    return errors
+
+
+def validate(data, repo_root: Path) -> list[str]:
+    if not isinstance(data, dict):
+        return ["root JSON value must be an object"]
+
     errors: list[str] = []
 
-    if data.get("schemaVersion") != 1:
-        errors.append("schemaVersion must be 1")
+    if data.get("schemaVersion") not in (1, 2):
+        errors.append("schemaVersion must be 1 or 2")
 
     project = data.get("project")
     if not isinstance(project, str) or not project.strip():
@@ -53,6 +114,7 @@ def validate(data: dict) -> list[str]:
 
     domain_ids: set[str] = set()
     item_ids: set[str] = set()
+    file_cache: dict[Path, str] = {}
 
     for idx, domain in enumerate(domains):
         prefix = f"domains[{idx}]"
@@ -100,6 +162,10 @@ def validate(data: dict) -> list[str]:
             if dim not in dimensions:
                 errors.append(f"{iprefix}.dimension {dim!r} not in {dimensions}")
 
+            weight = item.get("weight", 1)
+            if isinstance(weight, bool) or not isinstance(weight, int) or weight < 1:
+                errors.append(f"{iprefix}.weight must be an integer >= 1")
+
             status = item.get("status")
             if status not in VALID_STATUSES:
                 errors.append(
@@ -112,6 +178,15 @@ def validate(data: dict) -> list[str]:
                         f"{iprefix}.note is required when status is {status!r}"
                     )
 
+            evidence = item.get("evidence")
+            if evidence is not None:
+                if not isinstance(evidence, list):
+                    errors.append(f"{iprefix}.evidence must be a list of strings")
+                else:
+                    errors.extend(
+                        check_evidence(evidence, iprefix, repo_root, file_cache)
+                    )
+
     active = data.get("activeDomain")
     if active is not None and active not in domain_ids:
         errors.append(f"activeDomain {active!r} does not match any domain id")
@@ -119,47 +194,92 @@ def validate(data: dict) -> list[str]:
     return errors
 
 
-def tally(items: list[dict]) -> dict:
+def tally_items(items: list[dict]) -> dict:
     counts = {s: 0 for s in VALID_STATUSES}
+    ready_weight = 0
+    denom_weight = 0
     for item in items:
-        counts[item["status"]] += 1
+        status = item["status"]
+        weight = item.get("weight", 1)
+        counts[status] += 1
+        if status != "out-of-scope":
+            denom_weight += weight
+            if status in ("done", "n/a"):
+                ready_weight += weight
     ready = counts["done"] + counts["n/a"]
     denom = len(items) - counts["out-of-scope"]
-    pct = 100.0 if denom == 0 else (ready / denom) * 100.0
+    pct = None if denom_weight == 0 else round((ready_weight / denom_weight) * 100.0, 1)
     return {
         "counts": counts,
         "ready": ready,
         "denominator": denom,
-        "percent": round(pct, 1),
+        "readyWeight": ready_weight,
+        "denominatorWeight": denom_weight,
+        "percent": pct,
     }
 
 
 def summarize(data: dict) -> dict:
+    dimensions: list[str] = data["dimensions"]
     all_items: list[dict] = []
     domain_rows = []
+
     for domain in data["domains"]:
         items = domain["items"]
         all_items.extend(items)
-        stats = tally(items)
+        raw = tally_items(items)
+
+        per_dim: dict[str, float | None] = {}
+        active_dim_scores: list[float] = []
+        for dim in dimensions:
+            dim_items = [i for i in items if i["dimension"] == dim]
+            dim_stats = tally_items(dim_items)
+            per_dim[dim] = dim_stats["percent"]
+            if dim_stats["percent"] is not None:
+                active_dim_scores.append(dim_stats["percent"])
+
+        domain_pct = (
+            100.0
+            if not active_dim_scores
+            else round(sum(active_dim_scores) / len(active_dim_scores), 1)
+        )
+
         domain_rows.append(
             {
                 "id": domain["id"],
                 "name": domain["name"],
                 "active": domain["id"] == data.get("activeDomain"),
-                "gatePassed": stats["counts"]["open"] == 0,
-                **stats,
+                "gatePassed": raw["counts"]["open"] == 0,
+                "percent": domain_pct,
+                "dimensionScores": per_dim,
+                "counts": raw["counts"],
+                "ready": raw["ready"],
+                "denominator": raw["denominator"],
             }
         )
 
     dim_rows = []
-    for dim in data["dimensions"]:
+    for dim in dimensions:
         dim_items = [i for i in all_items if i["dimension"] == dim]
-        dim_rows.append({"dimension": dim, **tally(dim_items)})
+        stats = tally_items(dim_items)
+        dim_rows.append({"dimension": dim, **stats})
+
+    overall_raw = tally_items(all_items)
+    overall_pct = (
+        100.0
+        if not domain_rows
+        else round(sum(d["percent"] for d in domain_rows) / len(domain_rows), 1)
+    )
 
     return {
         "project": data["project"],
         "activeDomain": data.get("activeDomain"),
-        "overall": tally(all_items),
+        "overall": {
+            "percent": overall_pct,
+            "counts": overall_raw["counts"],
+            "ready": overall_raw["ready"],
+            "denominator": overall_raw["denominator"],
+        },
         "domains": domain_rows,
         "dimensions": dim_rows,
     }
@@ -186,13 +306,17 @@ def format_table(headers: list[str], rows: list[list[str]], right_align: set[int
     return "\n".join(lines)
 
 
+def fmt_pct(value: float | None) -> str:
+    return "n/a" if value is None else f"{value:.1f}%"
+
+
 def print_report(data: dict, summary: dict, show_all_open: bool) -> None:
     overall = summary["overall"]
     active = summary["activeDomain"]
     print(f"Project: {summary['project']}")
     print(
         f"Overall readiness: {overall['percent']:.1f}% "
-        f"({overall['ready']}/{overall['denominator']} in-scope items; "
+        f"(dimension-balanced; {overall['ready']}/{overall['denominator']} items ready, "
         f"{overall['counts']['open']} open, "
         f"{overall['counts']['deferred']} deferred, "
         f"{overall['counts']['out-of-scope']} out-of-scope)"
@@ -219,7 +343,7 @@ def print_report(data: dict, summary: dict, show_all_open: bool) -> None:
 
     print(
         format_table(
-            ["Domain", "Score", "Ready", "Open", "Deferred", "Excluded", "Gate"],
+            ["Domain", "Score", "Items", "Open", "Deferred", "Excluded", "Gate"],
             domain_rows,
             {1, 2, 3, 4, 5},
         )
@@ -231,7 +355,7 @@ def print_report(data: dict, summary: dict, show_all_open: bool) -> None:
         dim_rows.append(
             [
                 d["dimension"],
-                f"{d['percent']:.1f}%",
+                fmt_pct(d["percent"]),
                 f"{d['ready']}/{d['denominator']}",
                 str(d["counts"]["open"]),
                 str(d["counts"]["deferred"]),
@@ -240,7 +364,7 @@ def print_report(data: dict, summary: dict, show_all_open: bool) -> None:
 
     print(
         format_table(
-            ["Dimension", "Score", "Ready", "Open", "Deferred"],
+            ["Dimension", "Score", "Items", "Open", "Deferred"],
             dim_rows,
             {1, 2, 3, 4},
         )
@@ -263,8 +387,9 @@ def print_report(data: dict, summary: dict, show_all_open: bool) -> None:
         )
         print(f"\n{heading}")
         for did, item in open_entries:
+            w = item.get("weight", 1)
             print(
-                f"  - [{did} / {item['scope']} / {item['dimension']}] "
+                f"  - [{did} / {item['scope']} / {item['dimension']} / w={w}] "
                 f"{item['title']} ({item['id']})"
             )
             print(f"      {item['note']}")
@@ -282,12 +407,13 @@ def main() -> int:
         default=default_readiness_path(),
         help="Path to readiness.json (default: docs/readiness.json)",
     )
-    parser.add_argument(
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument(
         "--check",
         action="store_true",
-        help="Validate docs/readiness.json schema and exit non-zero on errors.",
+        help="Validate docs/readiness.json schema and evidence pointers.",
     )
-    parser.add_argument(
+    mode.add_argument(
         "--gate",
         nargs="?",
         const="__active__",
@@ -295,20 +421,20 @@ def main() -> int:
         metavar="DOMAIN_ID",
         help="Exit non-zero if DOMAIN_ID (or activeDomain) has any open items.",
     )
-    parser.add_argument(
-        "--all-open",
-        action="store_true",
-        help="List all open items across every domain.",
-    )
-    parser.add_argument(
+    mode.add_argument(
         "--json",
         action="store_true",
         help="Print machine-readable JSON summary.",
     )
+    parser.add_argument(
+        "--all-open",
+        action="store_true",
+        help="List all open items across every domain (text report mode).",
+    )
     args = parser.parse_args()
 
     data = load_readiness(args.file)
-    errors = validate(data)
+    errors = validate(data, repo_root_for(args.file))
     if errors:
         for err in errors:
             print(f"validation error: {err}", file=sys.stderr)
@@ -320,7 +446,7 @@ def main() -> int:
         overall = summary["overall"]
         print(
             f"readiness.json OK: {summary['project']} — "
-            f"{overall['percent']:.1f}% ({overall['ready']}/{overall['denominator']}, "
+            f"{overall['percent']:.1f}% ({overall['ready']}/{overall['denominator']} items, "
             f"{overall['counts']['open']} open)"
         )
         return 0
@@ -328,7 +454,10 @@ def main() -> int:
     if args.gate is not None:
         target = data.get("activeDomain") if args.gate == "__active__" else args.gate
         if not target:
-            print("gate error: no activeDomain set and no DOMAIN_ID given", file=sys.stderr)
+            print(
+                "gate error: no activeDomain set and no DOMAIN_ID given",
+                file=sys.stderr,
+            )
             return 1
         matches = [d for d in summary["domains"] if d["id"] == target]
         if not matches:

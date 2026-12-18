@@ -14,10 +14,12 @@
 | `Oracle.lean` | The command-line program. Its `run…` functions read a request, apply the defaults, refuse what the rules can't answer, and write the result. Start here |
 | `scripts/export_vectors.py` | Holds the requests, runs them through the oracle, and writes `vectors/` |
 | `scripts/test_oracle.py` | Runs every case in `vectors/` again, and the figures that governments publish (`KNOWN`) |
+| `scripts/readiness.py` | Prints the readiness scorecard, checks `docs/readiness.json` and evidence pointers, and enforces domain gates |
 | `vectors/<mode>.jsonl` | Requests with their results, for other languages. Generated |
 | `vectors/rules.json` | What `oracle rules` prints. Generated |
 | `vectors/errors.jsonl` | Requests that must be refused. Written by hand |
 | `docs/sources.md` | Where each rule and rate is from, and where the sources disagree |
+| `docs/readiness.json` | Machine-checked readiness scorecard for each domain and dimension |
 | `.github/workflows/ci.yml` | The checks that run on every push to `main` and every pull request |
 
 ## Add a minimum wage
