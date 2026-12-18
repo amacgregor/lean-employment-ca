@@ -1,5 +1,5 @@
 {"mode":"minimum-wage","request":{"place":"XX","date":"2026-12-18"},"error":"unknown place"}
-{"mode":"minimum-wage","request":{"place":"QC","date":"2024-12-31"},"error":"no minimum wage on file for that date"}
+{"mode":"minimum-wage","request":{"place":"QC","date":"2024-04-30"},"error":"no minimum wage on file for that date"}
 {"mode":"minimum-wage","request":{"place":"NU","date":"2026-09-01"},"error":"no minimum wage on file for that date"}
 {"mode":"minimum-wage","request":{"place":"BC","date":"2026-13-01"},"error":"date must be like 2026-12-18"}
 {"mode":"minimum-wage","request":{"place":"BC","date":"2026-1-1"},"error":"date must be like 2026-12-18"}
@@ -38,6 +38,6 @@
 {"mode":"minimum-wage","request":{"place":"PE","date":"2027-10-01"},"error":"no minimum wage on file for that date"}
 {"mode":"minimum-wage","request":{"place":"BC","date":"2026-02-29"},"error":"date must be like 2026-12-18"}
 {"mode":"minimum-wage","request":{"place":"BC","date":"2026-04-31"},"error":"date must be like 2026-12-18"}
-{"mode":"minimum-wage","request":{"place":"NB","date":"2025-03-31"},"error":"no minimum wage on file for that date"}
-{"mode":"overtime","request":{"place":"NB","minutes":[480],"rate":2000,"date":"2025-01-01"},"error":"no minimum wage on file for that date: give minimumWage"}
+{"mode":"minimum-wage","request":{"place":"NB","date":"2027-04-01"},"error":"no minimum wage on file for that date"}
+{"mode":"overtime","request":{"place":"NB","minutes":[480],"rate":2000,"date":"2027-04-01"},"error":"no minimum wage on file for that date: give minimumWage"}
 {"mode":"reporting","request":{"place":"AB","rate":2000},"error":"reporting pay is on the minimum wage here: give date or minimumWage"}

@@ -26,17 +26,15 @@ From the law or a government page, except these:
 
 | Place | Rate | Source |
 |---|---|---|
-| Quebec | $16.10 from May 1, 2025 | The CNESST page gives it as the rate before May 2026. The start date is from law firms' summaries. |
-| Northwest Territories | $16.95 from September 1, 2025 | A government news release and one summary. The Regulations give only the current $17.20. |
 | Prince Edward Island | Every rate | The government's news releases of October 2023, September 2024, April 2025, March 2026 and April 2026, as its search page lists them. The minimum wage order wasn't read. |
-| Yukon | $17.94 from April 1, 2025 | The yukon.ca page gives the rate. The start date is from Nunavut's report. |
+| Yukon | $17.94 from April 1, 2025 | The yukon.ca page gives the rate, and says that the rate changes each April 1. Nunavut's report gives the date. |
 
-The rates of the Canada Labour Code, New Brunswick, Nova Scotia and Saskatchewan are from the governments' news
-releases. Newfoundland and Labrador's are from the table of its Statistics Agency.
+The rates of the Canada Labour Code, New Brunswick, Nova Scotia, the Northwest Territories, Quebec, Saskatchewan
+and Yukon are from the governments' news releases. New Brunswick's $15.30 of April 2024 is from its Department
+of Finance's review of 2024. Newfoundland and Labrador's rates are from the table of its Statistics Agency.
 
-Not on file, so refused: New Brunswick before April 2025, Quebec before May 2025, Nunavut from September 2026,
-the Northwest Territories before September 2025, and Yukon before April 2025. New Brunswick's rate before April
-2025 was $15.30, but we haven't read when it started.
+Not on file, so refused: Quebec before May 2024, and Nunavut from September 2026. News sites give $20.17 for
+Nunavut. We haven't found the government's notice.
 
 A federally regulated employer pays the province's minimum wage if it is higher. The `CA` rate is only the
 federal one.
