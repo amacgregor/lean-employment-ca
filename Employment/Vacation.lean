@@ -8,7 +8,6 @@ of the year's wages. `years` is how many years the employee has completed, with 
 
 Nunavut gives three weeks for the years after the first five, so from the sixth. Nova Scotia's Code
 says "more than eight years" for both the weeks and the pay. Its guide gives 6% after 7 years.
-Yukon has no steps: we haven't read its rule.
 -/
 
 namespace Employment.Vacation
@@ -29,7 +28,7 @@ def steps : Place → List Step
   | .NT | .NU => [⟨0, 2, 4, 100⟩, ⟨6, 3, 6, 100⟩]
   | .QC => [⟨0, 2, 4, 100⟩, ⟨3, 3, 6, 100⟩]
   | .SK => [⟨0, 3, 3, 52⟩, ⟨10, 4, 4, 52⟩]
-  | .YT => []
+  | .YT => [⟨0, 2, 4, 100⟩]
 
 def step (p : Place) (years : Nat) : Step :=
   ((steps p).filter (·.years ≤ years)).getLast?.getD ⟨0, 0, 0, 1⟩

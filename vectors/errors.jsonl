@@ -1,5 +1,4 @@
 {"mode":"minimum-wage","request":{"place":"XX","date":"2026-12-18"},"error":"unknown place"}
-{"mode":"minimum-wage","request":{"place":"NL","date":"2025-01-01"},"error":"no minimum wage on file for that date"}
 {"mode":"minimum-wage","request":{"place":"QC","date":"2024-12-31"},"error":"no minimum wage on file for that date"}
 {"mode":"minimum-wage","request":{"place":"NU","date":"2026-09-01"},"error":"no minimum wage on file for that date"}
 {"mode":"minimum-wage","request":{"place":"BC","date":"2026-13-01"},"error":"date must be like 2026-12-18"}
@@ -20,7 +19,6 @@
 {"mode":"overtime","request":{"place":"CA","minutes":[480],"rate":2000,"holidays":1,"holidayMinutes":300},"error":"holidayMinutes is for a holiday in Quebec"}
 {"mode":"overtime","request":{"place":"QC","minutes":[480],"rate":2000,"holidayMinutes":300},"error":"holidayMinutes is for a holiday in Quebec"}
 {"mode":"overtime","request":{"place":"NB","minutes":[480],"rate":2000},"error":"overtime is on the minimum wage here: give date or minimumWage"}
-{"mode":"overtime","request":{"place":"NL","minutes":[480],"rate":2000,"date":"2025-06-01"},"error":"no minimum wage on file for that date: give minimumWage"}
 {"mode":"holiday","request":{"place":"SK","days":20},"error":"missing field wages"}
 {"mode":"holiday","request":{"place":"AB","wages":400000},"error":"missing field days"}
 {"mode":"holiday","request":{"place":"AB","wages":400000,"days":0},"error":"days must not be 0"}
@@ -34,12 +32,12 @@
 {"mode":"vacation","request":{"place":"SK","years":10},"error":"missing field wages"}
 {"mode":"vacation","request":{"place":"SK","wages":100},"error":"missing field years"}
 {"mode":"vacation","request":{"place":"SK","years":-1,"wages":100},"error":"years must not be negative"}
-{"mode":"reporting","request":{"place":"AB","rate":2000},"error":"we found no rule for reporting pay here"}
-{"mode":"reporting","request":{"place":"NL","rate":2000},"error":"we found no rule for reporting pay here"}
 {"mode":"reporting","request":{"place":"NS","rate":2000},"error":"reporting pay is on the minimum wage here: give date or minimumWage"}
 {"mode":"reporting","request":{"place":"SK"},"error":"missing field rate"}
-{"mode":"vacation","request":{"place":"YT","years":3,"wages":100},"error":"we haven't read the vacation rule here"}
 {"mode":"overtime","request":{"place":"PE","minutes":[480],"rate":2000,"holidays":1},"error":"we found no rule for a holiday in the week here"}
 {"mode":"minimum-wage","request":{"place":"PE","date":"2027-10-01"},"error":"no minimum wage on file for that date"}
 {"mode":"minimum-wage","request":{"place":"BC","date":"2026-02-29"},"error":"date must be like 2026-12-18"}
 {"mode":"minimum-wage","request":{"place":"BC","date":"2026-04-31"},"error":"date must be like 2026-12-18"}
+{"mode":"minimum-wage","request":{"place":"NB","date":"2025-03-31"},"error":"no minimum wage on file for that date"}
+{"mode":"overtime","request":{"place":"NB","minutes":[480],"rate":2000,"date":"2025-01-01"},"error":"no minimum wage on file for that date: give minimumWage"}
+{"mode":"reporting","request":{"place":"AB","rate":2000},"error":"reporting pay is on the minimum wage here: give date or minimumWage"}

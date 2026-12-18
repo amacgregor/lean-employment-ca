@@ -81,8 +81,10 @@ every place in `places`, so the build checks the new one.
 * the second, for a new jurisdiction, field or kind of case, or a minimum wage for dates that were refused
 * the third, for anything else
 
+Before version 1.0.0, a change that gives a different result for the same request raises the second number.
+
 Change the version in `README.md` too. Run the exporter, which copies the version into `vectors/rules.json`. Commit,
-and tag the commit with the same version, such as `v0.2.1`.
+and tag the commit with the same version, such as `v0.3.0`.
 
 ## What CI checks
 

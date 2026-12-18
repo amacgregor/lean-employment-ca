@@ -54,16 +54,15 @@ def service : Place → Option (Int × String)
   | .NB => some (90, "days of employment in the 12 months before")
   | .NL => some (30, "days of employment")
   | .NS => some (15, "days with pay in the 30 days before")
-  | .NU => some (30, "days worked in the 12 months before")
+  | .NT | .NU => some (30, "days worked in the 12 months before")
   | .YT => some (30, "days of employment")
-  | .CA | .MB | .NT | .ON | .PE | .QC | .SK => none
+  | .CA | .MB | .ON | .PE | .QC | .SK => none
 
 /-- Whether an absence on the working day before or after, with no good reason, loses the holiday. In
-Prince Edward Island only an absence on both does. We haven't read the conditions of the Northwest
-Territories. -/
+Prince Edward Island only an absence on both does. -/
 def shifts : Place → Bool
-  | .AB | .MB | .NB | .NL | .NS | .NU | .ON | .QC | .YT => true
-  | .BC | .CA | .NT | .PE | .SK => false
+  | .AB | .MB | .NB | .NL | .NS | .NT | .NU | .ON | .QC | .YT => true
+  | .BC | .CA | .PE | .SK => false
 
 /-- What the employee is paid for a holiday not worked. -/
 def share (wages : Int) (commission : Bool) (tenth : Bool := false) : Int :=

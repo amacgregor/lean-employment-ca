@@ -26,7 +26,10 @@
     "onMinimumWage": false,
     "week": 2640
    },
-   "reporting": null,
+   "reporting": {
+    "minutes": 180,
+    "onMinimumWage": true
+   },
    "vacation": [
     {
      "share": [
@@ -117,6 +120,14 @@
    "minimumWage": {
     "last": 20270331,
     "rates": [
+     [
+      20240101,
+      1665
+     ],
+     [
+      20240401,
+      1730
+     ],
      [
       20250401,
       1775
@@ -237,6 +248,10 @@
     "last": 20270331,
     "rates": [
      [
+      20250401,
+      1565
+     ],
+     [
       20260401,
       1590
      ]
@@ -291,7 +306,11 @@
      ],
      [
       20240401,
-      null
+      1560
+     ],
+     [
+      20250401,
+      1600
      ],
      [
       20260401,
@@ -306,7 +325,10 @@
     "onMinimumWage": true,
     "week": 2400
    },
-   "reporting": null,
+   "reporting": {
+    "minutes": 180,
+    "onMinimumWage": true
+   },
    "vacation": [
     {
      "share": [
@@ -339,6 +361,18 @@
    "minimumWage": {
     "last": 20270331,
     "rates": [
+     [
+      20240101,
+      1500
+     ],
+     [
+      20240401,
+      1520
+     ],
+     [
+      20250401,
+      1570
+     ],
      [
       20251001,
       1650
@@ -387,8 +421,11 @@
    "holiday": {
     "commissions": false,
     "method": "Employment.Holiday.Method.normalOrAverage",
-    "service": null,
-    "shifts": false
+    "service": [
+     30,
+     "days worked in the 12 months before"
+    ],
+    "shifts": true
    },
    "minimumWage": {
     "last": 20270831,
@@ -406,7 +443,7 @@
    "overtime": {
     "day": 480,
     "double": null,
-    "holiday": null,
+    "holiday": 480,
     "onMinimumWage": false,
     "week": 2400
    },
@@ -675,6 +712,14 @@
     "last": 20270930,
     "rates": [
      [
+      20240101,
+      1400
+     ],
+     [
+      20241001,
+      1500
+     ],
+     [
       20251001,
       1535
      ],
@@ -748,8 +793,17 @@
     "minutes": 120,
     "onMinimumWage": false
    },
-   "vacation": []
+   "vacation": [
+    {
+     "share": [
+      4,
+      100
+     ],
+     "weeks": 2,
+     "years": 0
+    }
+   ]
   }
  },
- "specVersion": "0.2.1"
+ "specVersion": "0.3.0"
 }

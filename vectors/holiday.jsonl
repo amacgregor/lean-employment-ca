@@ -351,43 +351,57 @@
 {"request": {"days": 20, "place": "NT", "wages": 288000}, "result": {"eligible": true, "holidayPay": 14400, "total": 14400, "workedPay": 0}}
 {"request": {"days": 20, "minutes": 480, "place": "NT", "rate": 2500, "wages": 288000}, "result": {"eligible": true, "holidayPay": 14400, "total": 44400, "workedPay": 30000}}
 {"request": {"days": 20, "minutes": 781, "place": "NT", "rate": 1999, "wages": 288000}, "result": {"eligible": true, "holidayPay": 14400, "total": 53430, "workedPay": 39030}}
-{"request": {"absent": true, "days": 20, "place": "NT", "wages": 288000}, "result": {"eligible": true, "holidayPay": 14400, "total": 14400, "workedPay": 0}}
+{"request": {"absent": true, "days": 20, "place": "NT", "wages": 288000}, "result": {"eligible": false, "holidayPay": 0, "total": 0, "workedPay": 0}}
+{"request": {"days": 20, "place": "NT", "service": 14, "wages": 288000}, "result": {"eligible": false, "holidayPay": 0, "total": 0, "workedPay": 0}}
+{"request": {"days": 20, "place": "NT", "service": 90, "wages": 288000}, "result": {"eligible": true, "holidayPay": 14400, "total": 14400, "workedPay": 0}}
 {"request": {"days": 20, "normal": 16000, "place": "NT", "wages": 288000}, "result": {"eligible": true, "holidayPay": 16000, "total": 16000, "workedPay": 0}}
 {"request": {"days": 20, "minutes": 240, "normal": 16000, "place": "NT", "rate": 2000, "wages": 288000}, "result": {"eligible": true, "holidayPay": 16000, "total": 28000, "workedPay": 12000}}
 {"request": {"days": 13, "place": "NT", "wages": 239200}, "result": {"eligible": true, "holidayPay": 18400, "total": 18400, "workedPay": 0}}
 {"request": {"days": 13, "minutes": 480, "place": "NT", "rate": 2500, "wages": 239200}, "result": {"eligible": true, "holidayPay": 18400, "total": 48400, "workedPay": 30000}}
 {"request": {"days": 13, "minutes": 781, "place": "NT", "rate": 1999, "wages": 239200}, "result": {"eligible": true, "holidayPay": 18400, "total": 57430, "workedPay": 39030}}
-{"request": {"absent": true, "days": 13, "place": "NT", "wages": 239200}, "result": {"eligible": true, "holidayPay": 18400, "total": 18400, "workedPay": 0}}
+{"request": {"absent": true, "days": 13, "place": "NT", "wages": 239200}, "result": {"eligible": false, "holidayPay": 0, "total": 0, "workedPay": 0}}
+{"request": {"days": 13, "place": "NT", "service": 14, "wages": 239200}, "result": {"eligible": false, "holidayPay": 0, "total": 0, "workedPay": 0}}
+{"request": {"days": 13, "place": "NT", "service": 90, "wages": 239200}, "result": {"eligible": true, "holidayPay": 18400, "total": 18400, "workedPay": 0}}
 {"request": {"days": 13, "normal": 16000, "place": "NT", "wages": 239200}, "result": {"eligible": true, "holidayPay": 16000, "total": 16000, "workedPay": 0}}
 {"request": {"days": 13, "minutes": 240, "normal": 16000, "place": "NT", "rate": 2000, "wages": 239200}, "result": {"eligible": true, "holidayPay": 16000, "total": 28000, "workedPay": 12000}}
 {"request": {"days": 10, "place": "NT", "wages": 172000}, "result": {"eligible": true, "holidayPay": 17200, "total": 17200, "workedPay": 0}}
 {"request": {"days": 10, "minutes": 480, "place": "NT", "rate": 2500, "wages": 172000}, "result": {"eligible": true, "holidayPay": 17200, "total": 47200, "workedPay": 30000}}
 {"request": {"days": 10, "minutes": 781, "place": "NT", "rate": 1999, "wages": 172000}, "result": {"eligible": true, "holidayPay": 17200, "total": 56230, "workedPay": 39030}}
-{"request": {"absent": true, "days": 10, "place": "NT", "wages": 172000}, "result": {"eligible": true, "holidayPay": 17200, "total": 17200, "workedPay": 0}}
+{"request": {"absent": true, "days": 10, "place": "NT", "wages": 172000}, "result": {"eligible": false, "holidayPay": 0, "total": 0, "workedPay": 0}}
+{"request": {"days": 10, "place": "NT", "service": 14, "wages": 172000}, "result": {"eligible": false, "holidayPay": 0, "total": 0, "workedPay": 0}}
+{"request": {"days": 10, "place": "NT", "service": 90, "wages": 172000}, "result": {"eligible": true, "holidayPay": 17200, "total": 17200, "workedPay": 0}}
 {"request": {"days": 10, "normal": 16000, "place": "NT", "wages": 172000}, "result": {"eligible": true, "holidayPay": 16000, "total": 16000, "workedPay": 0}}
 {"request": {"days": 10, "minutes": 240, "normal": 16000, "place": "NT", "rate": 2000, "wages": 172000}, "result": {"eligible": true, "holidayPay": 16000, "total": 28000, "workedPay": 12000}}
 {"request": {"days": 19, "place": "NT", "wages": 340000}, "result": {"eligible": true, "holidayPay": 17895, "total": 17895, "workedPay": 0}}
 {"request": {"days": 19, "minutes": 480, "place": "NT", "rate": 2500, "wages": 340000}, "result": {"eligible": true, "holidayPay": 17895, "total": 47895, "workedPay": 30000}}
 {"request": {"days": 19, "minutes": 781, "place": "NT", "rate": 1999, "wages": 340000}, "result": {"eligible": true, "holidayPay": 17895, "total": 56925, "workedPay": 39030}}
-{"request": {"absent": true, "days": 19, "place": "NT", "wages": 340000}, "result": {"eligible": true, "holidayPay": 17895, "total": 17895, "workedPay": 0}}
+{"request": {"absent": true, "days": 19, "place": "NT", "wages": 340000}, "result": {"eligible": false, "holidayPay": 0, "total": 0, "workedPay": 0}}
+{"request": {"days": 19, "place": "NT", "service": 14, "wages": 340000}, "result": {"eligible": false, "holidayPay": 0, "total": 0, "workedPay": 0}}
+{"request": {"days": 19, "place": "NT", "service": 90, "wages": 340000}, "result": {"eligible": true, "holidayPay": 17895, "total": 17895, "workedPay": 0}}
 {"request": {"days": 19, "normal": 16000, "place": "NT", "wages": 340000}, "result": {"eligible": true, "holidayPay": 16000, "total": 16000, "workedPay": 0}}
 {"request": {"days": 19, "minutes": 240, "normal": 16000, "place": "NT", "rate": 2000, "wages": 340000}, "result": {"eligible": true, "holidayPay": 16000, "total": 28000, "workedPay": 12000}}
 {"request": {"days": 17, "place": "NT", "wages": 204000}, "result": {"eligible": true, "holidayPay": 12000, "total": 12000, "workedPay": 0}}
 {"request": {"days": 17, "minutes": 480, "place": "NT", "rate": 2500, "wages": 204000}, "result": {"eligible": true, "holidayPay": 12000, "total": 42000, "workedPay": 30000}}
 {"request": {"days": 17, "minutes": 781, "place": "NT", "rate": 1999, "wages": 204000}, "result": {"eligible": true, "holidayPay": 12000, "total": 51030, "workedPay": 39030}}
-{"request": {"absent": true, "days": 17, "place": "NT", "wages": 204000}, "result": {"eligible": true, "holidayPay": 12000, "total": 12000, "workedPay": 0}}
+{"request": {"absent": true, "days": 17, "place": "NT", "wages": 204000}, "result": {"eligible": false, "holidayPay": 0, "total": 0, "workedPay": 0}}
+{"request": {"days": 17, "place": "NT", "service": 14, "wages": 204000}, "result": {"eligible": false, "holidayPay": 0, "total": 0, "workedPay": 0}}
+{"request": {"days": 17, "place": "NT", "service": 90, "wages": 204000}, "result": {"eligible": true, "holidayPay": 12000, "total": 12000, "workedPay": 0}}
 {"request": {"days": 17, "normal": 16000, "place": "NT", "wages": 204000}, "result": {"eligible": true, "holidayPay": 16000, "total": 16000, "workedPay": 0}}
 {"request": {"days": 17, "minutes": 240, "normal": 16000, "place": "NT", "rate": 2000, "wages": 204000}, "result": {"eligible": true, "holidayPay": 16000, "total": 28000, "workedPay": 12000}}
 {"request": {"days": 7, "place": "NT", "wages": 100001}, "result": {"eligible": true, "holidayPay": 14286, "total": 14286, "workedPay": 0}}
 {"request": {"days": 7, "minutes": 480, "place": "NT", "rate": 2500, "wages": 100001}, "result": {"eligible": true, "holidayPay": 14286, "total": 44286, "workedPay": 30000}}
 {"request": {"days": 7, "minutes": 781, "place": "NT", "rate": 1999, "wages": 100001}, "result": {"eligible": true, "holidayPay": 14286, "total": 53316, "workedPay": 39030}}
-{"request": {"absent": true, "days": 7, "place": "NT", "wages": 100001}, "result": {"eligible": true, "holidayPay": 14286, "total": 14286, "workedPay": 0}}
+{"request": {"absent": true, "days": 7, "place": "NT", "wages": 100001}, "result": {"eligible": false, "holidayPay": 0, "total": 0, "workedPay": 0}}
+{"request": {"days": 7, "place": "NT", "service": 14, "wages": 100001}, "result": {"eligible": false, "holidayPay": 0, "total": 0, "workedPay": 0}}
+{"request": {"days": 7, "place": "NT", "service": 90, "wages": 100001}, "result": {"eligible": true, "holidayPay": 14286, "total": 14286, "workedPay": 0}}
 {"request": {"days": 7, "normal": 16000, "place": "NT", "wages": 100001}, "result": {"eligible": true, "holidayPay": 16000, "total": 16000, "workedPay": 0}}
 {"request": {"days": 7, "minutes": 240, "normal": 16000, "place": "NT", "rate": 2000, "wages": 100001}, "result": {"eligible": true, "holidayPay": 16000, "total": 28000, "workedPay": 12000}}
 {"request": {"days": 1, "place": "NT", "wages": 0}, "result": {"eligible": true, "holidayPay": 0, "total": 0, "workedPay": 0}}
 {"request": {"days": 1, "minutes": 480, "place": "NT", "rate": 2500, "wages": 0}, "result": {"eligible": true, "holidayPay": 0, "total": 30000, "workedPay": 30000}}
 {"request": {"days": 1, "minutes": 781, "place": "NT", "rate": 1999, "wages": 0}, "result": {"eligible": true, "holidayPay": 0, "total": 39030, "workedPay": 39030}}
-{"request": {"absent": true, "days": 1, "place": "NT", "wages": 0}, "result": {"eligible": true, "holidayPay": 0, "total": 0, "workedPay": 0}}
+{"request": {"absent": true, "days": 1, "place": "NT", "wages": 0}, "result": {"eligible": false, "holidayPay": 0, "total": 0, "workedPay": 0}}
+{"request": {"days": 1, "place": "NT", "service": 14, "wages": 0}, "result": {"eligible": false, "holidayPay": 0, "total": 0, "workedPay": 0}}
+{"request": {"days": 1, "place": "NT", "service": 90, "wages": 0}, "result": {"eligible": true, "holidayPay": 0, "total": 0, "workedPay": 0}}
 {"request": {"days": 1, "normal": 16000, "place": "NT", "wages": 0}, "result": {"eligible": true, "holidayPay": 16000, "total": 16000, "workedPay": 0}}
 {"request": {"days": 1, "minutes": 240, "normal": 16000, "place": "NT", "rate": 2000, "wages": 0}, "result": {"eligible": true, "holidayPay": 16000, "total": 28000, "workedPay": 12000}}
 {"request": {"days": 20, "place": "NU", "wages": 288000}, "result": {"eligible": true, "holidayPay": 14400, "total": 14400, "workedPay": 0}}

@@ -32,7 +32,7 @@ a province or territory. A request that can't be answered gives `{"error": "..."
 
 open Lean Employment
 
-def specVersion : String := "0.2.1"
+def specVersion : String := "0.3.0"
 
 def opt (j : Json) (k : String) : Option Int := (j.getObjVal? k).toOption.bind (·.getInt?.toOption)
 def has (j : Json) (k : String) : Bool := (j.getObjVal? k).isOk
@@ -172,6 +172,9 @@ def runReporting (j : Json) : Except String Json := do
   let applies := !(p == .NB && 2 * min.getD 0 ≤ rate)
   let floor := if applies then pay (if atMinimum then min.getD 0 else rate) least else 0
   let own := pay rate worked
+  if p == .NL then
+    return Json.mkObj [("paidMinutes", toJson (max worked least)),
+      ("pay", toJson (own + pay (min.getD 0) (max 0 (least - worked))))]
   pure (Json.mkObj [("paidMinutes", toJson (if atMinimum || !applies then worked else max worked least)),
     ("pay", toJson (max own floor))])
 

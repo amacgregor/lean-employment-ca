@@ -14,24 +14,24 @@ gives the deductions.
 
 ## Coverage
 
-Version 0.2.1 has the Canada Labour Code, every province, and every territory:
+Version 0.3.0 has the Canada Labour Code, every province, and every territory:
 
 | | Minimum wage | Overtime | Holiday pay | Vacation | Reporting pay |
 |---|---|---|---|---|---|
-| Canada Labour Code (`CA`) | From April 2025 | Yes | Yes | Yes | Yes |
-| Alberta | From 2024 | Yes | Yes | Yes | No rule found |
+| Canada Labour Code (`CA`) | From 2024 | Yes | Yes | Yes | Yes |
+| Alberta | From 2024 | Yes | Yes | Yes | Yes |
 | British Columbia | From 2024 | Yes | Yes | Yes | Yes |
 | Manitoba | From 2024 | Yes | Yes | Yes | Yes |
-| New Brunswick | From April 2026 | Yes | Yes | Yes | Yes |
-| Newfoundland and Labrador | To March 2024, and from April 2026 | Yes | Yes | Yes | No rule found |
-| Nova Scotia | From October 2025 | Yes | Yes | Yes | Yes |
+| New Brunswick | From April 2025 | Yes | Yes | Yes | Yes |
+| Newfoundland and Labrador | From 2024 | Yes | Yes | Yes | Yes |
+| Nova Scotia | From 2024 | Yes | Yes | Yes | Yes |
 | Northwest Territories | From September 2025 | Yes | Yes | Yes | Yes |
 | Nunavut | From 2024 to August 2026 | Yes | Yes | Yes | Yes |
 | Ontario | From 2024 | Yes | Yes | Yes | Yes |
 | Prince Edward Island | From 2024 | Yes | Yes | Yes | Yes |
 | Quebec | From May 2025 | Yes | Yes | Yes | Yes |
-| Saskatchewan | From October 2025 | Yes | Yes | Yes | Yes |
-| Yukon | From April 2025 | Yes | Yes | Not read | Yes |
+| Saskatchewan | From 2024 | Yes | Yes | Yes | Yes |
+| Yukon | From April 2025 | Yes | Yes | Yes | Yes |
 
 A request that the rules can't answer gets an error, never a guess: a date with no minimum wage on file, for
 example.
@@ -95,7 +95,7 @@ python3 scripts/export_vectors.py   # rewrites vectors/
 python3 scripts/test_oracle.py
 ```
 
-[`vectors/`](vectors) has 3,053 requests with their results, and `errors.jsonl` has 45 requests that must be
+[`vectors/`](vectors) has 3,277 requests with their results, and `errors.jsonl` has 43 requests that must be
 refused. A library in another language passes when it gives the same answers.
 
 ## Limits

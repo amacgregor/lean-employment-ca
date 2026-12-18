@@ -58,6 +58,8 @@ These rules are only in the Lean files:
 * The rates of 1.5 times and double.
 * The parts of the wages that are holiday pay: a twentieth, a sixtieth for commissions, and a tenth in Yukon.
 * Pay for work on a holiday, with British Columbia's double time after 12 hours and Newfoundland and Labrador's rule.
+* Reporting pay in Newfoundland and Labrador: the time worked at the employee's rate, and the rest of the three
+  hours at the minimum wage.
 * Work on a holiday by an employee who doesn't qualify, which has a rule only in British Columbia and Ontario.
 * Reporting pay for other shifts. British Columbia pays 240 minutes when the shift is over 480. Manitoba and Ontario
   pay the shift if it is under 180.
@@ -151,11 +153,11 @@ Refuse a request when:
 * A field isn't for the place: `holidayMinutes` outside Quebec or with no holiday, `regularDay` outside Alberta,
   `service` where it isn't counted, `normal` where holiday pay is always a share or an average, `commission` where
   commissions have no rule.
-* The place has no rule on file. That is reporting pay in Alberta or Newfoundland and Labrador, vacation in Yukon,
-  and a holiday in the week where `overtime.holiday` is `null`.
+* The place has no rule on file. That is a holiday in the week where `overtime.holiday` is `null`.
 * The date has no minimum wage on file. Never use the rate of another date.
 * The rule needs the minimum wage and the request has neither `date` nor `minimumWage`: overtime in New Brunswick and
-  Newfoundland and Labrador, and reporting pay in New Brunswick and Nova Scotia.
+  Newfoundland and Labrador, and reporting pay in Alberta, New Brunswick, Newfoundland and Labrador, and
+  Nova Scotia.
 
 ## Versions
 

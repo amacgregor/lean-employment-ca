@@ -10,7 +10,7 @@ rule follows the law and the difference is listed below.
 | British Columbia | Employment Standards Act and Regulation | bclaws.gov.bc.ca, current to December 15, 2026 |
 | Manitoba | The Employment Standards Code | web2.gov.mb.ca, current to December 15, 2026, and gov.mb.ca fact sheets |
 | New Brunswick | Employment Standards Act | gnb.ca pages; the Act on laws.gnb.ca is current only to January 1, 2024 |
-| Newfoundland and Labrador | Labour Standards Act and Regulation 781/96 | assembly.nl.ca |
+| Newfoundland and Labrador | Labour Standards Act and Regulation 781/96 | assembly.nl.ca, and the government's guide "Your Rights at Work" |
 | Nova Scotia | Labour Standards Code and Minimum Wage Order (General) | nslegislature.ca, novascotia.ca, and the guide to the Code of April 2026 |
 | Northwest Territories | Employment Standards Act and Regulations | The Act, and the Regulations as amended by R-092-2026 |
 | Nunavut | Labour Standards Act and Wages Regulations | nunavutlegislation.ca: the Act as of June 13, 2022, and regulations R-035-2023 and R-020-2025 |
@@ -26,18 +26,17 @@ From the law or a government page, except these:
 
 | Place | Rate | Source |
 |---|---|---|
-| Newfoundland and Labrador | $16.35 from April 1, 2026 | Two law firms' summaries. The government's page wasn't read. |
 | Quebec | $16.10 from May 1, 2025 | The CNESST page gives it as the rate before May 2026. The start date is from law firms' summaries. |
-| Saskatchewan | $15.35 from October 1, 2025 | Nunavut's 2025 minimum wage report and two summaries. |
-| Canada Labour Code | $17.75 from April 1, 2025 | The canada.ca page. |
 | Northwest Territories | $16.95 from September 1, 2025 | A government news release and one summary. The Regulations give only the current $17.20. |
 | Prince Edward Island | Every rate | The government's news releases of October 2023, September 2024, April 2025, March 2026 and April 2026, as its search page lists them. The minimum wage order wasn't read. |
 | Yukon | $17.94 from April 1, 2025 | The yukon.ca page gives the rate. The start date is from Nunavut's report. |
 
-Not on file, so refused: New Brunswick before April 2026, Nova Scotia before October 2025, Saskatchewan before
-October 2025, Quebec before May 2025, the Canada Labour Code before April 2025, Newfoundland and Labrador from
-April 2024 to March 2026, Nunavut from September 2026, the Northwest Territories before September 2025,
-and Yukon before April 2025.
+The rates of the Canada Labour Code, New Brunswick, Nova Scotia and Saskatchewan are from the governments' news
+releases. Newfoundland and Labrador's are from the table of its Statistics Agency.
+
+Not on file, so refused: New Brunswick before April 2025, Quebec before May 2025, Nunavut from September 2026,
+the Northwest Territories before September 2025, and Yukon before April 2025. New Brunswick's rate before April
+2025 was $15.30, but we haven't read when it started.
 
 A federally regulated employer pays the province's minimum wage if it is higher. The `CA` rate is only the
 federal one.
@@ -64,13 +63,14 @@ becomes $19.75.
   The fact sheet's examples match the greater of the two totals, which `Overtime.methods_agree` proves is the
   same.
 * **A holiday in the week.** The federal, Saskatchewan, Nunavut and Yukon rules lower the weekly limit by
-  8 hours. Quebec counts the holiday's normal hours as worked. Alberta and Ontario don't change the limit. For
-  British Columbia, Manitoba, New Brunswick, Nova Scotia, Newfoundland and Labrador, Prince Edward Island and
-  the Northwest Territories we found no rule, so a request with `holidays` is refused there.
-* **Yukon, vacation.** The fact sheets that we read don't give the rule, so a vacation request is refused.
+  8 hours, and so does the Northwest Territories' Act. Quebec counts the holiday's normal hours as worked. Alberta and Ontario don't change the limit. For
+  British Columbia, Manitoba, New Brunswick, Nova Scotia, Newfoundland and Labrador and Prince Edward Island
+  we found no rule, so a request with `holidays` is refused there.
+* **Yukon, vacation.** The yukon.ca page gives two weeks and 4%, with no step for longer service.
+* **Reporting pay, Alberta.** Three hours at the minimum wage, from the alberta.ca page on hours of work.
+* **Reporting pay, Newfoundland and Labrador.** The guide pays the time worked, and the rest of three hours at
+  the minimum wage. A shift scheduled for less than three hours is paid as worked.
 * **Yukon, fact sheets.** They are from 2021 and 2023. A later change to the Act would not be in the rules.
-* **Northwest Territories, holiday pay.** We haven't read who qualifies. Every employee is treated as
-  qualified.
 * **Prince Edward Island, holiday pay.** An employee loses the holiday only by an absence on both the work day
   before and the work day after. `absent` means one of the two, so it changes nothing there.
 * **Ontario, holiday pay.** The wages for the calculation include the vacation pay payable for the four weeks.

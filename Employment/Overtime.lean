@@ -39,7 +39,7 @@ def rule : Place → Rule
   | .NB => { day := none, week := 2640, minimum := true }
   | .NL => { day := none, week := 2400, minimum := true }
   | .NS => { day := none, week := 2880 }
-  | .NT => { day := some 480, week := 2400 }
+  | .NT => { day := some 480, week := 2400, holiday := some 480 }
   | .NU => { day := some 480, week := 2400, holiday := some 480 }
   -- Ontario doesn't count the hours of a holiday that are paid at 1.5 times.
   | .ON => { day := none, week := 2640, holiday := some 0 }
