@@ -449,7 +449,7 @@
           "weight": 2,
           "title": "Group limits: Alberta monthly groups, federal city and highway drivers, Quebec standard weeks, Ontario special thresholds",
           "status": "done",
-          "note": "From government pages, not regulation text. Ontario: 4 of the 8 pages of the special-rules guide read (manufacturing/construction, transportation, hospitality, agriculture)",
+          "note": "From government pages, not regulation text. Ontario: all 8 pages of the special-rules guide read; the limits are on 4 of them",
           "evidence": [
             "Employment/Overtime.lean:groups",
             "Oracle.lean:carryMinutes"
@@ -484,7 +484,7 @@
           "weight": 2,
           "title": "Remaining group limits and exemptions",
           "status": "open",
-          "note": "Not read: Ontario pages for health, household, government and other jobs; Alberta firefighters and caregivers; federal bus, shipping and rail; groups in BC, SK, MB, NB, NL, PE and the territories; jobs exempt from overtime everywhere. Needs either the reading or maintainer sign-off on scope"
+          "note": "Ontario is finished: all eight pages of the special-rules guide read, and the last four hold only exemptions. Not read: Alberta firefighters and caregivers; federal bus, shipping and rail; groups in BC, SK, MB, NB, NL, PE and the territories. Jobs exempt from overtime are not modelled anywhere. Needs either the reading or maintainer sign-off on scope"
         },
         {
           "id": "ot-regular-rate-none",

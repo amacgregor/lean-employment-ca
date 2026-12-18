@@ -99,8 +99,10 @@ becomes $19.75.
   Regulations: 9 hours a day and 45 a week in a city, 60 a week on the highway, and 36 and 50 in a week with a
   holiday. Days of mixed work aren't in the rules.
 * **Quebec, groups.** The CNESST page on the standard work week: 44, 47, 55 and 60 hours.
-* **Ontario, groups.** The ontario.ca guide to industries and jobs with special rules. We read four of its
-  eight pages: manufacturing and construction, transportation, hospitality, and agriculture.
+* **Ontario, groups.** The ontario.ca guide to industries and jobs with special rules. We read all eight
+  pages. The limits are on four of them: manufacturing and construction, transportation, hospitality, and
+  agriculture. The other four name jobs that get no overtime pay, and give no other limit. The rules don't
+  decide whether a job is exempt.
 * **Ontario, two rates.** The guide's example: an hour of overtime pays 1.5 times the rate of the work in that
   hour.
 * **British Columbia, a holiday that was worked.** The interpretation guide to section 40: the time counts for
