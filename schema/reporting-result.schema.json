@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Reporting pay: result",
+  "description": "The result, or an error.",
+  "oneOf": [
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "paidMinutes",
+        "pay"
+      ],
+      "properties": {
+        "paidMinutes": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "The time that is paid. Minutes."
+        },
+        "pay": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "The pay for the day. Cents."
+        }
+      }
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "error"
+      ],
+      "properties": {
+        "error": {
+          "type": "string",
+          "description": "Why the request is refused. A library can use other words."
+        }
+      }
+    }
+  ]
+}

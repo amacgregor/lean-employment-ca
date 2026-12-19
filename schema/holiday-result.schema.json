@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Holiday: result",
+  "description": "The result, or an error.",
+  "oneOf": [
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "eligible",
+        "holidayPay",
+        "workedPay",
+        "total"
+      ],
+      "properties": {
+        "eligible": {
+          "type": "boolean",
+          "description": "Whether the employee qualifies."
+        },
+        "holidayPay": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "The pay for the holiday. Cents."
+        },
+        "workedPay": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "The pay for the time worked on it. Cents."
+        },
+        "total": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Both. Cents."
+        }
+      }
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "error"
+      ],
+      "properties": {
+        "error": {
+          "type": "string",
+          "description": "Why the request is refused. A library can use other words."
+        }
+      }
+    }
+  ]
+}

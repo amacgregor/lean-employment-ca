@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Averaging: request",
+  "description": "An agreement to average hours over some weeks. What is refused is in `vectors/errors.jsonl`.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "place",
+    "rate"
+  ],
+  "properties": {
+    "place": {
+      "enum": [
+        "CA",
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "NT",
+        "NU",
+        "ON",
+        "PE",
+        "QC",
+        "SK",
+        "YT"
+      ],
+      "description": "`CA` for the Canada Labour Code, or the two letters of a province or territory."
+    },
+    "rate": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "The wage for an hour. Cents."
+    },
+    "minutes": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "description": "Minutes worked in each week."
+    },
+    "holidays": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Holidays in the weeks, where the place counts them."
+    },
+    "weeks": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "The weeks of the agreement."
+    },
+    "days": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "description": "Minutes worked on each day."
+    },
+    "scheduled": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "description": "British Columbia and Alberta: the minutes of the agreement for each day."
+    },
+    "dayLimits": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "description": "Saskatchewan and Manitoba: the minutes of each day after which the agreement gives overtime."
+    },
+    "authorized": {
+      "type": "boolean",
+      "description": "Quebec: an authorization of the CNESST, a collective agreement or a decree."
+    },
+    "group": {
+      "type": "string",
+      "description": "`oilTruck` in Saskatchewan or `finFishLiveIn` in British Columbia."
+    }
+  }
+}

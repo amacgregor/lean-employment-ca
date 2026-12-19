@@ -92,13 +92,14 @@ a province or territory. A request that can't be answered gives `{"error": "..."
   For `accumulatedOvertime`, give only the time worked in the last 52 weeks. `paper`: `true` for a
   paper form. Gives `hours` for Block 15A, `earnings` for Block 15B, and `periods` for Block 15C.
 * `rules`: prints the rates, limits and brackets as JSON.
+* `fields`: prints the fields that each mode takes, as JSON. `scripts/check_schemas.py` uses it.
 
 `minimumWage` is used before `date` if a request has both.
 -/
 
 open Lean Employment
 
-def specVersion : String := "0.8.0"
+def specVersion : String := "0.8.1"
 
 def opt (j : Json) (k : String) : Option Int := (j.getObjVal? k).toOption.bind (·.getInt?.toOption)
 def has (j : Json) (k : String) : Bool := (j.getObjVal? k).isOk
@@ -115,6 +116,48 @@ def check (j : Json) (numbers others : List String) : Except String Place := do
   let .ok p := j.getObjVal? "place" | throw "missing field place"
   let some (_, place) := places.find? (toJson ·.1 == p) | throw "unknown place"
   pure place
+
+/-- The fields of each mode, without `place`: those that are whole numbers, and the others. -/
+def modeFields : List (String × List String × List String) :=
+  [
+   ("minimum-wage", [],
+      ["date", "kind"]),
+   ("overtime", ["rate", "holidays", "holidayMinutes", "minimumWage", "dayOffMinutes", "holidayDay", "carryMinutes"],
+      ["minutes", "date", "group", "tenHourDays", "rates", "shortMonth"]),
+   ("averaging", ["rate", "holidays", "weeks"],
+      ["minutes", "days", "scheduled", "dayLimits", "authorized", "group"]),
+   ("regular-rate", ["amount", "minutes", "minimumWage", "rate"],
+      ["basis", "date"]),
+   ("holiday", ["wages", "days", "normal", "service", "rate", "minutes"],
+      ["commission", "absent", "regularDay"]),
+   ("vacation", ["years", "wages"],
+      []),
+   ("termination", ["years", "months", "days", "serviceDays", "weekWage", "noticeGiven"],
+      ["weekWages"]),
+   ("group-termination", ["employees", "workforce"],
+      []),
+   ("severance", ["years", "months", "days", "dayWage", "weekWage"],
+      ["payroll"]),
+   ("reporting", ["rate", "minutes", "scheduled", "minimumWage"],
+      ["date"]),
+   ("pay-period", ["minimumWage"],
+      ["date", "weeks", "holidays", "reporting", "vacation"]),
+   ("roe", [], ["payPeriod", "periods", "payments", "paper"])]
+
+/-- The fields of the parts of a `roe` request. -/
+def roePeriodFields : List String := ["minutes", "earnings"]
+def roePaymentFields : List String := ["kind", "amount", "minutes", "period"]
+
+def checkMode (j : Json) (mode : String) : Except String Place :=
+  match modeFields.find? (·.1 == mode) with
+  | some (_, numbers, others) => check j numbers others
+  | none => throw "unknown mode"
+
+/-- What `oracle fields` prints: the fields that each mode takes. -/
+def fieldsJson : Json :=
+  Json.mkObj ((modeFields.map fun (m, numbers, others) =>
+    (m, toJson ((if m == "roe" then [] else ["place"]) ++ numbers ++ others)))
+    ++ [("roe.periods", toJson roePeriodFields), ("roe.payments", toJson roePaymentFields)])
 
 def need (j : Json) (k : String) : Except String Int :=
   match opt j k with | some v => pure v | none => throw s!"missing field {k}"
@@ -153,7 +196,7 @@ def minimum (j : Json) (p : Place) : Except String (Option Int) := do
   | none => throw "no minimum wage on file for that date: give minimumWage"
 
 def runMinimum (j : Json) : Except String Json := do
-  let p ← check j [] ["date", "kind"]
+  let p ← checkMode j "minimum-wage"
   let some d ← readDate j | throw "missing field date"
   if let .ok k := j.getObjVal? "kind" then
     let some (_, unit, row) := (MinimumWage.special p).find? (toJson ·.1 == k)
@@ -171,8 +214,7 @@ def minutesList (j : Json) (field : String) (top : Int) : Except String (List In
     | .error _ => throw s!"{field} has numbers from 0 to {top}"
 
 def runOvertime (j : Json) : Except String Json := do
-  let p ← check j ["rate", "holidays", "holidayMinutes", "minimumWage", "dayOffMinutes", "holidayDay", "carryMinutes"]
-    ["minutes", "date", "group", "tenHourDays", "rates", "shortMonth"]
+  let p ← checkMode j "overtime"
   let (r, span) ← match j.getObjVal? "group" with
     | .error _ => pure (Overtime.rule p, 7)
     | .ok g => match (Overtime.groups p).find? (toJson ·.1 == g) with
@@ -245,7 +287,7 @@ def runOvertime (j : Json) : Except String Json := do
     ++ (if (min.map fun m => decide (own < m)).getD false then [("underMinimum", toJson true)] else [])))
 
 def runAveraging (j : Json) : Except String Json := do
-  let p ← check j ["rate", "holidays", "weeks"] ["minutes", "days", "scheduled", "dayLimits", "authorized", "group"]
+  let p ← checkMode j "averaging"
   -- Saskatchewan, section 3-5: an oil truck driver's hours over 40 in a week, less the hours under 40 in
   -- the other weeks, are paid once a year.
   let oil := p == .SK && (j.getObjVal? "group").toOption == some (toJson "oilTruck")
@@ -299,7 +341,7 @@ def runAveraging (j : Json) : Except String Json := do
       ("overtimeRate", toJson rate), ("pay", toJson (pay own s.regular + pay rate s.half + pay own s.double 2))])
 
 def runRegularRate (j : Json) : Except String Json := do
-  let p ← check j ["amount", "minutes", "minimumWage", "rate"] ["basis", "date"]
+  let p ← checkMode j "regular-rate"
   let .ok b := j.getObjVal? "basis" | throw "missing field basis"
   let some (_, basis) := RegularRate.bases.find? (toJson ·.1 == b) | throw "unknown basis"
   if !(RegularRate.allowed p).contains basis then throw "we found no rule for this basis here"
@@ -322,7 +364,7 @@ def runRegularRate (j : Json) : Except String Json := do
   pure (Json.mkObj [("rate", toJson rate)])
 
 def runHoliday (j : Json) : Except String Json := do
-  let p ← check j ["wages", "days", "normal", "service", "rate", "minutes"] ["commission", "absent", "regularDay"]
+  let p ← checkMode j "holiday"
   let commission ← flag j "commission" false
   let absent ← flag j "absent" false
   let regularDay ← flag j "regularDay" true
@@ -358,7 +400,7 @@ def runHoliday (j : Json) : Except String Json := do
     ("total", toJson (w.holiday + w.worked))])
 
 def runVacation (j : Json) : Except String Json := do
-  let p ← check j ["years", "wages"] []
+  let p ← checkMode j "vacation"
   let years ← need j "years"
   if (Vacation.steps p).isEmpty then throw "we haven't read the vacation rule here"
   let s := Vacation.step p years.toNat
@@ -374,7 +416,7 @@ def service (j : Json) : Except String Termination.Service := do
   pure s
 
 def runTermination (j : Json) : Except String Json := do
-  let p ← check j ["years", "months", "days", "serviceDays", "weekWage", "noticeGiven"] ["weekWages"]
+  let p ← checkMode j "termination"
   let s ← service j
   let total := (opt j "serviceDays").map (·.toNat)
   let some weeks := Termination.weeks (Termination.employer p) s total
@@ -405,7 +447,7 @@ def runTermination (j : Json) : Except String Json := do
     (if p == .NS && 10 ≤ s.years then [("causeOnly", toJson true)] else [])))
 
 def runGroup (j : Json) : Except String Json := do
-  let p ← check j ["employees", "workforce"] []
+  let p ← checkMode j "group-termination"
   let n := (← need j "employees").toNat
   if has j "workforce" && !Termination.quarter p then throw "workforce is for New Brunswick and Prince Edward Island"
   let enough ← if Termination.quarter p then do
@@ -416,7 +458,7 @@ def runGroup (j : Json) : Except String Json := do
   pure (Json.mkObj [("weeks", toJson (if enough then Termination.groupWeeks p n else 0))])
 
 def runSeverance (j : Json) : Except String Json := do
-  let p ← check j ["years", "months", "days", "dayWage", "weekWage"] ["payroll"]
+  let p ← checkMode j "severance"
   let s ← service j
   match p with
   | .CA =>
@@ -434,7 +476,7 @@ def runSeverance (j : Json) : Except String Json := do
   | _ => throw "the law has no severance pay here"
 
 def runReporting (j : Json) : Except String Json := do
-  let p ← check j ["rate", "minutes", "scheduled", "minimumWage"] ["date"]
+  let p ← checkMode j "reporting"
   let rate ← need j "rate"
   let worked := (opt j "minutes").getD 0
   let some (least, atMinimum) := MinimumWage.reporting p ((opt j "scheduled").getD 180)
@@ -469,7 +511,7 @@ def periodParts (j : Json) (field : String) (dated : Bool) (run : Json → Excep
     | .error e => throw s!"{field} {i + 1}: {e}"
 
 def runPeriod (j : Json) : Except String Json := do
-  let p ← check j ["minimumWage"] ["date", "weeks", "holidays", "reporting", "vacation"]
+  let p ← checkMode j "pay-period"
   let _ ← readDate j
   let field (r : Json) (k : String) : Int := ((r.getObjVal? k).toOption.bind (·.getInt?.toOption)).getD 0
   let weeks ← periodParts j "weeks" true runOvertime
@@ -526,7 +568,7 @@ def only (j : Json) (what : String) (allowed : List String) : Except String Unit
     if !allowed.contains k then throw s!"unknown field {k}"
 
 def runRoe (j : Json) : Except String Json := do
-  only j "a request" ["payPeriod", "periods", "payments", "paper"]
+  only j "a request" (((modeFields.find? (·.1 == "roe")).map (·.2.2)).getD [])
   let .ok t := j.getObjVal? "payPeriod" | throw "missing field payPeriod"
   let some (_, t) := Roe.payTypes.find? (toJson ·.1 == t) | throw "unknown payPeriod"
   let paper ← flag j "paper" false
@@ -534,7 +576,7 @@ def runRoe (j : Json) : Except String Json := do
   let .ok ps := ps.getArr? | throw "periods must be a list"
   if ps.isEmpty then throw "periods has the final pay period at least"
   let periods ← ps.toList.mapM fun x => do
-    only x "a pay period" ["minutes", "earnings"]
+    only x "a pay period" roePeriodFields
     let some m ← whole x "minutes" | throw "missing field minutes"
     let some e ← whole x "earnings" | throw "missing field earnings"
     pure (m, e)
@@ -543,7 +585,7 @@ def runRoe (j : Json) : Except String Json := do
     | .ok v => do
       let .ok v := v.getArr? | throw "payments must be a list"
       v.toList.mapM fun x => do
-        only x "a payment" ["kind", "amount", "minutes", "period"]
+        only x "a payment" roePaymentFields
         let .ok k := x.getObjVal? "kind" | throw "missing field kind"
         let some k := Roe.kinds.find? (toJson ·.name == k) | throw "unknown kind"
         let some amount ← whole x "amount" | throw "missing field amount"
@@ -628,4 +670,5 @@ def main (args : List String) : IO Unit := do
   | ["pay-period"] => go runPeriod
   | ["roe"] => go runRoe
   | ["rules"] => IO.println rulesJson.pretty
-  | _ => IO.eprintln "usage: oracle minimum-wage | overtime | holiday | vacation | reporting | averaging | regular-rate | termination | severance | group-termination | pay-period | roe | rules"
+  | ["fields"] => IO.println fieldsJson.compress
+  | _ => IO.eprintln "usage: oracle minimum-wage | overtime | holiday | vacation | reporting | averaging | regular-rate | termination | severance | group-termination | pay-period | roe | rules | fields"

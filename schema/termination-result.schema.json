@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Termination: result",
+  "description": "The result, or an error.",
+  "oneOf": [
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "weeks",
+        "employeeWeeks"
+      ],
+      "properties": {
+        "weeks": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "The employer's notice, in weeks."
+        },
+        "employeeWeeks": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "The employee's notice, in weeks. `null` where the law asks for none."
+        },
+        "payWeeks": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "The weeks of notice not given."
+        },
+        "pay": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "The wages for those weeks, in cents. `null` without wages in the request."
+        },
+        "causeOnly": {
+          "type": "boolean",
+          "description": "Nova Scotia: `true` with 10 years, when the employer needs a just cause."
+        }
+      }
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "error"
+      ],
+      "properties": {
+        "error": {
+          "type": "string",
+          "description": "Why the request is refused. A library can use other words."
+        }
+      }
+    }
+  ]
+}

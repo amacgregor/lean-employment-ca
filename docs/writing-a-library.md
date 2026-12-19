@@ -42,6 +42,8 @@ field is absent.
 
 ## The rules as data
 
+[`schema/`](../schema) has a JSON Schema for the request and the result of each mode, with the unit of every field.
+
 `vectors/rules.json` is what `oracle rules` prints. `roe` has the numbers of pay periods for the `hours` and the
 `earnings` of each pay period type, and each kind of payment: whether it is `insurable`, whether its `hours` count, and
 its `period` (`last`, `paid` or `either`). Under `places`, each place has:

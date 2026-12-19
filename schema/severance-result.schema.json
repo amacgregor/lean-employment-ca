@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Severance pay: result",
+  "description": "The result, or an error.",
+  "oneOf": [
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "pay"
+      ],
+      "properties": {
+        "days": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Federal: the days of wages."
+        },
+        "eligible": {
+          "type": "boolean",
+          "description": "Ontario: whether the employee qualifies."
+        },
+        "pay": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "The severance pay. Cents."
+        }
+      }
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "error"
+      ],
+      "properties": {
+        "error": {
+          "type": "string",
+          "description": "Why the request is refused. A library can use other words."
+        }
+      }
+    }
+  ]
+}

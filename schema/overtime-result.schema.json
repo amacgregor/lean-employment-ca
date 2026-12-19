@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Overtime: result",
+  "description": "The result, or an error.",
+  "oneOf": [
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "regular",
+        "half",
+        "double",
+        "pay"
+      ],
+      "properties": {
+        "regular": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Time at the employee's rate. Minutes."
+        },
+        "half": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Time at 1.5 times. Minutes."
+        },
+        "double": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Time at double. Minutes."
+        },
+        "overtimeRate": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "The rate for an hour of overtime. Cents."
+        },
+        "pay": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "The pay for all the time. Cents."
+        },
+        "underMinimum": {
+          "type": "boolean",
+          "description": "`true` if `rate` is under the minimum wage."
+        }
+      }
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "error"
+      ],
+      "properties": {
+        "error": {
+          "type": "string",
+          "description": "Why the request is refused. A library can use other words."
+        }
+      }
+    }
+  ]
+}

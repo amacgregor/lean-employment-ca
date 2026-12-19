@@ -1,0 +1,101 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Overtime: request",
+  "description": "The pay of one week. What is refused is in `vectors/errors.jsonl`.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "place",
+    "minutes"
+  ],
+  "properties": {
+    "place": {
+      "enum": [
+        "CA",
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "NT",
+        "NU",
+        "ON",
+        "PE",
+        "QC",
+        "SK",
+        "YT"
+      ],
+      "description": "`CA` for the Canada Labour Code, or the two letters of a province or territory."
+    },
+    "minutes": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "description": "Minutes worked on each day, in order. With `rates`, the minutes of each part of the week."
+    },
+    "rate": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "The wage for an hour. Cents."
+    },
+    "rates": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "description": "Ontario: the rate of each part in `minutes`, in cents."
+    },
+    "holidays": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "How many holidays the week has. Leave the time worked on them out of `minutes`."
+    },
+    "holidayMinutes": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Quebec and Manitoba: the normal working time of the holidays, if not 8 hours each. In Quebec, also the vacation in the week. Minutes."
+    },
+    "minimumWage": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "The minimum wage for an hour. Used before `date`. Cents."
+    },
+    "date": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+      "description": "A day, as `2026-12-18`."
+    },
+    "group": {
+      "type": "string",
+      "description": "A job with its own limits. `vectors/rules.json` lists the groups of each place."
+    },
+    "tenHourDays": {
+      "type": "boolean",
+      "description": "Saskatchewan: a week of four days of 10 hours."
+    },
+    "dayOffMinutes": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "The territories: time worked on a day off in a week with a holiday not worked. Minutes."
+    },
+    "holidayDay": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "British Columbia: the number of the day in `minutes` that was a holiday and was worked."
+    },
+    "carryMinutes": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1320,
+      "description": "Road work in Ontario: the time under the limit in the week before. Minutes."
+    },
+    "shortMonth": {
+      "type": "boolean",
+      "description": "Alberta's groups with 191 hours a month: a first or last month of fewer than 191 hours."
+    }
+  }
+}

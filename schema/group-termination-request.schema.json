@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Group termination: request",
+  "description": "The notice when an employer dismisses a group. What is refused is in `vectors/errors.jsonl`.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "place",
+    "employees"
+  ],
+  "properties": {
+    "place": {
+      "enum": [
+        "CA",
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "NT",
+        "NU",
+        "ON",
+        "PE",
+        "QC",
+        "SK",
+        "YT"
+      ],
+      "description": "`CA` for the Canada Labour Code, or the two letters of a province or territory."
+    },
+    "employees": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "How many are dismissed, at one place and in the period that the law names."
+    },
+    "workforce": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "New Brunswick and Prince Edward Island: all the employees there."
+    }
+  }
+}

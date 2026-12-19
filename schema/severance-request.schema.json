@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Severance pay: request",
+  "description": "Federal and Ontario severance pay. What is refused is in `vectors/errors.jsonl`.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "place",
+    "years"
+  ],
+  "properties": {
+    "place": {
+      "enum": [
+        "CA",
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "NT",
+        "NU",
+        "ON",
+        "PE",
+        "QC",
+        "SK",
+        "YT"
+      ],
+      "description": "Only `CA` and `ON` have severance pay."
+    },
+    "years": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Years of employment completed."
+    },
+    "months": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 11,
+      "description": "Months after the years."
+    },
+    "days": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 31,
+      "description": "Days after the months."
+    },
+    "dayWage": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Federal: the wages of a regular day. Cents."
+    },
+    "weekWage": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Ontario: the wages of a regular week. Cents."
+    },
+    "payroll": {
+      "type": "boolean",
+      "description": "Ontario: a payroll of $2.5 million or more, or a closing that the Act names."
+    }
+  }
+}

@@ -11,11 +11,11 @@ worked is paid once.
 The rules give gross pay. [lean-payroll-ca](https://github.com/amacgregor/lean-payroll-ca) takes gross pay and
 gives the deductions.
 
-[`vectors/`](vectors) has the test cases for libraries in other languages.
+[`vectors/`](vectors) has the test cases for libraries in other languages, and [`schema/`](schema) defines the fields.
 
 ## Coverage
 
-Version 0.8.0 has the Canada Labour Code, every province, and every territory:
+Version 0.8.1 has the Canada Labour Code, every province, and every territory:
 
 | | Minimum wage | Overtime | Holiday pay | Vacation | Reporting pay |
 |---|---|---|---|---|---|

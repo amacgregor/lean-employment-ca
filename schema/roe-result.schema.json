@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Record of employment: result",
+  "description": "The result, or an error.",
+  "oneOf": [
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "hours",
+        "earnings",
+        "periods"
+      ],
+      "properties": {
+        "hours": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Block 15A, in hours."
+        },
+        "earnings": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Block 15B. Cents."
+        },
+        "periods": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "description": "Block 15C, the final pay period first, in cents."
+        }
+      }
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "error"
+      ],
+      "properties": {
+        "error": {
+          "type": "string",
+          "description": "Why the request is refused. A library can use other words."
+        }
+      }
+    }
+  ]
+}

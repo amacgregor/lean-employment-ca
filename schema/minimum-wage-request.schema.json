@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Minimum wage: request",
+  "description": "The minimum wage on a day. What is refused is in `vectors/errors.jsonl`.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "place",
+    "date"
+  ],
+  "properties": {
+    "place": {
+      "enum": [
+        "CA",
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "NT",
+        "NU",
+        "ON",
+        "PE",
+        "QC",
+        "SK",
+        "YT"
+      ],
+      "description": "`CA` for the Canada Labour Code, or the two letters of a province or territory."
+    },
+    "date": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+      "description": "A day, as `2026-12-18`."
+    },
+    "kind": {
+      "type": "string",
+      "description": "A special minimum wage, such as `student`. `vectors/rules.json` lists the kinds of each place."
+    }
+  }
+}

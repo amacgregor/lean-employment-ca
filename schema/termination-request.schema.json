@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Termination: request",
+  "description": "The notice at the end of an employment, and the pay for it. What is refused is in `vectors/errors.jsonl`.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "place",
+    "years"
+  ],
+  "properties": {
+    "place": {
+      "enum": [
+        "CA",
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "NT",
+        "NU",
+        "ON",
+        "PE",
+        "QC",
+        "SK",
+        "YT"
+      ],
+      "description": "`CA` for the Canada Labour Code, or the two letters of a province or territory."
+    },
+    "years": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Years of employment completed."
+    },
+    "months": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 11,
+      "description": "Months after the years."
+    },
+    "days": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 31,
+      "description": "Days after the months."
+    },
+    "serviceDays": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "The count of days of employment, where the law counts days and the employee has less than a year."
+    },
+    "weekWage": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "The wages of a regular week, as the law of the place defines them. Cents."
+    },
+    "weekWages": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "description": "The wages of the weeks that the law averages, in cents."
+    },
+    "noticeGiven": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "The weeks of notice that the employer gave."
+    }
+  }
+}

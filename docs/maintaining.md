@@ -17,6 +17,8 @@
 | `Oracle.lean` | The command-line program. Its `run…` functions read a request, apply the defaults, refuse what the rules can't answer, and write the result. Start here |
 | `scripts/export_vectors.py` | Holds the requests, runs them through the oracle, and writes `vectors/` |
 | `scripts/test_oracle.py` | Runs every case in `vectors/` again, and the figures that governments publish (`KNOWN`). Runs each part of a pay period alone and adds the results. If `../lean-payroll-ca` is built, gives each gross pay to its oracle |
+| `scripts/check_schemas.py` | Checks `vectors/` against `schema/`, and the fields of each request schema against `oracle fields` |
+| `schema/` | JSON Schemas for the request and the result of each mode. Change the schema when you change a field: `modeFields` in `Oracle.lean` has the fields |
 | `scripts/readiness.py` | Prints the readiness scorecard, checks `docs/readiness.json` (evidence declarations and `counts`), and enforces domain gates |
 | `vectors/<mode>.jsonl` | Requests with their results, for other languages. Generated |
 | `vectors/rules.json` | What `oracle rules` prints. Generated |
@@ -128,4 +130,6 @@ and tag the commit with the same version, such as `v0.8.0`.
 * `lake build Employment oracle` passes. That checks every theorem and every `example`.
 * `scripts/export_vectors.py` changes no file.
 * `scripts/test_oracle.py` passes.
+* `scripts/check_schemas.py` passes: each line in `vectors/` matches its schema, and each request schema has the fields
+  that the oracle takes.
 * `scripts/readiness.py --check` passes.

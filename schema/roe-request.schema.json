@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Record of employment: request",
+  "description": "Blocks 15A, 15B and 15C of a record of employment. What is refused is in `vectors/errors.jsonl`.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "payPeriod",
+    "periods"
+  ],
+  "properties": {
+    "payPeriod": {
+      "enum": [
+        "weekly",
+        "biweekly",
+        "semimonthly",
+        "monthly",
+        "thirteen"
+      ],
+      "description": "The pay period type. `thirteen`: 13 pay periods a year."
+    },
+    "periods": {
+      "type": "array",
+      "minItems": 1,
+      "description": "The pay periods since the last record, the final one first.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "minutes",
+          "earnings"
+        ],
+        "properties": {
+          "minutes": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "Insurable time. Minutes."
+          },
+          "earnings": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "Insurable earnings. Cents."
+          }
+        }
+      }
+    },
+    "payments": {
+      "type": "array",
+      "description": "Amounts that aren't the regular pay of a pay period.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "kind",
+          "amount"
+        ],
+        "properties": {
+          "kind": {
+            "type": "string",
+            "description": "A kind from `roe.kinds` in `vectors/rules.json`."
+          },
+          "amount": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "The amount. Cents."
+          },
+          "minutes": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "Its insurable time, where the kind has insurable hours. Minutes."
+          },
+          "period": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "The number of the pay period in which it was paid. 1 is the final one."
+          }
+        }
+      }
+    },
+    "paper": {
+      "type": "boolean",
+      "description": "`true` for a paper form."
+    }
+  }
+}

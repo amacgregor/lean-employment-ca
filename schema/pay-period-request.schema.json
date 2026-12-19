@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Pay period: request",
+  "description": "The gross pay of a pay period. Each part is a request of another mode, without `place`. What is refused is in `vectors/errors.jsonl`.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "place"
+  ],
+  "properties": {
+    "place": {
+      "enum": [
+        "CA",
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "NT",
+        "NU",
+        "ON",
+        "PE",
+        "QC",
+        "SK",
+        "YT"
+      ],
+      "description": "`CA` for the Canada Labour Code, or the two letters of a province or territory."
+    },
+    "date": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+      "description": "A day, as `2026-12-18`."
+    },
+    "minimumWage": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "The minimum wage for an hour. Used before `date`. Cents."
+    },
+    "weeks": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      },
+      "description": "`overtime` requests."
+    },
+    "holidays": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      },
+      "description": "`holiday` requests."
+    },
+    "reporting": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      },
+      "description": "`reporting` requests. Put the time worked in its week also."
+    },
+    "vacation": {
+      "type": "object",
+      "description": "A `vacation` request. Without `wages`, the wages of the period that the law counts, where `vacationBase` in `vectors/rules.json` isn't `null`."
+    }
+  }
+}

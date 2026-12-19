@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Vacation: result",
+  "description": "The result, or an error.",
+  "oneOf": [
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "weeks",
+        "share",
+        "pay"
+      ],
+      "properties": {
+        "weeks": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Weeks of vacation. `null` in Quebec's first year, which has a day for each month."
+        },
+        "share": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          },
+          "minItems": 2,
+          "maxItems": 2,
+          "description": "The share of the wages, as two numbers: 4 and 100 for 4%."
+        },
+        "pay": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "The vacation pay. Cents."
+        }
+      }
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "error"
+      ],
+      "properties": {
+        "error": {
+          "type": "string",
+          "description": "Why the request is refused. A library can use other words."
+        }
+      }
+    }
+  ]
+}

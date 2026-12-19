@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Holiday: request",
+  "description": "The pay for one holiday. What is refused is in `vectors/errors.jsonl`.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "place"
+  ],
+  "properties": {
+    "place": {
+      "enum": [
+        "CA",
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "NT",
+        "NU",
+        "ON",
+        "PE",
+        "QC",
+        "SK",
+        "YT"
+      ],
+      "description": "`CA` for the Canada Labour Code, or the two letters of a province or territory."
+    },
+    "wages": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "The wages in the period before the holiday. `docs/sources.md` says what each place counts. Cents."
+    },
+    "days": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "The days worked in that period."
+    },
+    "normal": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "A normal day's pay, for an employee whose hours don't vary. Cents."
+    },
+    "service": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "What the place counts to qualify. Left out, the employee has enough."
+    },
+    "rate": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "The wage for an hour, for time worked on the holiday. Cents."
+    },
+    "minutes": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Time worked on the holiday. Minutes."
+    },
+    "commission": {
+      "type": "boolean",
+      "description": "The rule for commissions."
+    },
+    "absent": {
+      "type": "boolean",
+      "description": "An absence without reason on the working day before or after."
+    },
+    "regularDay": {
+      "type": "boolean",
+      "description": "Alberta: `false` if the holiday isn't a day that the employee normally works."
+    }
+  }
+}

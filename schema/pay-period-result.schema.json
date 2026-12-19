@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Pay period: result",
+  "description": "The result, or an error.",
+  "oneOf": [
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "weeks",
+        "holidays",
+        "reporting",
+        "wages",
+        "holidayPay",
+        "reportingPay",
+        "vacationPay",
+        "gross"
+      ],
+      "properties": {
+        "weeks": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          },
+          "description": "The result of each week."
+        },
+        "holidays": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          },
+          "description": "The result of each holiday."
+        },
+        "reporting": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          },
+          "description": "The result of each `reporting` request, with `topUp`: what the pay is over the pay for the time worked."
+        },
+        "vacation": {
+          "type": "object",
+          "description": "The result of `vacation`, with the `wages` used."
+        },
+        "wages": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "The pay of the weeks. Cents."
+        },
+        "holidayPay": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "The pay for the holidays. Cents."
+        },
+        "reportingPay": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "The sum of each `topUp`. Cents."
+        },
+        "vacationPay": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "The vacation pay. Cents."
+        },
+        "gross": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "The sum of the four. Cents."
+        },
+        "underMinimum": {
+          "type": "boolean",
+          "description": "`true` if a week is."
+        }
+      }
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "error"
+      ],
+      "properties": {
+        "error": {
+          "type": "string",
+          "description": "Why the request is refused. A library can use other words."
+        }
+      }
+    }
+  ]
+}

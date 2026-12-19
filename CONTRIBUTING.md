@@ -17,6 +17,7 @@ post a real person's pay. Change the amounts first.
 lake build
 python3 scripts/export_vectors.py
 python3 scripts/test_oracle.py
+uv run --no-project --with jsonschema python scripts/check_schemas.py
 python3 scripts/readiness.py --check
 ```
 

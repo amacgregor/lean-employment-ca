@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Vacation: request",
+  "description": "The vacation and the vacation pay for a year. What is refused is in `vectors/errors.jsonl`.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "place",
+    "years",
+    "wages"
+  ],
+  "properties": {
+    "place": {
+      "enum": [
+        "CA",
+        "AB",
+        "BC",
+        "MB",
+        "NB",
+        "NL",
+        "NS",
+        "NT",
+        "NU",
+        "ON",
+        "PE",
+        "QC",
+        "SK",
+        "YT"
+      ],
+      "description": "`CA` for the Canada Labour Code, or the two letters of a province or territory."
+    },
+    "years": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Years of employment completed."
+    },
+    "wages": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "The wages that the vacation pay is on. Cents."
+    }
+  }
+}
