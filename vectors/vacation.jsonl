@@ -746,10 +746,10 @@
 {"request": {"place": "PE", "wages": 2800000, "years": 16}, "result": {"pay": 168000, "share": [6, 100], "weeks": 3}}
 {"request": {"place": "PE", "wages": 4500000, "years": 16}, "result": {"pay": 270000, "share": [6, 100], "weeks": 3}}
 {"request": {"place": "PE", "wages": 3333333, "years": 16}, "result": {"pay": 200000, "share": [6, 100], "weeks": 3}}
-{"request": {"place": "QC", "wages": 2560000, "years": 0}, "result": {"pay": 102400, "share": [4, 100], "weeks": 2}}
-{"request": {"place": "QC", "wages": 2800000, "years": 0}, "result": {"pay": 112000, "share": [4, 100], "weeks": 2}}
-{"request": {"place": "QC", "wages": 4500000, "years": 0}, "result": {"pay": 180000, "share": [4, 100], "weeks": 2}}
-{"request": {"place": "QC", "wages": 3333333, "years": 0}, "result": {"pay": 133333, "share": [4, 100], "weeks": 2}}
+{"request": {"place": "QC", "wages": 2560000, "years": 0}, "result": {"pay": 102400, "share": [4, 100], "weeks": null}}
+{"request": {"place": "QC", "wages": 2800000, "years": 0}, "result": {"pay": 112000, "share": [4, 100], "weeks": null}}
+{"request": {"place": "QC", "wages": 4500000, "years": 0}, "result": {"pay": 180000, "share": [4, 100], "weeks": null}}
+{"request": {"place": "QC", "wages": 3333333, "years": 0}, "result": {"pay": 133333, "share": [4, 100], "weeks": null}}
 {"request": {"place": "QC", "wages": 2560000, "years": 1}, "result": {"pay": 102400, "share": [4, 100], "weeks": 2}}
 {"request": {"place": "QC", "wages": 2800000, "years": 1}, "result": {"pay": 112000, "share": [4, 100], "weeks": 2}}
 {"request": {"place": "QC", "wages": 4500000, "years": 1}, "result": {"pay": 180000, "share": [4, 100], "weeks": 2}}

@@ -14,6 +14,11 @@ refuses every request in `errors.jsonl`.
 | `reporting` | `runReporting` | `reporting` in `Employment/MinimumWage.lean` |
 | `averaging` | `runAveraging` | `averaging` and `averaged` in `Employment/Overtime.lean` |
 | `regular-rate` | `runRegularRate` | `Employment/RegularRate.lean` |
+| `termination` | `runTermination` | `Employment/Termination.lean` |
+| `group-termination` | `runGroup` | `group` in `Employment/Termination.lean` |
+| `severance` | `runSeverance` | `severanceDays` and `severance` in `Employment/Termination.lean` |
+| `roe` | `runRoe` | `Employment/Roe.lean` |
+| `pay-period` | `runPeriod` | `Employment/PayPeriod.lean`, and the `run…` function of each part |
 
 Port the `run…` function as well as the rules. It has the defaults and the refusals, and for holidays and reporting pay
 it has part of the calculation. The comment at the top of [`Oracle.lean`](../Oracle.lean) explains the request fields.
@@ -37,12 +42,15 @@ field is absent.
 
 ## The rules as data
 
-`vectors/rules.json` is what `oracle rules` prints. Under `places`, each place has:
+`vectors/rules.json` is what `oracle rules` prints. `roe` has the numbers of pay periods for the `hours` and the
+`earnings` of each pay period type, and each kind of payment: whether it is `insurable`, whether its `hours` count, and
+its `period` (`last`, `paid` or `either`). Under `places`, each place has:
 
 | Field | Contents |
 |---|---|
 | `minimumWage.rates` | Pairs of a first day and a rate. A rate of `null` starts a period with no rate on file |
 | `minimumWage.last` | The last day on which the last rate is known to apply. Refuse later dates |
+| `minimumWage.special` | For each `kind` of special rate, its `unit`, `rates` and `last` |
 | `overtime.day`, `overtime.week` | The standard day and week. `day` is `null` where only the week counts |
 | `overtime.double` | Minutes in a day after which the rate is double, or `null` |
 | `overtime.onMinimumWage` | `true` where overtime is 1.5 times the minimum wage |
@@ -52,6 +60,9 @@ field is absent.
 | `holiday.service` | The least service to qualify and what is counted, or `null` |
 | `holiday.shifts` | `true` where an absence on the working day before or after loses the holiday |
 | `vacation` | Steps, each with the `years` completed, the `weeks` and the `share`. Empty means refuse |
+| `vacationBase` | For `pay-period` without `wages`: whether `overtime`, `holiday`, `holidayWork` and `reporting` pay are in the wages of the vacation pay. `null` for a part or for the place means refuse |
+| `termination` | `employer` and `employee`: steps, each with a length of employment (`n` `unit`s; `after` means more than), and the `weeks` of notice. `employee` is empty where the law asks for none |
+| `groupTermination` | `steps`: the least `employees` and the `weeks`. `quarter`: the group is also 25% of the employees |
 | `reporting.minutes` | The least time paid, for a shift of 180 minutes. `reporting` is `null` where there is no rule |
 | `reporting.onMinimumWage` | `true` where that time is paid at the minimum wage |
 | `overtime.groups` | For each job with its own limits, the `day`, the `week`, the `days` that the limit covers, and the `holiday` minutes |
@@ -134,6 +145,11 @@ double.
 | `regular-rate.jsonl` | Wages by each basis, in the places that have a rule |
 | `holiday.jsonl` | Holidays worked and not worked, with and without the conditions to qualify |
 | `vacation.jsonl` | 0 to 16 years of employment |
+| `termination.jsonl` | 25 lengths of employment on each side of the steps, with and without wages |
+| `group-termination.jsonl` | Groups of 0 to 2,000 employees |
+| `severance.jsonl` | Federal and Ontario severance pay for the same lengths |
+| `roe.jsonl` | Records of 1 to 60 pay periods of each type, on paper and electronic, with and without payments |
+| `pay-period.jsonl` | Pay periods of one and two weeks, with and without holidays, reporting pay and vacation pay |
 | `reporting.jsonl` | Three rates, five lengths of work and three lengths of shift |
 | `errors.jsonl` | Requests to refuse, each with its `mode` and the oracle's `error` |
 | `rules.json` | The rules as data |

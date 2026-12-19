@@ -8,7 +8,9 @@ import Employment
 in minutes. Every request has `place`: `CA` (the Canada Labour Code), or the two letters of
 a province or territory. A request that can't be answered gives `{"error": "..."}`.
 
-* `minimum-wage`: `date`, as `"2026-12-18"`. Gives `rate`.
+* `minimum-wage`: `date`, as `"2026-12-18"`. Gives `rate`. `kind`: a special minimum wage, such as
+  `student`. `oracle rules` lists the kinds of each place. Then the result also has `unit`: what the
+  rate is for, such as `hour` or `week`. The caller decides whether the employee gets that rate.
 * `overtime`: one week. `minutes` worked on each day, in order, and `rate`, the hourly wage.
   `holidays`: how many holidays the week has. Leave out the time worked on them. In Quebec and
   Manitoba, `holidayMinutes` is the normal working time of those days, if not 8 hours each. In Quebec
@@ -21,12 +23,14 @@ a province or territory. A request that can't be answered gives `{"error": "..."
   holiday and was worked. The result has the premium pay, and `holiday` has the average day's pay.
   `rates`: in Ontario, for a week at more than one rate, the rate of each part in `minutes`, in
   order. Then `minutes` has up to 14 parts, and the request has no `rate`. `carryMinutes`: for road
-  work in Ontario, the time under the limit in the week before. `date` or
+  work in Ontario, the time under the limit in the week before. `shortMonth`: `true` for one of
+  Alberta's groups with 191 hours a month, in a first or last month of fewer than 191 hours. Then
+  `minutes` has one week. `date` or
   `minimumWage`: needed in New Brunswick and Newfoundland and Labrador. Gives the minutes that are
   `regular`, `half` (at 1.5 times) and `double`, the `overtimeRate`, and `pay`. `underMinimum` is
   `true` if `rate` is under the minimum wage.
 * `holiday`: one holiday. `wages` and `days`: the wages in the period before it, without overtime, and
-  the days worked in it. In Ontario, add the vacation pay that is payable for the period. `normal`: a normal day's pay, for an employee whose hours don't vary.
+  the days worked in it. In Yukon, the wages have the overtime and not the vacation pay. In Ontario, add the vacation pay that is payable for the period. `normal`: a normal day's pay, for an employee whose hours don't vary.
   `commission`: `true` for the rule for commissions. `service`: what the place counts to qualify. Left out, the employee has enough.
   `absent`: `true` for an absence without reason on the working day before or after. `regularDay`:
   `false` in Alberta if the holiday isn't a day that the employee normally works. `minutes` and `rate`:
@@ -35,12 +39,15 @@ a province or territory. A request that can't be answered gives `{"error": "..."
   numbers, and `pay`.
 * `reporting`: an employee who reports to work. `rate`, `minutes` worked, `scheduled` minutes (180 if left out),
   and `date` or `minimumWage` where the minimum wage is used. Gives `paidMinutes` and `pay`.
-* `averaging`: an agreement to average hours. Federal, Nova Scotia, Prince Edward Island, Ontario and
-  Quebec take the `minutes` worked in each week. Federal also takes `holidays`. Quebec takes
-  `authorized`: `true` for an authorization of the CNESST. The four places below take `weeks`, the
+* `averaging`: an agreement to average hours. Federal, Nova Scotia, Prince Edward Island, Ontario,
+  Quebec and Yukon take the `minutes` worked in each week. Federal also takes `holidays`. Quebec takes
+  `authorized`: `true` for an authorization of the CNESST, or for a collective agreement or a decree. The four places below take `weeks`, the
   `days` worked, and a list of the same length. In British Columbia and Alberta that list is
   `scheduled`, the hours of the agreement for each day. In Saskatchewan and Manitoba it is
   `dayLimits`, the hours of each day after which the agreement gives overtime. All take `rate`.
+  `group`: `oilTruck` in Saskatchewan, for the yearly account of an oil truck driver. It takes the
+  `minutes` of up to 53 weeks, and `holidays`. `finFishLiveIn` in British Columbia, for a worker who
+  lives at a fin fish farm. It takes the `minutes` of 1 to 8 weeks.
   Gives `regular`, `half`, `double`, `overtimeRate` and `pay`.
 * `regular-rate`: the hourly rate of an employee who isn't paid by the hour. `basis`: `weekly`,
   `biweekly`, `semimonthly`, `monthly`, `yearly`, `period` for the wages and the hours of a period,
@@ -48,6 +55,42 @@ a province or territory. A request that can't be answered gives `{"error": "..."
   the part of the pay that is by time, if any. `amount`,
   and `minutes`: the regular working time in a week, or for `period` the time worked in the pay
   period. Gives `rate`.
+* `termination`: the notice at the end of an employment. `years`, `months` and `days` of employment: 2
+  years, 3 months and 5 days. `serviceDays`: the count of days, where the law counts days and the
+  employee has less than a year (Alberta, Manitoba, Prince Edward Island, Saskatchewan, the
+  Northwest Territories and Nunavut). Gives `weeks`, the employer's notice, and `employeeWeeks`,
+  which is null where the law asks the employee for none. `weekWage`: the wages of a regular week, as
+  the law of the place defines them. Or `weekWages`: the wages of the weeks that the law averages, in
+  British Columbia (8), Alberta and Saskatchewan (up to 13) and Ontario (up to 12). `noticeGiven`: the
+  weeks of notice that the employer gave. Gives `payWeeks` and `pay`, the wages for the rest. In Nova
+  Scotia `causeOnly` is true with 10 years. The caller decides whether the employee has a notice.
+* `severance`: federal, `dayWage`: 2 days for each completed year and at least 5, after a year.
+  Ontario, `weekWage` and `payroll`: true for a payroll of $2.5 million or a closing that the Act
+  names. With no notice given, add the weeks of the notice to the employment (section 65(4)).
+* `group-termination`: the notice when an employer dismisses a group. `employees`: how many, at one
+  place and in the period that the law names. `workforce`: all the employees there, in New Brunswick
+  and Prince Edward Island. Gives `weeks`: 0 if they aren't a group. It is the notice to the
+  government, and in most places to the employees. The caller reads the law for who receives it.
+* `pay-period`: the gross pay of a pay period. Each part is a request of another mode, without `place`.
+  `weeks`: a list of `overtime` requests. `holidays`: a list of `holiday` requests. `reporting`: a
+  list of `reporting` requests. `vacation`: one `vacation` request, for vacation pay that is paid in
+  the period. `wages`: what the vacation pay is on. Left out, it is the wages of the period that
+  the law of the place counts, in Manitoba, New Brunswick, Nova Scotia, Ontario and Prince Edward
+  Island. The other places are refused: give `wages`. The result of `vacation` has the `wages` used. `date` or `minimumWage`: used
+  for each week and each `reporting` request that has neither. Put the time worked on a day of
+  `reporting` in its week also: the pay period adds only `topUp`, what the pay for reporting is over
+  the pay for that time. Leave the time worked on a holiday out of the week. Gives the result of each
+  part, and `wages`, `holidayPay`, `reportingPay`, `vacationPay` and `gross`, their sum.
+  `underMinimum` is `true` if a week is. An error in a part starts with the part, as `weeks 2:`.
+* `roe`: Blocks 15A, 15B and 15C of a record of employment. It has no `place`. `payPeriod`: `weekly`,
+  `biweekly`, `semimonthly`, `monthly` or `thirteen`, for 13 pay periods a year. `periods`: the pay
+  periods of the employment since the last record, the final one first, each with the insurable
+  `minutes` and `earnings`. Give a pay period with no work and no earnings as 0 and 0. `payments`:
+  amounts that aren't the regular pay of a pay period, each with `kind` and `amount`. `oracle rules`
+  lists the kinds. `period`: the number of the pay period in which it was paid, where the kind takes
+  one: 1 is the final pay period. `minutes`: its insurable time, where the kind has insurable hours.
+  For `accumulatedOvertime`, give only the time worked in the last 52 weeks. `paper`: `true` for a
+  paper form. Gives `hours` for Block 15A, `earnings` for Block 15B, and `periods` for Block 15C.
 * `rules`: prints the rates, limits and brackets as JSON.
 
 `minimumWage` is used before `date` if a request has both.
@@ -55,7 +98,7 @@ a province or territory. A request that can't be answered gives `{"error": "..."
 
 open Lean Employment
 
-def specVersion : String := "0.7.0"
+def specVersion : String := "0.8.0"
 
 def opt (j : Json) (k : String) : Option Int := (j.getObjVal? k).toOption.bind (·.getInt?.toOption)
 def has (j : Json) (k : String) : Bool := (j.getObjVal? k).isOk
@@ -110,8 +153,13 @@ def minimum (j : Json) (p : Place) : Except String (Option Int) := do
   | none => throw "no minimum wage on file for that date: give minimumWage"
 
 def runMinimum (j : Json) : Except String Json := do
-  let p ← check j [] ["date"]
+  let p ← check j [] ["date", "kind"]
   let some d ← readDate j | throw "missing field date"
+  if let .ok k := j.getObjVal? "kind" then
+    let some (_, unit, row) := (MinimumWage.special p).find? (toJson ·.1 == k)
+      | throw "no special minimum wage of that kind on file here"
+    let some r := row.at d | throw "no minimum wage on file for that date"
+    return Json.mkObj [("rate", toJson r), ("unit", toJson unit)]
   let some r := MinimumWage.rate p d | throw "no minimum wage on file for that date"
   pure (Json.mkObj [("rate", toJson r)])
 
@@ -124,14 +172,20 @@ def minutesList (j : Json) (field : String) (top : Int) : Except String (List In
 
 def runOvertime (j : Json) : Except String Json := do
   let p ← check j ["rate", "holidays", "holidayMinutes", "minimumWage", "dayOffMinutes", "holidayDay", "carryMinutes"]
-    ["minutes", "date", "group", "tenHourDays", "rates"]
+    ["minutes", "date", "group", "tenHourDays", "rates", "shortMonth"]
   let (r, span) ← match j.getObjVal? "group" with
     | .error _ => pure (Overtime.rule p, 7)
     | .ok g => match (Overtime.groups p).find? (toJson ·.1 == g) with
       | some (_, r, span) => pure (r, span)
       | none => throw "unknown group for this place"
+  -- Alberta, sections 21(2) and 35(2): in a first or last month of under 191 hours, a week of 44 hours.
+  let short ← flag j "shortMonth" false
+  if short && !(p == .AB && r.week == 11460) then throw "shortMonth is for Alberta's groups with 191 hours a month"
+  let (r, span) := if short then ({ r with week := 2640 }, 7) else (r, span)
+  -- New Brunswick, work for the Crown: the overtime is on the wage fixed for the job.
+  if p == .NB && has j "group" && !has j "minimumWage" then throw "give the wage fixed for the job as minimumWage"
   let ten ← flag j "tenHourDays" false
-  if ten && p != .SK then throw "tenHourDays is for Saskatchewan"
+  if ten && (p != .SK || has j "group") then throw "tenHourDays is for Saskatchewan, without a group"
   let r := if ten then { r with day := some 600 } else r
   if has j "rates" then
     -- Ontario: parts of the week at different rates, in order.
@@ -165,6 +219,8 @@ def runOvertime (j : Json) : Except String Json := do
   let holidays := (opt j "holidays").getD 0
   if has j "holidayMinutes" && p != .QC && (p != .MB || holidays == 0) then
     throw "holidayMinutes is for Quebec, or a holiday in Manitoba"
+  -- Federal drivers: the Regulations give the week with one holiday, and not with two.
+  if p == .CA && has j "group" && 1 < holidays then throw "we found no rule for two holidays in the week for this group"
   let short ← if holidays == 0 then pure ((opt j "holidayMinutes").getD 0) else match r.holiday with
     | none => throw "we found no rule for a holiday in the week here"
     | some h => pure ((opt j "holidayMinutes").getD (holidays * h))
@@ -189,8 +245,17 @@ def runOvertime (j : Json) : Except String Json := do
     ++ (if (min.map fun m => decide (own < m)).getD false then [("underMinimum", toJson true)] else [])))
 
 def runAveraging (j : Json) : Except String Json := do
-  let p ← check j ["rate", "holidays", "weeks"] ["minutes", "days", "scheduled", "dayLimits", "authorized"]
-  let some a := Overtime.averaging p | throw "we found no rule for averaging here"
+  let p ← check j ["rate", "holidays", "weeks"] ["minutes", "days", "scheduled", "dayLimits", "authorized", "group"]
+  -- Saskatchewan, section 3-5: an oil truck driver's hours over 40 in a week, less the hours under 40 in
+  -- the other weeks, are paid once a year.
+  let oil := p == .SK && (j.getObjVal? "group").toOption == some (toJson "oilTruck")
+  -- British Columbia, section 37.12(7) of the Regulation: a worker who lives at a fin fish farm for 24
+  -- hours a day has overtime after an average of 40 hours a week, in a period of 1 to 8 weeks.
+  let fish := p == .BC && (j.getObjVal? "group").toOption == some (toJson "finFishLiveIn")
+  if has j "group" && !oil && !fish then throw "unknown group for this place"
+  let some a := (if oil then some { least := 1, most := 53 } else if fish then some { least := 1, most := 8 }
+      else Overtime.averaging p)
+    | throw "we found no rule for averaging here"
   let own ← need j "rate"
   let r := Overtime.rule p
   let rate := Overtime.rate r own 0
@@ -201,13 +266,13 @@ def runAveraging (j : Json) : Except String Json := do
     let weeks ← minutesList j "minutes" 10080
     if weeks.length < a.least || a.most < weeks.length then throw s!"minutes has from {a.least} to {a.most} weeks"
     let holidays := (opt j "holidays").getD 0
-    if holidays != 0 && p != .CA then throw "we found no rule for a holiday in an averaging period here"
+    if holidays != 0 && p != .CA && !oil then throw "we found no rule for a holiday in an averaging period here"
     let authorized ← flag j "authorized" false
     if has j "authorized" && p != .QC then throw "authorized is for Quebec"
     -- Quebec, by agreement: at most 4 weeks, and no week of more than 10 hours over the standard week.
     if p == .QC && !authorized && (4 < weeks.length || weeks.any (r.week + 600 < ·)) then
       throw "without an authorization, Quebec allows 4 weeks, each of at most 50 hours"
-    -- Federal, section 6(7): 8 hours less for each holiday.
+    -- Federal, section 6(7), and Saskatchewan's oil truck drivers: 8 hours less for each holiday.
     let over := max 0 (weeks.sum - (r.week * weeks.length - 480 * holidays))
     pure (Json.mkObj [("regular", toJson (weeks.sum - over)), ("half", toJson over), ("double", toJson (0 : Int)),
       ("overtimeRate", toJson rate), ("pay", toJson (pay own (weeks.sum - over) + pay rate over))])
@@ -297,8 +362,76 @@ def runVacation (j : Json) : Except String Json := do
   let years ← need j "years"
   if (Vacation.steps p).isEmpty then throw "we haven't read the vacation rule here"
   let s := Vacation.step p years.toNat
-  pure (Json.mkObj [("weeks", toJson s.weeks), ("share", toJson [s.num, s.den]),
+  -- Quebec, section 67 of the Act: in the first year, a working day for each month, and not 2 weeks.
+  let weeks := if p == .QC && years == 0 then Json.null else toJson s.weeks
+  pure (Json.mkObj [("weeks", weeks), ("share", toJson [s.num, s.den]),
     ("pay", toJson (Vacation.pay p years.toNat (← need j "wages")))])
+
+def service (j : Json) : Except String Termination.Service := do
+  let s : Termination.Service := ⟨(← need j "years").toNat, ((opt j "months").getD 0).toNat, ((opt j "days").getD 0).toNat⟩
+  if 11 < s.months then throw "months is from 0 to 11: put the rest in years"
+  if 31 < s.days then throw "days is from 0 to 31: put the rest in months"
+  pure s
+
+def runTermination (j : Json) : Except String Json := do
+  let p ← check j ["years", "months", "days", "serviceDays", "weekWage", "noticeGiven"] ["weekWages"]
+  let s ← service j
+  let total := (opt j "serviceDays").map (·.toNat)
+  let some weeks := Termination.weeks (Termination.employer p) s total
+    | throw "the law counts days here in the first year: give serviceDays"
+  let employee := if (Termination.employee p).isEmpty then Json.null
+    else toJson (Termination.weeks (Termination.employee p) s total)
+  -- A part of the notice given, and wages for the rest: where the law says so.
+  if has j "noticeGiven" && ![Place.CA, .AB, .BC, .MB, .ON, .QC].contains p then
+    throw "we found no rule here for a part of the notice with pay for the rest"
+  let owed := weeks - ((opt j "noticeGiven").getD 0).toNat
+  let pay ← match j.getObjVal? "weekWages" with
+    | .ok v => do
+      -- The weeks that the law names: British Columbia, the last 8 weeks of normal hours. Alberta and
+      -- Saskatchewan, the last 13 weeks worked. Ontario, the weeks worked in the last 12.
+      let some most := (match p with | .BC => some 8 | .AB | .SK => some 13 | .ON => some 12 | _ => none)
+        | throw "the law has no average of weeks here: give weekWage"
+      if has j "weekWage" then throw "give weekWage or weekWages, not both"
+      let .ok a := v.getArr? | throw "weekWages must be a list"
+      let ws ← a.toList.mapM fun x => match x.getInt? with
+        | .ok n => if n < 0 then throw "weekWages must not be negative" else pure n
+        | .error _ => throw "weekWages must be whole numbers"
+      if ws.isEmpty || most < ws.length || (p == .BC && ws.length != 8) then
+        throw (if p == .BC then "weekWages has 8 weeks here" else s!"weekWages has from 1 to {most} weeks here")
+      pure (toJson (Termination.average ws owed))
+    | .error _ => pure (match opt j "weekWage" with | some w => toJson (w * owed) | none => Json.null)
+  pure (Json.mkObj ([("weeks", toJson weeks), ("employeeWeeks", employee), ("payWeeks", toJson owed), ("pay", pay)] ++
+    -- Nova Scotia, section 71: with 10 years, the employer dismisses only for just cause.
+    (if p == .NS && 10 ≤ s.years then [("causeOnly", toJson true)] else [])))
+
+def runGroup (j : Json) : Except String Json := do
+  let p ← check j ["employees", "workforce"] []
+  let n := (← need j "employees").toNat
+  if has j "workforce" && !Termination.quarter p then throw "workforce is for New Brunswick and Prince Edward Island"
+  let enough ← if Termination.quarter p then do
+      let all ← need j "workforce"
+      if all.toNat < n then throw "workforce has the employees of the group too"
+      pure (decide (all.toNat ≤ 4 * n))
+    else pure true
+  pure (Json.mkObj [("weeks", toJson (if enough then Termination.groupWeeks p n else 0))])
+
+def runSeverance (j : Json) : Except String Json := do
+  let p ← check j ["years", "months", "days", "dayWage", "weekWage"] ["payroll"]
+  let s ← service j
+  match p with
+  | .CA =>
+    if has j "payroll" || has j "weekWage" then throw "federal severance pay takes dayWage"
+    let d := Termination.severanceDays s.years
+    pure (Json.mkObj [("days", toJson d), ("pay", toJson ((← need j "dayWage") * d))])
+  | .ON =>
+    if has j "dayWage" then throw "Ontario severance pay takes weekWage"
+    -- Section 64: 5 years, and a payroll of $2.5 million or the closing of a business with 50 employees.
+    let .ok (.bool payroll) := j.getObjVal? "payroll" | throw "payroll must be true or false"
+    let w ← need j "weekWage"
+    let due := payroll && 5 ≤ s.years
+    pure (Json.mkObj [("eligible", toJson due),
+      ("pay", toJson (if due then Termination.severance w s.years s.months else 0))])
+  | _ => throw "the law has no severance pay here"
 
 def runReporting (j : Json) : Except String Json := do
   let p ← check j ["rate", "minutes", "scheduled", "minimumWage"] ["date"]
@@ -318,13 +451,132 @@ def runReporting (j : Json) : Except String Json := do
   pure (Json.mkObj [("paidMinutes", toJson (if atMinimum || !applies then worked else max worked least)),
     ("pay", toJson (max own floor))])
 
+/-- The parts of a pay period in `field`: each is a request without `place`. Gives each request and its result. -/
+def periodParts (j : Json) (field : String) (dated : Bool) (run : Json → Except String Json) :
+    Except String (List (Json × Json)) := do
+  let .ok xs := j.getObjVal? field | return []
+  let .ok xs := xs.getArr? | throw s!"{field} must be a list"
+  let .ok place := j.getObjVal? "place" | throw "missing field place"
+  xs.toList.zipIdx.mapM fun (x, i) => do
+    let .obj _ := x | throw s!"{field} has requests"
+    if has x "place" then throw s!"{field} {i + 1}: leave out place"
+    let own := has x "date" || has x "minimumWage"
+    let x := ["date", "minimumWage"].foldl (fun x k => match j.getObjVal? k with
+      | .ok v => if dated && !own then x.setObjVal! k v else x
+      | .error _ => x) (x.setObjVal! "place" place)
+    match run x with
+    | .ok r => pure (x, r)
+    | .error e => throw s!"{field} {i + 1}: {e}"
+
+def runPeriod (j : Json) : Except String Json := do
+  let p ← check j ["minimumWage"] ["date", "weeks", "holidays", "reporting", "vacation"]
+  let _ ← readDate j
+  let field (r : Json) (k : String) : Int := ((r.getObjVal? k).toOption.bind (·.getInt?.toOption)).getD 0
+  let weeks ← periodParts j "weeks" true runOvertime
+  let holidays ← periodParts j "holidays" false runHoliday
+  let reporting ← periodParts j "reporting" true runReporting
+  let reporting := reporting.map fun (x, r) =>
+    r.setObjVal! "topUp" (toJson (PayPeriod.topUp (field r "pay") (pay (field x "rate") (field x "minutes"))))
+  -- The wages that the vacation pay is on, if the request has none.
+  let base : Except String Int := do
+    let some rule := Vacation.base p | throw "vacation: we found no rule for the wages of the vacation pay here: give wages"
+    let part (k : Vacation.Part) (amount : Int) : Except String Int :=
+      if amount == 0 then pure 0 else match rule k with
+        | some true => pure amount
+        | some false => pure 0
+        | none => throw "vacation: the law doesn't say if a part of this pay is in the wages of the vacation pay: give wages"
+    let ws ← weeks.mapM fun (x, r) => do
+      let regular := if has x "rate" then pay (field x "rate") (field r "regular") else field r "pay"
+      let over ← part .overtime (field r "pay" - regular)
+      pure (PayPeriod.weekBase (over != 0) (field r "pay") regular)
+    let hs ← holidays.mapM fun (_, r) => do
+      pure ((← part .holiday (field r "holidayPay")) + (← part .holidayWork (field r "workedPay")))
+    let rs ← reporting.mapM fun r => part .reporting (field r "topUp")
+    pure (ws.sum + hs.sum + rs.sum)
+  let vacation ← match j.getObjVal? "vacation" with
+    | .error _ => pure []
+    | .ok v => do
+      let .obj _ := v | throw "vacation must be a request"
+      let v ← if has v "wages" then pure v else do pure (v.setObjVal! "wages" (toJson (← base)))
+      periodParts (j.setObjVal! "vacation" (Json.arr #[v])) "vacation" false runVacation
+  if weeks.isEmpty && holidays.isEmpty && reporting.isEmpty && vacation.isEmpty then
+    throw "a pay period has weeks, holidays, reporting or vacation"
+  let parts : PayPeriod.Parts := ⟨weeks.map (field ·.2 "pay"), holidays.map (field ·.2 "total"),
+    reporting.map (field · "topUp"), (vacation.map (field ·.2 "pay")).sum⟩
+  let under := weeks.any fun (_, r) => (r.getObjVal? "underMinimum").toOption == some (toJson true)
+  pure (Json.mkObj ([("weeks", Json.arr (weeks.map (·.2)).toArray), ("holidays", Json.arr (holidays.map (·.2)).toArray),
+    ("reporting", Json.arr reporting.toArray)]
+    ++ (vacation.map fun (x, r) => ("vacation", r.setObjVal! "wages" (toJson (field x "wages"))))
+    ++ [("wages", toJson parts.weeks.sum), ("holidayPay", toJson parts.holidays.sum),
+      ("reportingPay", toJson parts.reporting.sum), ("vacationPay", toJson parts.vacation),
+      ("gross", toJson (PayPeriod.gross parts))]
+    ++ (if under then [("underMinimum", toJson true)] else [])))
+
+/-- A whole number that isn't negative, if the request has the field. -/
+def whole (j : Json) (k : String) : Except String (Option Int) :=
+  match j.getObjVal? k with
+  | .error _ => pure none
+  | .ok v => match v.getInt? with
+    | .ok x => if x < 0 then throw s!"{k} must not be negative" else pure (some x)
+    | .error _ => throw s!"{k} must be a whole number"
+
+def only (j : Json) (what : String) (allowed : List String) : Except String Unit := do
+  let .ok o := j.getObj? | throw s!"{what} must be an object"
+  for (k, _) in o.toList do
+    if !allowed.contains k then throw s!"unknown field {k}"
+
+def runRoe (j : Json) : Except String Json := do
+  only j "a request" ["payPeriod", "periods", "payments", "paper"]
+  let .ok t := j.getObjVal? "payPeriod" | throw "missing field payPeriod"
+  let some (_, t) := Roe.payTypes.find? (toJson ·.1 == t) | throw "unknown payPeriod"
+  let paper ← flag j "paper" false
+  let .ok ps := j.getObjVal? "periods" | throw "missing field periods"
+  let .ok ps := ps.getArr? | throw "periods must be a list"
+  if ps.isEmpty then throw "periods has the final pay period at least"
+  let periods ← ps.toList.mapM fun x => do
+    only x "a pay period" ["minutes", "earnings"]
+    let some m ← whole x "minutes" | throw "missing field minutes"
+    let some e ← whole x "earnings" | throw "missing field earnings"
+    pure (m, e)
+  let pays ← match j.getObjVal? "payments" with
+    | .error _ => pure []
+    | .ok v => do
+      let .ok v := v.getArr? | throw "payments must be a list"
+      v.toList.mapM fun x => do
+        only x "a payment" ["kind", "amount", "minutes", "period"]
+        let .ok k := x.getObjVal? "kind" | throw "missing field kind"
+        let some k := Roe.kinds.find? (toJson ·.name == k) | throw "unknown kind"
+        let some amount ← whole x "amount" | throw "missing field amount"
+        let minutes ← whole x "minutes"
+        if minutes.isSome && !k.hours then throw s!"{k.name} has no insurable hours: leave out minutes"
+        let period ← whole x "period"
+        let period ← match k.place, period with
+          | .last, some _ => throw s!"{k.name} goes to the final pay period: leave out period"
+          | .paid, none => throw s!"{k.name} goes to the pay period in which it was paid: give period"
+          | _, n => pure (n.getD 1)
+        if period < 1 || periods.length < period then throw "period is the number of a pay period in periods"
+        pure (k, (⟨period.toNat - 1, amount⟩ : Roe.Payment), minutes.getD 0)
+  let insured := pays.filter (·.1.insurable)
+  let earnings := Roe.allocate (periods.map (·.2)) (insured.map (·.2.1))
+  let extra := (insured.map (·.2.2)).sum
+  pure (Json.mkObj [("hours", toJson (Roe.hours (Roe.minutesA t (periods.map (·.1)) extra))),
+    ("earnings", toJson (Roe.blockB t earnings)),
+    ("periods", toJson (Roe.blockC t paper earnings))])
+
 def rulesJson : Json :=
-  Json.mkObj [("specVersion", toJson specVersion), ("places", Json.mkObj (places.map fun (name, p) =>
+  Json.mkObj [("specVersion", toJson specVersion),
+    ("roe", Json.mkObj [("payPeriods", Json.mkObj (Roe.payTypes.map fun (n, t) => (n, Json.mkObj [
+        ("hours", toJson (Roe.hoursMax t)), ("earnings", toJson (Roe.earningsMax t))]))),
+      ("kinds", Json.mkObj (Roe.kinds.map fun k => (k.name, Json.mkObj [("insurable", toJson k.insurable),
+        ("hours", toJson k.hours), ("period", toJson ((reprStr k.place).splitOn "." |>.getLast!))])))]),
+    ("places", Json.mkObj (places.map fun (name, p) =>
     let o := Overtime.rule p
     let num (x : Option Int) : Json := (x.map toJson).getD Json.null
     (name, Json.mkObj [
       ("minimumWage", Json.mkObj [("last", toJson (MinimumWage.row p).last),
-        ("rates", Json.arr ((MinimumWage.row p).rates.map fun (d, r) => Json.arr #[toJson d, num r]).toArray)]),
+        ("rates", Json.arr ((MinimumWage.row p).rates.map fun (d, r) => Json.arr #[toJson d, num r]).toArray),
+        ("special", Json.mkObj ((MinimumWage.special p).map fun (k, unit, row) => (k, Json.mkObj [("unit", toJson unit),
+          ("last", toJson row.last), ("rates", Json.arr (row.rates.map fun (d, r) => Json.arr #[toJson d, num r]).toArray)])))]),
       ("overtime", Json.mkObj [("day", num o.day), ("week", toJson o.week), ("double", num o.double),
         ("onMinimumWage", toJson o.minimum), ("holiday", num o.holiday),
         ("dayOff", num (Overtime.dayOff p)),
@@ -338,6 +590,14 @@ def rulesJson : Json :=
         ("shifts", toJson (Holiday.shifts p))]),
       ("vacation", Json.arr ((Vacation.steps p).map fun s =>
         Json.mkObj [("years", toJson s.years), ("weeks", toJson s.weeks), ("share", toJson [s.num, s.den])]).toArray),
+      ("vacationBase", ((Vacation.base p).map fun f => Json.mkObj ([("overtime", Vacation.Part.overtime),
+        ("holiday", .holiday), ("holidayWork", .holidayWork), ("reporting", .reporting)].map fun (k, part) =>
+          (k, ((f part).map toJson).getD Json.null))).getD Json.null),
+      ("termination", Json.mkObj ([("employer", Termination.employer p), ("employee", Termination.employee p)].map fun (k, t) =>
+        (k, Json.arr (t.map fun st => Json.mkObj [("unit", toJson (if st.bound.unit == .days then "days" else "months")),
+          ("n", toJson st.bound.n), ("after", toJson st.bound.after), ("weeks", toJson st.weeks)]).toArray))),
+      ("groupTermination", Json.mkObj [("quarter", toJson (Termination.quarter p)),
+        ("steps", Json.arr ((Termination.group p).map fun (n, w) => Json.mkObj [("employees", toJson n), ("weeks", toJson w)]).toArray)]),
       ("reporting", ((MinimumWage.reporting p 180).map fun (m, atMin) =>
         Json.mkObj [("minutes", toJson m), ("onMinimumWage", toJson atMin)]).getD Json.null)])))]
 
@@ -362,5 +622,10 @@ def main (args : List String) : IO Unit := do
   | ["reporting"] => go runReporting
   | ["averaging"] => go runAveraging
   | ["regular-rate"] => go runRegularRate
+  | ["termination"] => go runTermination
+  | ["severance"] => go runSeverance
+  | ["group-termination"] => go runGroup
+  | ["pay-period"] => go runPeriod
+  | ["roe"] => go runRoe
   | ["rules"] => IO.println rulesJson.pretty
-  | _ => IO.eprintln "usage: oracle minimum-wage | overtime | holiday | vacation | reporting | averaging | regular-rate | rules"
+  | _ => IO.eprintln "usage: oracle minimum-wage | overtime | holiday | vacation | reporting | averaging | regular-rate | termination | severance | group-termination | pay-period | roe | rules"

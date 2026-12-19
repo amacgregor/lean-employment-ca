@@ -1,6 +1,15 @@
 {
  "places": {
   "AB": {
+   "groupTermination": {
+    "quarter": false,
+    "steps": [
+     {
+      "employees": 50,
+      "weeks": 4
+     }
+    ]
+   },
    "holiday": {
     "commissions": false,
     "method": "Employment.Holiday.Method.average",
@@ -17,7 +26,39 @@
       20240101,
       1500
      ]
-    ]
+    ],
+    "special": {
+     "liveInDomestic": {
+      "last": 20271231,
+      "rates": [
+       [
+        20240101,
+        284800
+       ]
+      ],
+      "unit": "month"
+     },
+     "salesperson": {
+      "last": 20271231,
+      "rates": [
+       [
+        20240101,
+        59800
+       ]
+      ],
+      "unit": "week"
+     },
+     "student": {
+      "last": 20271231,
+      "rates": [
+       [
+        20240101,
+        1300
+       ]
+      ],
+      "unit": "hour"
+     }
+    }
    },
    "overtime": {
     "averaging": {
@@ -35,6 +76,13 @@
       "holiday": 0,
       "onMinimumWage": false,
       "week": 3600
+     },
+     "caregiver": {
+      "day": 720,
+      "days": 31,
+      "holiday": 0,
+      "onMinimumWage": false,
+      "week": 15840
      },
      "fieldCatering": {
       "day": 600,
@@ -118,6 +166,60 @@
     "minutes": 180,
     "onMinimumWage": true
    },
+   "termination": {
+    "employee": [
+     {
+      "after": true,
+      "n": 90,
+      "unit": "days",
+      "weeks": 1
+     },
+     {
+      "after": false,
+      "n": 24,
+      "unit": "months",
+      "weeks": 2
+     }
+    ],
+    "employer": [
+     {
+      "after": true,
+      "n": 90,
+      "unit": "days",
+      "weeks": 1
+     },
+     {
+      "after": false,
+      "n": 24,
+      "unit": "months",
+      "weeks": 2
+     },
+     {
+      "after": false,
+      "n": 48,
+      "unit": "months",
+      "weeks": 4
+     },
+     {
+      "after": false,
+      "n": 72,
+      "unit": "months",
+      "weeks": 5
+     },
+     {
+      "after": false,
+      "n": 96,
+      "unit": "months",
+      "weeks": 6
+     },
+     {
+      "after": false,
+      "n": 120,
+      "unit": "months",
+      "weeks": 8
+     }
+    ]
+   },
    "vacation": [
     {
      "share": [
@@ -135,9 +237,27 @@
      "weeks": 3,
      "years": 5
     }
-   ]
+   ],
+   "vacationBase": null
   },
   "BC": {
+   "groupTermination": {
+    "quarter": false,
+    "steps": [
+     {
+      "employees": 50,
+      "weeks": 8
+     },
+     {
+      "employees": 101,
+      "weeks": 12
+     },
+     {
+      "employees": 301,
+      "weeks": 16
+     }
+    ]
+   },
    "holiday": {
     "commissions": false,
     "method": "Employment.Holiday.Method.average",
@@ -166,7 +286,407 @@
       20260601,
       1825
      ]
-    ]
+    ],
+    "special": {
+     "apples": {
+      "last": 20261230,
+      "rates": [
+       [
+        20240101,
+        2314
+       ],
+       [
+        20241231,
+        2405
+       ],
+       [
+        20251231,
+        2469
+       ]
+      ],
+      "unit": "bin"
+     },
+     "apricots": {
+      "last": 20261230,
+      "rates": [
+       [
+        20240101,
+        2663
+       ],
+       [
+        20241231,
+        2767
+       ],
+       [
+        20251231,
+        2840
+       ]
+      ],
+      "unit": "halfBin"
+     },
+     "beans": {
+      "last": 20261230,
+      "rates": [
+       [
+        20240101,
+        69900
+       ],
+       [
+        20241231,
+        72600
+       ],
+       [
+        20251231,
+        74500
+       ]
+      ],
+      "unit": "tonne"
+     },
+     "blueberries": {
+      "last": 20261230,
+      "rates": [
+       [
+        20240101,
+        118400
+       ],
+       [
+        20241231,
+        123000
+       ],
+       [
+        20251231,
+        126300
+       ]
+      ],
+      "unit": "tonne"
+     },
+     "brusselsSprouts": {
+      "last": 20261230,
+      "rates": [
+       [
+        20240101,
+        48700
+       ],
+       [
+        20241231,
+        50600
+       ],
+       [
+        20251231,
+        51900
+       ]
+      ],
+      "unit": "tonne"
+     },
+     "cherries": {
+      "last": 20261230,
+      "rates": [
+       [
+        20240101,
+        67200
+       ],
+       [
+        20241231,
+        69800
+       ],
+       [
+        20251231,
+        71600
+       ]
+      ],
+      "unit": "tonne"
+     },
+     "daffodils": {
+      "last": 20261230,
+      "rates": [
+       [
+        20240101,
+        18600
+       ],
+       [
+        20241231,
+        19300
+       ],
+       [
+        20251231,
+        19800
+       ]
+      ],
+      "unit": "thousandBunches"
+     },
+     "delivery": {
+      "last": 20270531,
+      "rates": [
+       [
+        20240903,
+        2088
+       ],
+       [
+        20250601,
+        2143
+       ],
+       [
+        20260601,
+        2189
+       ]
+      ],
+      "unit": "hour"
+     },
+     "grapes": {
+      "last": 20261230,
+      "rates": [
+       [
+        20240101,
+        2460
+       ],
+       [
+        20241231,
+        2556
+       ],
+       [
+        20251231,
+        2624
+       ]
+      ],
+      "unit": "halfBin"
+     },
+     "liveInCampLeader": {
+      "last": 20270531,
+      "rates": [
+       [
+        20240101,
+        13369
+       ],
+       [
+        20240601,
+        13893
+       ],
+       [
+        20250601,
+        14261
+       ],
+       [
+        20260601,
+        14564
+       ]
+      ],
+      "unit": "day"
+     },
+     "liveInHomeSupport": {
+      "last": 20270531,
+      "rates": [
+       [
+        20240101,
+        12473
+       ],
+       [
+        20240601,
+        12962
+       ],
+       [
+        20250601,
+        13305
+       ],
+       [
+        20260601,
+        13588
+       ]
+      ],
+      "unit": "day"
+     },
+     "mushrooms": {
+      "last": 20261230,
+      "rates": [
+       [
+        20240101,
+        70300
+       ],
+       [
+        20241231,
+        73100
+       ],
+       [
+        20251231,
+        75000
+       ]
+      ],
+      "unit": "tonne"
+     },
+     "peaches": {
+      "last": 20261230,
+      "rates": [
+       [
+        20240101,
+        2460
+       ],
+       [
+        20241231,
+        2556
+       ],
+       [
+        20251231,
+        2624
+       ]
+      ],
+      "unit": "halfBin"
+     },
+     "pears": {
+      "last": 20261230,
+      "rates": [
+       [
+        20240101,
+        2606
+       ],
+       [
+        20241231,
+        2708
+       ],
+       [
+        20251231,
+        2780
+       ]
+      ],
+      "unit": "bin"
+     },
+     "peas": {
+      "last": 20261230,
+      "rates": [
+       [
+        20240101,
+        87300
+       ],
+       [
+        20241231,
+        90700
+       ],
+       [
+        20251231,
+        93100
+       ]
+      ],
+      "unit": "tonne"
+     },
+     "prunePlums": {
+      "last": 20261230,
+      "rates": [
+       [
+        20240101,
+        2606
+       ],
+       [
+        20241231,
+        2708
+       ],
+       [
+        20251231,
+        2780
+       ]
+      ],
+      "unit": "halfBin"
+     },
+     "raspberries": {
+      "last": 20261230,
+      "rates": [
+       [
+        20240101,
+        106500
+       ],
+       [
+        20241231,
+        110700
+       ],
+       [
+        20251231,
+        113600
+       ]
+      ],
+      "unit": "tonne"
+     },
+     "residentCaretakerBase": {
+      "last": 20270531,
+      "rates": [
+       [
+        20240101,
+        100253
+       ],
+       [
+        20240601,
+        104180
+       ],
+       [
+        20250601,
+        106936
+       ],
+       [
+        20260601,
+        109210
+       ]
+      ],
+      "unit": "month"
+     },
+     "residentCaretakerLarge": {
+      "last": 20270531,
+      "rates": [
+       [
+        20240101,
+        341485
+       ],
+       [
+        20240601,
+        354863
+       ],
+       [
+        20250601,
+        364251
+       ],
+       [
+        20260601,
+        371996
+       ]
+      ],
+      "unit": "month"
+     },
+     "residentCaretakerSuite": {
+      "last": 20270531,
+      "rates": [
+       [
+        20240101,
+        4017
+       ],
+       [
+        20240601,
+        4174
+       ],
+       [
+        20250601,
+        4284
+       ],
+       [
+        20260601,
+        4375
+       ]
+      ],
+      "unit": "suite"
+     },
+     "strawberries": {
+      "last": 20261230,
+      "rates": [
+       [
+        20240101,
+        102700
+       ],
+       [
+        20241231,
+        106700
+       ],
+       [
+        20251231,
+        109500
+       ]
+      ],
+      "unit": "tonne"
+     }
+    }
    },
    "overtime": {
     "averaging": {
@@ -177,7 +697,50 @@
     "day": 480,
     "dayOff": null,
     "double": 720,
-    "groups": {},
+    "groups": {
+     "brandInspector": {
+      "day": null,
+      "days": 14,
+      "holiday": null,
+      "onMinimumWage": false,
+      "week": 7200
+     },
+     "interiorLogger": {
+      "day": 480,
+      "days": 7,
+      "holiday": null,
+      "onMinimumWage": false,
+      "week": 2400
+     },
+     "longHaulTruck": {
+      "day": null,
+      "days": 7,
+      "holiday": null,
+      "onMinimumWage": false,
+      "week": 3600
+     },
+     "shortHaulTruck": {
+      "day": 540,
+      "days": 7,
+      "holiday": null,
+      "onMinimumWage": false,
+      "week": 2700
+     },
+     "silviculture": {
+      "day": 480,
+      "days": 7,
+      "holiday": null,
+      "onMinimumWage": false,
+      "week": 10080
+     },
+     "taxi": {
+      "day": null,
+      "days": 14,
+      "holiday": null,
+      "onMinimumWage": false,
+      "week": 7200
+     }
+    },
     "holiday": null,
     "onMinimumWage": false,
     "week": 2400
@@ -191,6 +754,59 @@
    "reporting": {
     "minutes": 120,
     "onMinimumWage": false
+   },
+   "termination": {
+    "employee": [],
+    "employer": [
+     {
+      "after": true,
+      "n": 3,
+      "unit": "months",
+      "weeks": 1
+     },
+     {
+      "after": true,
+      "n": 12,
+      "unit": "months",
+      "weeks": 2
+     },
+     {
+      "after": true,
+      "n": 36,
+      "unit": "months",
+      "weeks": 3
+     },
+     {
+      "after": true,
+      "n": 48,
+      "unit": "months",
+      "weeks": 4
+     },
+     {
+      "after": true,
+      "n": 60,
+      "unit": "months",
+      "weeks": 5
+     },
+     {
+      "after": true,
+      "n": 72,
+      "unit": "months",
+      "weeks": 6
+     },
+     {
+      "after": true,
+      "n": 84,
+      "unit": "months",
+      "weeks": 7
+     },
+     {
+      "after": true,
+      "n": 96,
+      "unit": "months",
+      "weeks": 8
+     }
+    ]
    },
    "vacation": [
     {
@@ -209,9 +825,19 @@
      "weeks": 3,
      "years": 5
     }
-   ]
+   ],
+   "vacationBase": null
   },
   "CA": {
+   "groupTermination": {
+    "quarter": false,
+    "steps": [
+     {
+      "employees": 50,
+      "weeks": 16
+     }
+    ]
+   },
    "holiday": {
     "commissions": true,
     "method": "Employment.Holiday.Method.share",
@@ -237,7 +863,8 @@
       20260401,
       1815
      ]
-    ]
+    ],
+    "special": {}
    },
    "overtime": {
     "averaging": {
@@ -262,6 +889,20 @@
       "holiday": 600,
       "onMinimumWage": false,
       "week": 3600
+     },
+     "shipEightHours": {
+      "day": 480,
+      "days": 7,
+      "holiday": 0,
+      "onMinimumWage": false,
+      "week": 10080
+     },
+     "shipTwelveHours": {
+      "day": 720,
+      "days": 7,
+      "holiday": 0,
+      "onMinimumWage": false,
+      "week": 10080
      }
     },
     "holiday": 480,
@@ -274,6 +915,53 @@
    "reporting": {
     "minutes": 180,
     "onMinimumWage": false
+   },
+   "termination": {
+    "employee": [],
+    "employer": [
+     {
+      "after": false,
+      "n": 3,
+      "unit": "months",
+      "weeks": 2
+     },
+     {
+      "after": false,
+      "n": 36,
+      "unit": "months",
+      "weeks": 3
+     },
+     {
+      "after": false,
+      "n": 48,
+      "unit": "months",
+      "weeks": 4
+     },
+     {
+      "after": false,
+      "n": 60,
+      "unit": "months",
+      "weeks": 5
+     },
+     {
+      "after": false,
+      "n": 72,
+      "unit": "months",
+      "weeks": 6
+     },
+     {
+      "after": false,
+      "n": 84,
+      "unit": "months",
+      "weeks": 7
+     },
+     {
+      "after": false,
+      "n": 96,
+      "unit": "months",
+      "weeks": 8
+     }
+    ]
    },
    "vacation": [
     {
@@ -300,9 +988,27 @@
      "weeks": 4,
      "years": 10
     }
-   ]
+   ],
+   "vacationBase": null
   },
   "MB": {
+   "groupTermination": {
+    "quarter": false,
+    "steps": [
+     {
+      "employees": 50,
+      "weeks": 10
+     },
+     {
+      "employees": 101,
+      "weeks": 14
+     },
+     {
+      "employees": 300,
+      "weeks": 18
+     }
+    ]
+   },
    "holiday": {
     "commissions": false,
     "method": "Employment.Holiday.Method.normalOrShare",
@@ -328,7 +1034,8 @@
       20261001,
       1640
      ]
-    ]
+    ],
+    "special": {}
    },
    "overtime": {
     "averaging": {
@@ -339,7 +1046,36 @@
     "day": 480,
     "dayOff": null,
     "double": null,
-    "groups": {},
+    "groups": {
+     "buildingConstruction": {
+      "day": 600,
+      "days": 7,
+      "holiday": null,
+      "onMinimumWage": false,
+      "week": 2400
+     },
+     "heavyConstruction": {
+      "day": null,
+      "days": 7,
+      "holiday": null,
+      "onMinimumWage": false,
+      "week": 3000
+     },
+     "heavyConstructionWinnipegWinter": {
+      "day": null,
+      "days": 7,
+      "holiday": null,
+      "onMinimumWage": false,
+      "week": 2880
+     },
+     "landscaping": {
+      "day": 600,
+      "days": 7,
+      "holiday": 480,
+      "onMinimumWage": false,
+      "week": 3000
+     }
+    },
     "holiday": 480,
     "onMinimumWage": false,
     "week": 2400
@@ -353,6 +1089,54 @@
    "reporting": {
     "minutes": 180,
     "onMinimumWage": false
+   },
+   "termination": {
+    "employee": [
+     {
+      "after": false,
+      "n": 30,
+      "unit": "days",
+      "weeks": 1
+     },
+     {
+      "after": false,
+      "n": 12,
+      "unit": "months",
+      "weeks": 2
+     }
+    ],
+    "employer": [
+     {
+      "after": false,
+      "n": 30,
+      "unit": "days",
+      "weeks": 1
+     },
+     {
+      "after": false,
+      "n": 12,
+      "unit": "months",
+      "weeks": 2
+     },
+     {
+      "after": false,
+      "n": 36,
+      "unit": "months",
+      "weeks": 4
+     },
+     {
+      "after": false,
+      "n": 60,
+      "unit": "months",
+      "weeks": 6
+     },
+     {
+      "after": false,
+      "n": 120,
+      "unit": "months",
+      "weeks": 8
+     }
+    ]
    },
    "vacation": [
     {
@@ -371,9 +1155,24 @@
      "weeks": 3,
      "years": 5
     }
-   ]
+   ],
+   "vacationBase": {
+    "holiday": true,
+    "holidayWork": true,
+    "overtime": false,
+    "reporting": true
+   }
   },
   "NB": {
+   "groupTermination": {
+    "quarter": true,
+    "steps": [
+     {
+      "employees": 11,
+      "weeks": 6
+     }
+    ]
+   },
    "holiday": {
     "commissions": false,
     "method": "Employment.Holiday.Method.normalOrAverage",
@@ -402,14 +1201,46 @@
       20260401,
       1590
      ]
-    ]
+    ],
+    "special": {
+     "summerCamp": {
+      "last": 20270331,
+      "rates": [
+       [
+        20240101,
+        64900
+       ],
+       [
+        20240401,
+        67320
+       ],
+       [
+        20250401,
+        68860
+       ],
+       [
+        20260401,
+        69960
+       ]
+      ],
+      "unit": "week"
+     }
+    }
    },
    "overtime": {
     "averaging": null,
     "day": null,
     "dayOff": null,
     "double": null,
-    "groups": {},
+    "groups": {
+     "crownRoadWork": {
+      "day": null,
+      "days": 7,
+      "holiday": 0,
+      "onMinimumWage": true,
+      "week": 3000
+     }
+    },
     "holiday": 0,
     "onMinimumWage": true,
     "week": 2640
@@ -418,6 +1249,23 @@
    "reporting": {
     "minutes": 180,
     "onMinimumWage": true
+   },
+   "termination": {
+    "employee": [],
+    "employer": [
+     {
+      "after": false,
+      "n": 6,
+      "unit": "months",
+      "weeks": 2
+     },
+     {
+      "after": false,
+      "n": 60,
+      "unit": "months",
+      "weeks": 4
+     }
+    ]
    },
    "vacation": [
     {
@@ -436,9 +1284,32 @@
      "weeks": 3,
      "years": 8
     }
-   ]
+   ],
+   "vacationBase": {
+    "holiday": false,
+    "holidayWork": null,
+    "overtime": true,
+    "reporting": null
+   }
   },
   "NL": {
+   "groupTermination": {
+    "quarter": false,
+    "steps": [
+     {
+      "employees": 50,
+      "weeks": 8
+     },
+     {
+      "employees": 200,
+      "weeks": 12
+     },
+     {
+      "employees": 500,
+      "weeks": 16
+     }
+    ]
+   },
    "holiday": {
     "commissions": false,
     "method": "Employment.Holiday.Method.normalOrAverage",
@@ -467,7 +1338,8 @@
       20260401,
       1635
      ]
-    ]
+    ],
+    "special": {}
    },
    "overtime": {
     "averaging": null,
@@ -483,6 +1355,72 @@
    "reporting": {
     "minutes": 180,
     "onMinimumWage": true
+   },
+   "termination": {
+    "employee": [
+     {
+      "after": false,
+      "n": 3,
+      "unit": "months",
+      "weeks": 1
+     },
+     {
+      "after": false,
+      "n": 24,
+      "unit": "months",
+      "weeks": 2
+     },
+     {
+      "after": false,
+      "n": 60,
+      "unit": "months",
+      "weeks": 3
+     },
+     {
+      "after": false,
+      "n": 120,
+      "unit": "months",
+      "weeks": 4
+     },
+     {
+      "after": false,
+      "n": 180,
+      "unit": "months",
+      "weeks": 6
+     }
+    ],
+    "employer": [
+     {
+      "after": false,
+      "n": 3,
+      "unit": "months",
+      "weeks": 1
+     },
+     {
+      "after": false,
+      "n": 24,
+      "unit": "months",
+      "weeks": 2
+     },
+     {
+      "after": false,
+      "n": 60,
+      "unit": "months",
+      "weeks": 3
+     },
+     {
+      "after": false,
+      "n": 120,
+      "unit": "months",
+      "weeks": 4
+     },
+     {
+      "after": false,
+      "n": 180,
+      "unit": "months",
+      "weeks": 6
+     }
+    ]
    },
    "vacation": [
     {
@@ -501,9 +1439,27 @@
      "weeks": 3,
      "years": 15
     }
-   ]
+   ],
+   "vacationBase": null
   },
   "NS": {
+   "groupTermination": {
+    "quarter": false,
+    "steps": [
+     {
+      "employees": 10,
+      "weeks": 8
+     },
+     {
+      "employees": 100,
+      "weeks": 12
+     },
+     {
+      "employees": 300,
+      "weeks": 16
+     }
+    ]
+   },
    "holiday": {
     "commissions": false,
     "method": "Employment.Holiday.Method.normalOrAverage",
@@ -540,7 +1496,39 @@
       20261001,
       1700
      ]
-    ]
+    ],
+    "special": {
+     "loggingOtherWorker": {
+      "last": 20270331,
+      "rates": [
+       [
+        20240101,
+        294900
+       ],
+       [
+        20240401,
+        298830
+       ],
+       [
+        20250401,
+        308660
+       ],
+       [
+        20251001,
+        324390
+       ],
+       [
+        20260401,
+        329305
+       ],
+       [
+        20261001,
+        334220
+       ]
+      ],
+      "unit": "month"
+     }
+    }
    },
    "overtime": {
     "averaging": {
@@ -583,6 +1571,48 @@
     "minutes": 180,
     "onMinimumWage": true
    },
+   "termination": {
+    "employee": [
+     {
+      "after": false,
+      "n": 3,
+      "unit": "months",
+      "weeks": 1
+     },
+     {
+      "after": false,
+      "n": 24,
+      "unit": "months",
+      "weeks": 2
+     }
+    ],
+    "employer": [
+     {
+      "after": false,
+      "n": 3,
+      "unit": "months",
+      "weeks": 1
+     },
+     {
+      "after": false,
+      "n": 24,
+      "unit": "months",
+      "weeks": 2
+     },
+     {
+      "after": false,
+      "n": 60,
+      "unit": "months",
+      "weeks": 4
+     },
+     {
+      "after": false,
+      "n": 120,
+      "unit": "months",
+      "weeks": 8
+     }
+    ]
+   },
    "vacation": [
     {
      "share": [
@@ -600,9 +1630,36 @@
      "weeks": 3,
      "years": 8
     }
-   ]
+   ],
+   "vacationBase": {
+    "holiday": true,
+    "holidayWork": true,
+    "overtime": true,
+    "reporting": null
+   }
   },
   "NT": {
+   "groupTermination": {
+    "quarter": false,
+    "steps": [
+     {
+      "employees": 25,
+      "weeks": 4
+     },
+     {
+      "employees": 50,
+      "weeks": 8
+     },
+     {
+      "employees": 100,
+      "weeks": 12
+     },
+     {
+      "employees": 300,
+      "weeks": 16
+     }
+    ]
+   },
    "holiday": {
     "commissions": false,
     "method": "Employment.Holiday.Method.normalOrAverage",
@@ -631,7 +1688,8 @@
       20260901,
       1720
      ]
-    ]
+    ],
+    "special": {}
    },
    "overtime": {
     "averaging": null,
@@ -650,6 +1708,53 @@
     "minutes": 240,
     "onMinimumWage": false
    },
+   "termination": {
+    "employee": [],
+    "employer": [
+     {
+      "after": false,
+      "n": 90,
+      "unit": "days",
+      "weeks": 2
+     },
+     {
+      "after": false,
+      "n": 36,
+      "unit": "months",
+      "weeks": 3
+     },
+     {
+      "after": false,
+      "n": 48,
+      "unit": "months",
+      "weeks": 4
+     },
+     {
+      "after": false,
+      "n": 60,
+      "unit": "months",
+      "weeks": 5
+     },
+     {
+      "after": false,
+      "n": 72,
+      "unit": "months",
+      "weeks": 6
+     },
+     {
+      "after": false,
+      "n": 84,
+      "unit": "months",
+      "weeks": 7
+     },
+     {
+      "after": false,
+      "n": 96,
+      "unit": "months",
+      "weeks": 8
+     }
+    ]
+   },
    "vacation": [
     {
      "share": [
@@ -667,9 +1772,31 @@
      "weeks": 3,
      "years": 6
     }
-   ]
+   ],
+   "vacationBase": null
   },
   "NU": {
+   "groupTermination": {
+    "quarter": false,
+    "steps": [
+     {
+      "employees": 25,
+      "weeks": 4
+     },
+     {
+      "employees": 50,
+      "weeks": 8
+     },
+     {
+      "employees": 100,
+      "weeks": 12
+     },
+     {
+      "employees": 300,
+      "weeks": 16
+     }
+    ]
+   },
    "holiday": {
     "commissions": false,
     "method": "Employment.Holiday.Method.normalOrAverage",
@@ -680,7 +1807,7 @@
     "shifts": true
    },
    "minimumWage": {
-    "last": 20260831,
+    "last": 20270831,
     "rates": [
      [
       20240101,
@@ -689,8 +1816,13 @@
      [
       20250901,
       1975
+     ],
+     [
+      20260901,
+      2017
      ]
-    ]
+    ],
+    "special": {}
    },
    "overtime": {
     "averaging": null,
@@ -707,6 +1839,53 @@
     "minutes": 240,
     "onMinimumWage": false
    },
+   "termination": {
+    "employee": [],
+    "employer": [
+     {
+      "after": false,
+      "n": 90,
+      "unit": "days",
+      "weeks": 2
+     },
+     {
+      "after": false,
+      "n": 36,
+      "unit": "months",
+      "weeks": 3
+     },
+     {
+      "after": false,
+      "n": 48,
+      "unit": "months",
+      "weeks": 4
+     },
+     {
+      "after": false,
+      "n": 60,
+      "unit": "months",
+      "weeks": 5
+     },
+     {
+      "after": false,
+      "n": 72,
+      "unit": "months",
+      "weeks": 6
+     },
+     {
+      "after": false,
+      "n": 84,
+      "unit": "months",
+      "weeks": 7
+     },
+     {
+      "after": false,
+      "n": 96,
+      "unit": "months",
+      "weeks": 8
+     }
+    ]
+   },
    "vacation": [
     {
      "share": [
@@ -724,9 +1903,27 @@
      "weeks": 3,
      "years": 6
     }
-   ]
+   ],
+   "vacationBase": null
   },
   "ON": {
+   "groupTermination": {
+    "quarter": false,
+    "steps": [
+     {
+      "employees": 50,
+      "weeks": 8
+     },
+     {
+      "employees": 200,
+      "weeks": 12
+     },
+     {
+      "employees": 500,
+      "weeks": 16
+     }
+    ]
+   },
    "holiday": {
     "commissions": false,
     "method": "Employment.Holiday.Method.share",
@@ -752,7 +1949,97 @@
       20261001,
       1795
      ]
-    ]
+    ],
+    "special": {
+     "guideFiveHours": {
+      "last": 20270930,
+      "rates": [
+       [
+        20240101,
+        16575
+       ],
+       [
+        20241001,
+        17205
+       ],
+       [
+        20251001,
+        17615
+       ],
+       [
+        20261001,
+        17950
+       ]
+      ],
+      "unit": "day"
+     },
+     "guideUnderFiveHours": {
+      "last": 20270930,
+      "rates": [
+       [
+        20240101,
+        8285
+       ],
+       [
+        20241001,
+        8600
+       ],
+       [
+        20251001,
+        8805
+       ],
+       [
+        20261001,
+        8975
+       ]
+      ],
+      "unit": "day"
+     },
+     "homeworker": {
+      "last": 20270930,
+      "rates": [
+       [
+        20240101,
+        1820
+       ],
+       [
+        20241001,
+        1890
+       ],
+       [
+        20251001,
+        1935
+       ],
+       [
+        20261001,
+        1970
+       ]
+      ],
+      "unit": "hour"
+     },
+     "student": {
+      "last": 20270930,
+      "rates": [
+       [
+        20240101,
+        1560
+       ],
+       [
+        20241001,
+        1620
+       ],
+       [
+        20251001,
+        1660
+       ],
+       [
+        20261001,
+        1690
+       ]
+      ],
+      "unit": "hour"
+     }
+    }
    },
    "overtime": {
     "averaging": {
@@ -825,6 +2112,59 @@
     "minutes": 180,
     "onMinimumWage": false
    },
+   "termination": {
+    "employee": [],
+    "employer": [
+     {
+      "after": false,
+      "n": 3,
+      "unit": "months",
+      "weeks": 1
+     },
+     {
+      "after": false,
+      "n": 12,
+      "unit": "months",
+      "weeks": 2
+     },
+     {
+      "after": false,
+      "n": 36,
+      "unit": "months",
+      "weeks": 3
+     },
+     {
+      "after": false,
+      "n": 48,
+      "unit": "months",
+      "weeks": 4
+     },
+     {
+      "after": false,
+      "n": 60,
+      "unit": "months",
+      "weeks": 5
+     },
+     {
+      "after": false,
+      "n": 72,
+      "unit": "months",
+      "weeks": 6
+     },
+     {
+      "after": false,
+      "n": 84,
+      "unit": "months",
+      "weeks": 7
+     },
+     {
+      "after": false,
+      "n": 96,
+      "unit": "months",
+      "weeks": 8
+     }
+    ]
+   },
    "vacation": [
     {
      "share": [
@@ -842,9 +2182,24 @@
      "weeks": 3,
      "years": 5
     }
-   ]
+   ],
+   "vacationBase": {
+    "holiday": true,
+    "holidayWork": true,
+    "overtime": true,
+    "reporting": true
+   }
   },
   "PE": {
+   "groupTermination": {
+    "quarter": true,
+    "steps": [
+     {
+      "employees": 10,
+      "weeks": 6
+     }
+    ]
+   },
    "holiday": {
     "commissions": false,
     "method": "Employment.Holiday.Method.share",
@@ -882,7 +2237,8 @@
       20270401,
       1760
      ]
-    ]
+    ],
+    "special": {}
    },
    "overtime": {
     "averaging": {
@@ -903,6 +2259,54 @@
     "minutes": 180,
     "onMinimumWage": false
    },
+   "termination": {
+    "employee": [
+     {
+      "after": false,
+      "n": 6,
+      "unit": "months",
+      "weeks": 1
+     },
+     {
+      "after": false,
+      "n": 60,
+      "unit": "months",
+      "weeks": 2
+     }
+    ],
+    "employer": [
+     {
+      "after": false,
+      "n": 90,
+      "unit": "days",
+      "weeks": 1
+     },
+     {
+      "after": false,
+      "n": 12,
+      "unit": "months",
+      "weeks": 2
+     },
+     {
+      "after": false,
+      "n": 60,
+      "unit": "months",
+      "weeks": 4
+     },
+     {
+      "after": false,
+      "n": 120,
+      "unit": "months",
+      "weeks": 6
+     },
+     {
+      "after": false,
+      "n": 180,
+      "unit": "months",
+      "weeks": 8
+     }
+    ]
+   },
    "vacation": [
     {
      "share": [
@@ -920,9 +2324,32 @@
      "weeks": 3,
      "years": 5
     }
-   ]
+   ],
+   "vacationBase": {
+    "holiday": false,
+    "holidayWork": null,
+    "overtime": true,
+    "reporting": true
+   }
   },
   "QC": {
+   "groupTermination": {
+    "quarter": false,
+    "steps": [
+     {
+      "employees": 10,
+      "weeks": 8
+     },
+     {
+      "employees": 100,
+      "weeks": 12
+     },
+     {
+      "employees": 300,
+      "weeks": 16
+     }
+    ]
+   },
    "holiday": {
     "commissions": true,
     "method": "Employment.Holiday.Method.share",
@@ -932,6 +2359,10 @@
    "minimumWage": {
     "last": 20270430,
     "rates": [
+     [
+      20240101,
+      1525
+     ],
      [
       20240501,
       1575
@@ -944,13 +2375,81 @@
       20260501,
       1660
      ]
-    ]
+    ],
+    "special": {
+     "raspberries": {
+      "last": 20270430,
+      "rates": [
+       [
+        20240101,
+        453
+       ],
+       [
+        20240501,
+        468
+       ],
+       [
+        20250501,
+        478
+       ],
+       [
+        20260501,
+        493
+       ]
+      ],
+      "unit": "kilogram"
+     },
+     "strawberries": {
+      "last": 20270430,
+      "rates": [
+       [
+        20240101,
+        121
+       ],
+       [
+        20240501,
+        125
+       ],
+       [
+        20250501,
+        128
+       ],
+       [
+        20260501,
+        132
+       ]
+      ],
+      "unit": "kilogram"
+     },
+     "tips": {
+      "last": 20270430,
+      "rates": [
+       [
+        20240101,
+        1220
+       ],
+       [
+        20240501,
+        1260
+       ],
+       [
+        20250501,
+        1290
+       ],
+       [
+        20260501,
+        1330
+       ]
+      ],
+      "unit": "hour"
+     }
+    }
    },
    "overtime": {
     "averaging": {
      "counting": "weekly",
      "least": 2,
-     "most": 8
+     "most": 52
     },
     "day": null,
     "dayOff": null,
@@ -996,6 +2495,35 @@
     "minutes": 180,
     "onMinimumWage": false
    },
+   "termination": {
+    "employee": [],
+    "employer": [
+     {
+      "after": false,
+      "n": 3,
+      "unit": "months",
+      "weeks": 1
+     },
+     {
+      "after": false,
+      "n": 12,
+      "unit": "months",
+      "weeks": 2
+     },
+     {
+      "after": false,
+      "n": 60,
+      "unit": "months",
+      "weeks": 4
+     },
+     {
+      "after": false,
+      "n": 120,
+      "unit": "months",
+      "weeks": 8
+     }
+    ]
+   },
    "vacation": [
     {
      "share": [
@@ -1013,9 +2541,27 @@
      "weeks": 3,
      "years": 3
     }
-   ]
+   ],
+   "vacationBase": null
   },
   "SK": {
+   "groupTermination": {
+    "quarter": false,
+    "steps": [
+     {
+      "employees": 25,
+      "weeks": 4
+     },
+     {
+      "employees": 50,
+      "weeks": 8
+     },
+     {
+      "employees": 100,
+      "weeks": 12
+     }
+    ]
+   },
    "holiday": {
     "commissions": false,
     "method": "Employment.Holiday.Method.share",
@@ -1041,7 +2587,8 @@
       20261001,
       1570
      ]
-    ]
+    ],
+    "special": {}
    },
    "overtime": {
     "averaging": {
@@ -1052,7 +2599,29 @@
     "day": 480,
     "dayOff": null,
     "double": null,
-    "groups": {},
+    "groups": {
+     "highwayConstruction": {
+      "day": null,
+      "days": 14,
+      "holiday": 480,
+      "onMinimumWage": false,
+      "week": 6000
+     },
+     "hogOperation": {
+      "day": 600,
+      "days": 14,
+      "holiday": 480,
+      "onMinimumWage": false,
+      "week": 4800
+     },
+     "newspaper": {
+      "day": null,
+      "days": 14,
+      "holiday": 480,
+      "onMinimumWage": false,
+      "week": 4800
+     }
+    },
     "holiday": 480,
     "onMinimumWage": false,
     "week": 2400
@@ -1065,6 +2634,48 @@
    "reporting": {
     "minutes": 180,
     "onMinimumWage": false
+   },
+   "termination": {
+    "employee": [
+     {
+      "after": false,
+      "n": 91,
+      "unit": "days",
+      "weeks": 2
+     }
+    ],
+    "employer": [
+     {
+      "after": true,
+      "n": 91,
+      "unit": "days",
+      "weeks": 1
+     },
+     {
+      "after": true,
+      "n": 12,
+      "unit": "months",
+      "weeks": 2
+     },
+     {
+      "after": true,
+      "n": 36,
+      "unit": "months",
+      "weeks": 4
+     },
+     {
+      "after": true,
+      "n": 60,
+      "unit": "months",
+      "weeks": 6
+     },
+     {
+      "after": true,
+      "n": 120,
+      "unit": "months",
+      "weeks": 8
+     }
+    ]
    },
    "vacation": [
     {
@@ -1083,9 +2694,31 @@
      "weeks": 4,
      "years": 10
     }
-   ]
+   ],
+   "vacationBase": null
   },
   "YT": {
+   "groupTermination": {
+    "quarter": false,
+    "steps": [
+     {
+      "employees": 25,
+      "weeks": 4
+     },
+     {
+      "employees": 50,
+      "weeks": 8
+     },
+     {
+      "employees": 100,
+      "weeks": 12
+     },
+     {
+      "employees": 300,
+      "weeks": 16
+     }
+    ]
+   },
    "holiday": {
     "commissions": false,
     "method": "Employment.Holiday.Method.normalOrShare",
@@ -1114,10 +2747,15 @@
       20260401,
       1851
      ]
-    ]
+    ],
+    "special": {}
    },
    "overtime": {
-    "averaging": null,
+    "averaging": {
+     "counting": "weekly",
+     "least": 2,
+     "most": 2
+    },
     "day": 480,
     "dayOff": 3,
     "double": null,
@@ -1134,6 +2772,84 @@
     "minutes": 120,
     "onMinimumWage": false
    },
+   "termination": {
+    "employee": [
+     {
+      "after": false,
+      "n": 6,
+      "unit": "months",
+      "weeks": 1
+     },
+     {
+      "after": false,
+      "n": 24,
+      "unit": "months",
+      "weeks": 2
+     },
+     {
+      "after": false,
+      "n": 48,
+      "unit": "months",
+      "weeks": 3
+     },
+     {
+      "after": false,
+      "n": 72,
+      "unit": "months",
+      "weeks": 4
+     }
+    ],
+    "employer": [
+     {
+      "after": false,
+      "n": 6,
+      "unit": "months",
+      "weeks": 1
+     },
+     {
+      "after": false,
+      "n": 12,
+      "unit": "months",
+      "weeks": 2
+     },
+     {
+      "after": false,
+      "n": 36,
+      "unit": "months",
+      "weeks": 3
+     },
+     {
+      "after": false,
+      "n": 48,
+      "unit": "months",
+      "weeks": 4
+     },
+     {
+      "after": false,
+      "n": 60,
+      "unit": "months",
+      "weeks": 5
+     },
+     {
+      "after": false,
+      "n": 72,
+      "unit": "months",
+      "weeks": 6
+     },
+     {
+      "after": false,
+      "n": 84,
+      "unit": "months",
+      "weeks": 7
+     },
+     {
+      "after": false,
+      "n": 96,
+      "unit": "months",
+      "weeks": 8
+     }
+    ]
+   },
    "vacation": [
     {
      "share": [
@@ -1143,8 +2859,90 @@
      "weeks": 2,
      "years": 0
     }
-   ]
+   ],
+   "vacationBase": null
   }
  },
- "specVersion": "0.7.0"
+ "roe": {
+  "kinds": {
+   "accumulatedHoliday": {
+    "hours": true,
+    "insurable": true,
+    "period": "last"
+   },
+   "accumulatedOvertime": {
+    "hours": true,
+    "insurable": true,
+    "period": "last"
+   },
+   "adjustment": {
+    "hours": false,
+    "insurable": true,
+    "period": "either"
+   },
+   "bonus": {
+    "hours": false,
+    "insurable": true,
+    "period": "either"
+   },
+   "holidayAfterFinal": {
+    "hours": false,
+    "insurable": true,
+    "period": "last"
+   },
+   "holidayAfterReturn": {
+    "hours": true,
+    "insurable": true,
+    "period": "last"
+   },
+   "payInLieu": {
+    "hours": false,
+    "insurable": true,
+    "period": "last"
+   },
+   "premium": {
+    "hours": false,
+    "insurable": true,
+    "period": "either"
+   },
+   "retiringAllowance": {
+    "hours": false,
+    "insurable": false,
+    "period": "last"
+   },
+   "sickCredits": {
+    "hours": false,
+    "insurable": true,
+    "period": "paid"
+   },
+   "vacationOnSeparation": {
+    "hours": false,
+    "insurable": true,
+    "period": "last"
+   }
+  },
+  "payPeriods": {
+   "biweekly": {
+    "earnings": 14,
+    "hours": 27
+   },
+   "monthly": {
+    "earnings": 7,
+    "hours": 13
+   },
+   "semimonthly": {
+    "earnings": 13,
+    "hours": 25
+   },
+   "thirteen": {
+    "earnings": 7,
+    "hours": 14
+   },
+   "weekly": {
+    "earnings": 27,
+    "hours": 53
+   }
+  }
+ },
+ "specVersion": "0.8.0"
 }

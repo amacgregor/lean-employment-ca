@@ -2,7 +2,9 @@
 {"request": {"date": "2024-03-31", "place": "CA"}, "result": {"rate": 1665}}
 {"request": {"date": "2024-04-01", "place": "CA"}, "result": {"rate": 1730}}
 {"request": {"date": "2024-06-01", "place": "CA"}, "result": {"rate": 1730}}
+{"request": {"date": "2024-09-03", "place": "CA"}, "result": {"rate": 1730}}
 {"request": {"date": "2024-10-01", "place": "CA"}, "result": {"rate": 1730}}
+{"request": {"date": "2024-12-31", "place": "CA"}, "result": {"rate": 1730}}
 {"request": {"date": "2025-04-01", "place": "CA"}, "result": {"rate": 1775}}
 {"request": {"date": "2025-05-01", "place": "CA"}, "result": {"rate": 1775}}
 {"request": {"date": "2025-06-01", "place": "CA"}, "result": {"rate": 1775}}
@@ -22,7 +24,9 @@
 {"request": {"date": "2024-03-31", "place": "AB"}, "result": {"rate": 1500}}
 {"request": {"date": "2024-04-01", "place": "AB"}, "result": {"rate": 1500}}
 {"request": {"date": "2024-06-01", "place": "AB"}, "result": {"rate": 1500}}
+{"request": {"date": "2024-09-03", "place": "AB"}, "result": {"rate": 1500}}
 {"request": {"date": "2024-10-01", "place": "AB"}, "result": {"rate": 1500}}
+{"request": {"date": "2024-12-31", "place": "AB"}, "result": {"rate": 1500}}
 {"request": {"date": "2025-04-01", "place": "AB"}, "result": {"rate": 1500}}
 {"request": {"date": "2025-05-01", "place": "AB"}, "result": {"rate": 1500}}
 {"request": {"date": "2025-06-01", "place": "AB"}, "result": {"rate": 1500}}
@@ -46,7 +50,9 @@
 {"request": {"date": "2024-03-31", "place": "BC"}, "result": {"rate": 1675}}
 {"request": {"date": "2024-04-01", "place": "BC"}, "result": {"rate": 1675}}
 {"request": {"date": "2024-06-01", "place": "BC"}, "result": {"rate": 1740}}
+{"request": {"date": "2024-09-03", "place": "BC"}, "result": {"rate": 1740}}
 {"request": {"date": "2024-10-01", "place": "BC"}, "result": {"rate": 1740}}
+{"request": {"date": "2024-12-31", "place": "BC"}, "result": {"rate": 1740}}
 {"request": {"date": "2025-04-01", "place": "BC"}, "result": {"rate": 1740}}
 {"request": {"date": "2025-05-01", "place": "BC"}, "result": {"rate": 1740}}
 {"request": {"date": "2025-06-01", "place": "BC"}, "result": {"rate": 1785}}
@@ -68,7 +74,9 @@
 {"request": {"date": "2024-03-31", "place": "MB"}, "result": {"rate": 1530}}
 {"request": {"date": "2024-04-01", "place": "MB"}, "result": {"rate": 1530}}
 {"request": {"date": "2024-06-01", "place": "MB"}, "result": {"rate": 1530}}
+{"request": {"date": "2024-09-03", "place": "MB"}, "result": {"rate": 1530}}
 {"request": {"date": "2024-10-01", "place": "MB"}, "result": {"rate": 1580}}
+{"request": {"date": "2024-12-31", "place": "MB"}, "result": {"rate": 1580}}
 {"request": {"date": "2025-04-01", "place": "MB"}, "result": {"rate": 1580}}
 {"request": {"date": "2025-05-01", "place": "MB"}, "result": {"rate": 1580}}
 {"request": {"date": "2025-06-01", "place": "MB"}, "result": {"rate": 1580}}
@@ -91,7 +99,9 @@
 {"request": {"date": "2024-03-31", "place": "NB"}, "result": {"rate": 1475}}
 {"request": {"date": "2024-04-01", "place": "NB"}, "result": {"rate": 1530}}
 {"request": {"date": "2024-06-01", "place": "NB"}, "result": {"rate": 1530}}
+{"request": {"date": "2024-09-03", "place": "NB"}, "result": {"rate": 1530}}
 {"request": {"date": "2024-10-01", "place": "NB"}, "result": {"rate": 1530}}
+{"request": {"date": "2024-12-31", "place": "NB"}, "result": {"rate": 1530}}
 {"request": {"date": "2025-04-01", "place": "NB"}, "result": {"rate": 1565}}
 {"request": {"date": "2025-05-01", "place": "NB"}, "result": {"rate": 1565}}
 {"request": {"date": "2025-06-01", "place": "NB"}, "result": {"rate": 1565}}
@@ -111,7 +121,9 @@
 {"request": {"date": "2024-03-31", "place": "NL"}, "result": {"rate": 1500}}
 {"request": {"date": "2024-04-01", "place": "NL"}, "result": {"rate": 1560}}
 {"request": {"date": "2024-06-01", "place": "NL"}, "result": {"rate": 1560}}
+{"request": {"date": "2024-09-03", "place": "NL"}, "result": {"rate": 1560}}
 {"request": {"date": "2024-10-01", "place": "NL"}, "result": {"rate": 1560}}
+{"request": {"date": "2024-12-31", "place": "NL"}, "result": {"rate": 1560}}
 {"request": {"date": "2025-04-01", "place": "NL"}, "result": {"rate": 1600}}
 {"request": {"date": "2025-05-01", "place": "NL"}, "result": {"rate": 1600}}
 {"request": {"date": "2025-06-01", "place": "NL"}, "result": {"rate": 1600}}
@@ -131,7 +143,9 @@
 {"request": {"date": "2024-03-31", "place": "NS"}, "result": {"rate": 1500}}
 {"request": {"date": "2024-04-01", "place": "NS"}, "result": {"rate": 1520}}
 {"request": {"date": "2024-06-01", "place": "NS"}, "result": {"rate": 1520}}
+{"request": {"date": "2024-09-03", "place": "NS"}, "result": {"rate": 1520}}
 {"request": {"date": "2024-10-01", "place": "NS"}, "result": {"rate": 1520}}
+{"request": {"date": "2024-12-31", "place": "NS"}, "result": {"rate": 1520}}
 {"request": {"date": "2025-04-01", "place": "NS"}, "result": {"rate": 1570}}
 {"request": {"date": "2025-05-01", "place": "NS"}, "result": {"rate": 1570}}
 {"request": {"date": "2025-06-01", "place": "NS"}, "result": {"rate": 1570}}
@@ -151,7 +165,9 @@
 {"request": {"date": "2024-03-31", "place": "NT"}, "result": {"rate": 1605}}
 {"request": {"date": "2024-04-01", "place": "NT"}, "result": {"rate": 1605}}
 {"request": {"date": "2024-06-01", "place": "NT"}, "result": {"rate": 1605}}
+{"request": {"date": "2024-09-03", "place": "NT"}, "result": {"rate": 1670}}
 {"request": {"date": "2024-10-01", "place": "NT"}, "result": {"rate": 1670}}
+{"request": {"date": "2024-12-31", "place": "NT"}, "result": {"rate": 1670}}
 {"request": {"date": "2025-04-01", "place": "NT"}, "result": {"rate": 1670}}
 {"request": {"date": "2025-05-01", "place": "NT"}, "result": {"rate": 1670}}
 {"request": {"date": "2025-06-01", "place": "NT"}, "result": {"rate": 1670}}
@@ -173,7 +189,9 @@
 {"request": {"date": "2024-03-31", "place": "NU"}, "result": {"rate": 1900}}
 {"request": {"date": "2024-04-01", "place": "NU"}, "result": {"rate": 1900}}
 {"request": {"date": "2024-06-01", "place": "NU"}, "result": {"rate": 1900}}
+{"request": {"date": "2024-09-03", "place": "NU"}, "result": {"rate": 1900}}
 {"request": {"date": "2024-10-01", "place": "NU"}, "result": {"rate": 1900}}
+{"request": {"date": "2024-12-31", "place": "NU"}, "result": {"rate": 1900}}
 {"request": {"date": "2025-04-01", "place": "NU"}, "result": {"rate": 1900}}
 {"request": {"date": "2025-05-01", "place": "NU"}, "result": {"rate": 1900}}
 {"request": {"date": "2025-06-01", "place": "NU"}, "result": {"rate": 1900}}
@@ -185,11 +203,19 @@
 {"request": {"date": "2026-05-01", "place": "NU"}, "result": {"rate": 1975}}
 {"request": {"date": "2026-06-01", "place": "NU"}, "result": {"rate": 1975}}
 {"request": {"date": "2026-08-31", "place": "NU"}, "result": {"rate": 1975}}
+{"request": {"date": "2026-09-01", "place": "NU"}, "result": {"rate": 2017}}
+{"request": {"date": "2026-10-01", "place": "NU"}, "result": {"rate": 2017}}
+{"request": {"date": "2026-12-31", "place": "NU"}, "result": {"rate": 2017}}
+{"request": {"date": "2027-03-31", "place": "NU"}, "result": {"rate": 2017}}
+{"request": {"date": "2027-04-01", "place": "NU"}, "result": {"rate": 2017}}
+{"request": {"date": "2027-05-31", "place": "NU"}, "result": {"rate": 2017}}
 {"request": {"date": "2024-01-01", "place": "ON"}, "result": {"rate": 1655}}
 {"request": {"date": "2024-03-31", "place": "ON"}, "result": {"rate": 1655}}
 {"request": {"date": "2024-04-01", "place": "ON"}, "result": {"rate": 1655}}
 {"request": {"date": "2024-06-01", "place": "ON"}, "result": {"rate": 1655}}
+{"request": {"date": "2024-09-03", "place": "ON"}, "result": {"rate": 1655}}
 {"request": {"date": "2024-10-01", "place": "ON"}, "result": {"rate": 1720}}
+{"request": {"date": "2024-12-31", "place": "ON"}, "result": {"rate": 1720}}
 {"request": {"date": "2025-04-01", "place": "ON"}, "result": {"rate": 1720}}
 {"request": {"date": "2025-05-01", "place": "ON"}, "result": {"rate": 1720}}
 {"request": {"date": "2025-06-01", "place": "ON"}, "result": {"rate": 1720}}
@@ -212,7 +238,9 @@
 {"request": {"date": "2024-03-31", "place": "PE"}, "result": {"rate": 1500}}
 {"request": {"date": "2024-04-01", "place": "PE"}, "result": {"rate": 1540}}
 {"request": {"date": "2024-06-01", "place": "PE"}, "result": {"rate": 1540}}
+{"request": {"date": "2024-09-03", "place": "PE"}, "result": {"rate": 1540}}
 {"request": {"date": "2024-10-01", "place": "PE"}, "result": {"rate": 1600}}
+{"request": {"date": "2024-12-31", "place": "PE"}, "result": {"rate": 1600}}
 {"request": {"date": "2025-04-01", "place": "PE"}, "result": {"rate": 1600}}
 {"request": {"date": "2025-05-01", "place": "PE"}, "result": {"rate": 1600}}
 {"request": {"date": "2025-06-01", "place": "PE"}, "result": {"rate": 1600}}
@@ -231,8 +259,13 @@
 {"request": {"date": "2027-04-01", "place": "PE"}, "result": {"rate": 1760}}
 {"request": {"date": "2027-05-31", "place": "PE"}, "result": {"rate": 1760}}
 {"request": {"date": "2027-09-30", "place": "PE"}, "result": {"rate": 1760}}
+{"request": {"date": "2024-01-01", "place": "QC"}, "result": {"rate": 1525}}
+{"request": {"date": "2024-03-31", "place": "QC"}, "result": {"rate": 1525}}
+{"request": {"date": "2024-04-01", "place": "QC"}, "result": {"rate": 1525}}
 {"request": {"date": "2024-06-01", "place": "QC"}, "result": {"rate": 1575}}
+{"request": {"date": "2024-09-03", "place": "QC"}, "result": {"rate": 1575}}
 {"request": {"date": "2024-10-01", "place": "QC"}, "result": {"rate": 1575}}
+{"request": {"date": "2024-12-31", "place": "QC"}, "result": {"rate": 1575}}
 {"request": {"date": "2025-04-01", "place": "QC"}, "result": {"rate": 1575}}
 {"request": {"date": "2025-05-01", "place": "QC"}, "result": {"rate": 1610}}
 {"request": {"date": "2025-06-01", "place": "QC"}, "result": {"rate": 1610}}
@@ -253,7 +286,9 @@
 {"request": {"date": "2024-03-31", "place": "SK"}, "result": {"rate": 1400}}
 {"request": {"date": "2024-04-01", "place": "SK"}, "result": {"rate": 1400}}
 {"request": {"date": "2024-06-01", "place": "SK"}, "result": {"rate": 1400}}
+{"request": {"date": "2024-09-03", "place": "SK"}, "result": {"rate": 1400}}
 {"request": {"date": "2024-10-01", "place": "SK"}, "result": {"rate": 1500}}
+{"request": {"date": "2024-12-31", "place": "SK"}, "result": {"rate": 1500}}
 {"request": {"date": "2025-04-01", "place": "SK"}, "result": {"rate": 1500}}
 {"request": {"date": "2025-05-01", "place": "SK"}, "result": {"rate": 1500}}
 {"request": {"date": "2025-06-01", "place": "SK"}, "result": {"rate": 1500}}
@@ -276,7 +311,9 @@
 {"request": {"date": "2024-03-31", "place": "YT"}, "result": {"rate": 1677}}
 {"request": {"date": "2024-04-01", "place": "YT"}, "result": {"rate": 1759}}
 {"request": {"date": "2024-06-01", "place": "YT"}, "result": {"rate": 1759}}
+{"request": {"date": "2024-09-03", "place": "YT"}, "result": {"rate": 1759}}
 {"request": {"date": "2024-10-01", "place": "YT"}, "result": {"rate": 1759}}
+{"request": {"date": "2024-12-31", "place": "YT"}, "result": {"rate": 1759}}
 {"request": {"date": "2025-04-01", "place": "YT"}, "result": {"rate": 1794}}
 {"request": {"date": "2025-05-01", "place": "YT"}, "result": {"rate": 1794}}
 {"request": {"date": "2025-06-01", "place": "YT"}, "result": {"rate": 1794}}
@@ -292,3 +329,734 @@
 {"request": {"date": "2026-10-01", "place": "YT"}, "result": {"rate": 1851}}
 {"request": {"date": "2026-12-31", "place": "YT"}, "result": {"rate": 1851}}
 {"request": {"date": "2027-03-31", "place": "YT"}, "result": {"rate": 1851}}
+{"request": {"date": "2024-01-01", "kind": "student", "place": "AB"}, "result": {"rate": 1300, "unit": "hour"}}
+{"request": {"date": "2024-03-31", "kind": "student", "place": "AB"}, "result": {"rate": 1300, "unit": "hour"}}
+{"request": {"date": "2024-04-01", "kind": "student", "place": "AB"}, "result": {"rate": 1300, "unit": "hour"}}
+{"request": {"date": "2024-06-01", "kind": "student", "place": "AB"}, "result": {"rate": 1300, "unit": "hour"}}
+{"request": {"date": "2024-09-03", "kind": "student", "place": "AB"}, "result": {"rate": 1300, "unit": "hour"}}
+{"request": {"date": "2024-10-01", "kind": "student", "place": "AB"}, "result": {"rate": 1300, "unit": "hour"}}
+{"request": {"date": "2024-12-31", "kind": "student", "place": "AB"}, "result": {"rate": 1300, "unit": "hour"}}
+{"request": {"date": "2025-04-01", "kind": "student", "place": "AB"}, "result": {"rate": 1300, "unit": "hour"}}
+{"request": {"date": "2025-05-01", "kind": "student", "place": "AB"}, "result": {"rate": 1300, "unit": "hour"}}
+{"request": {"date": "2025-06-01", "kind": "student", "place": "AB"}, "result": {"rate": 1300, "unit": "hour"}}
+{"request": {"date": "2025-08-31", "kind": "student", "place": "AB"}, "result": {"rate": 1300, "unit": "hour"}}
+{"request": {"date": "2025-09-01", "kind": "student", "place": "AB"}, "result": {"rate": 1300, "unit": "hour"}}
+{"request": {"date": "2025-10-01", "kind": "student", "place": "AB"}, "result": {"rate": 1300, "unit": "hour"}}
+{"request": {"date": "2026-03-31", "kind": "student", "place": "AB"}, "result": {"rate": 1300, "unit": "hour"}}
+{"request": {"date": "2026-04-01", "kind": "student", "place": "AB"}, "result": {"rate": 1300, "unit": "hour"}}
+{"request": {"date": "2026-05-01", "kind": "student", "place": "AB"}, "result": {"rate": 1300, "unit": "hour"}}
+{"request": {"date": "2026-06-01", "kind": "student", "place": "AB"}, "result": {"rate": 1300, "unit": "hour"}}
+{"request": {"date": "2026-08-31", "kind": "student", "place": "AB"}, "result": {"rate": 1300, "unit": "hour"}}
+{"request": {"date": "2026-09-01", "kind": "student", "place": "AB"}, "result": {"rate": 1300, "unit": "hour"}}
+{"request": {"date": "2026-10-01", "kind": "student", "place": "AB"}, "result": {"rate": 1300, "unit": "hour"}}
+{"request": {"date": "2026-12-31", "kind": "student", "place": "AB"}, "result": {"rate": 1300, "unit": "hour"}}
+{"request": {"date": "2027-03-31", "kind": "student", "place": "AB"}, "result": {"rate": 1300, "unit": "hour"}}
+{"request": {"date": "2027-04-01", "kind": "student", "place": "AB"}, "result": {"rate": 1300, "unit": "hour"}}
+{"request": {"date": "2027-05-31", "kind": "student", "place": "AB"}, "result": {"rate": 1300, "unit": "hour"}}
+{"request": {"date": "2027-09-30", "kind": "student", "place": "AB"}, "result": {"rate": 1300, "unit": "hour"}}
+{"request": {"date": "2027-12-31", "kind": "student", "place": "AB"}, "result": {"rate": 1300, "unit": "hour"}}
+{"request": {"date": "2024-01-01", "kind": "salesperson", "place": "AB"}, "result": {"rate": 59800, "unit": "week"}}
+{"request": {"date": "2024-03-31", "kind": "salesperson", "place": "AB"}, "result": {"rate": 59800, "unit": "week"}}
+{"request": {"date": "2024-04-01", "kind": "salesperson", "place": "AB"}, "result": {"rate": 59800, "unit": "week"}}
+{"request": {"date": "2024-06-01", "kind": "salesperson", "place": "AB"}, "result": {"rate": 59800, "unit": "week"}}
+{"request": {"date": "2024-09-03", "kind": "salesperson", "place": "AB"}, "result": {"rate": 59800, "unit": "week"}}
+{"request": {"date": "2024-10-01", "kind": "salesperson", "place": "AB"}, "result": {"rate": 59800, "unit": "week"}}
+{"request": {"date": "2024-12-31", "kind": "salesperson", "place": "AB"}, "result": {"rate": 59800, "unit": "week"}}
+{"request": {"date": "2025-04-01", "kind": "salesperson", "place": "AB"}, "result": {"rate": 59800, "unit": "week"}}
+{"request": {"date": "2025-05-01", "kind": "salesperson", "place": "AB"}, "result": {"rate": 59800, "unit": "week"}}
+{"request": {"date": "2025-06-01", "kind": "salesperson", "place": "AB"}, "result": {"rate": 59800, "unit": "week"}}
+{"request": {"date": "2025-08-31", "kind": "salesperson", "place": "AB"}, "result": {"rate": 59800, "unit": "week"}}
+{"request": {"date": "2025-09-01", "kind": "salesperson", "place": "AB"}, "result": {"rate": 59800, "unit": "week"}}
+{"request": {"date": "2025-10-01", "kind": "salesperson", "place": "AB"}, "result": {"rate": 59800, "unit": "week"}}
+{"request": {"date": "2026-03-31", "kind": "salesperson", "place": "AB"}, "result": {"rate": 59800, "unit": "week"}}
+{"request": {"date": "2026-04-01", "kind": "salesperson", "place": "AB"}, "result": {"rate": 59800, "unit": "week"}}
+{"request": {"date": "2026-05-01", "kind": "salesperson", "place": "AB"}, "result": {"rate": 59800, "unit": "week"}}
+{"request": {"date": "2026-06-01", "kind": "salesperson", "place": "AB"}, "result": {"rate": 59800, "unit": "week"}}
+{"request": {"date": "2026-08-31", "kind": "salesperson", "place": "AB"}, "result": {"rate": 59800, "unit": "week"}}
+{"request": {"date": "2026-09-01", "kind": "salesperson", "place": "AB"}, "result": {"rate": 59800, "unit": "week"}}
+{"request": {"date": "2026-10-01", "kind": "salesperson", "place": "AB"}, "result": {"rate": 59800, "unit": "week"}}
+{"request": {"date": "2026-12-31", "kind": "salesperson", "place": "AB"}, "result": {"rate": 59800, "unit": "week"}}
+{"request": {"date": "2027-03-31", "kind": "salesperson", "place": "AB"}, "result": {"rate": 59800, "unit": "week"}}
+{"request": {"date": "2027-04-01", "kind": "salesperson", "place": "AB"}, "result": {"rate": 59800, "unit": "week"}}
+{"request": {"date": "2027-05-31", "kind": "salesperson", "place": "AB"}, "result": {"rate": 59800, "unit": "week"}}
+{"request": {"date": "2027-09-30", "kind": "salesperson", "place": "AB"}, "result": {"rate": 59800, "unit": "week"}}
+{"request": {"date": "2027-12-31", "kind": "salesperson", "place": "AB"}, "result": {"rate": 59800, "unit": "week"}}
+{"request": {"date": "2024-01-01", "kind": "liveInDomestic", "place": "AB"}, "result": {"rate": 284800, "unit": "month"}}
+{"request": {"date": "2024-03-31", "kind": "liveInDomestic", "place": "AB"}, "result": {"rate": 284800, "unit": "month"}}
+{"request": {"date": "2024-04-01", "kind": "liveInDomestic", "place": "AB"}, "result": {"rate": 284800, "unit": "month"}}
+{"request": {"date": "2024-06-01", "kind": "liveInDomestic", "place": "AB"}, "result": {"rate": 284800, "unit": "month"}}
+{"request": {"date": "2024-09-03", "kind": "liveInDomestic", "place": "AB"}, "result": {"rate": 284800, "unit": "month"}}
+{"request": {"date": "2024-10-01", "kind": "liveInDomestic", "place": "AB"}, "result": {"rate": 284800, "unit": "month"}}
+{"request": {"date": "2024-12-31", "kind": "liveInDomestic", "place": "AB"}, "result": {"rate": 284800, "unit": "month"}}
+{"request": {"date": "2025-04-01", "kind": "liveInDomestic", "place": "AB"}, "result": {"rate": 284800, "unit": "month"}}
+{"request": {"date": "2025-05-01", "kind": "liveInDomestic", "place": "AB"}, "result": {"rate": 284800, "unit": "month"}}
+{"request": {"date": "2025-06-01", "kind": "liveInDomestic", "place": "AB"}, "result": {"rate": 284800, "unit": "month"}}
+{"request": {"date": "2025-08-31", "kind": "liveInDomestic", "place": "AB"}, "result": {"rate": 284800, "unit": "month"}}
+{"request": {"date": "2025-09-01", "kind": "liveInDomestic", "place": "AB"}, "result": {"rate": 284800, "unit": "month"}}
+{"request": {"date": "2025-10-01", "kind": "liveInDomestic", "place": "AB"}, "result": {"rate": 284800, "unit": "month"}}
+{"request": {"date": "2026-03-31", "kind": "liveInDomestic", "place": "AB"}, "result": {"rate": 284800, "unit": "month"}}
+{"request": {"date": "2026-04-01", "kind": "liveInDomestic", "place": "AB"}, "result": {"rate": 284800, "unit": "month"}}
+{"request": {"date": "2026-05-01", "kind": "liveInDomestic", "place": "AB"}, "result": {"rate": 284800, "unit": "month"}}
+{"request": {"date": "2026-06-01", "kind": "liveInDomestic", "place": "AB"}, "result": {"rate": 284800, "unit": "month"}}
+{"request": {"date": "2026-08-31", "kind": "liveInDomestic", "place": "AB"}, "result": {"rate": 284800, "unit": "month"}}
+{"request": {"date": "2026-09-01", "kind": "liveInDomestic", "place": "AB"}, "result": {"rate": 284800, "unit": "month"}}
+{"request": {"date": "2026-10-01", "kind": "liveInDomestic", "place": "AB"}, "result": {"rate": 284800, "unit": "month"}}
+{"request": {"date": "2026-12-31", "kind": "liveInDomestic", "place": "AB"}, "result": {"rate": 284800, "unit": "month"}}
+{"request": {"date": "2027-03-31", "kind": "liveInDomestic", "place": "AB"}, "result": {"rate": 284800, "unit": "month"}}
+{"request": {"date": "2027-04-01", "kind": "liveInDomestic", "place": "AB"}, "result": {"rate": 284800, "unit": "month"}}
+{"request": {"date": "2027-05-31", "kind": "liveInDomestic", "place": "AB"}, "result": {"rate": 284800, "unit": "month"}}
+{"request": {"date": "2027-09-30", "kind": "liveInDomestic", "place": "AB"}, "result": {"rate": 284800, "unit": "month"}}
+{"request": {"date": "2027-12-31", "kind": "liveInDomestic", "place": "AB"}, "result": {"rate": 284800, "unit": "month"}}
+{"request": {"date": "2024-01-01", "kind": "strawberries", "place": "BC"}, "result": {"rate": 102700, "unit": "tonne"}}
+{"request": {"date": "2024-03-31", "kind": "strawberries", "place": "BC"}, "result": {"rate": 102700, "unit": "tonne"}}
+{"request": {"date": "2024-04-01", "kind": "strawberries", "place": "BC"}, "result": {"rate": 102700, "unit": "tonne"}}
+{"request": {"date": "2024-06-01", "kind": "strawberries", "place": "BC"}, "result": {"rate": 102700, "unit": "tonne"}}
+{"request": {"date": "2024-09-03", "kind": "strawberries", "place": "BC"}, "result": {"rate": 102700, "unit": "tonne"}}
+{"request": {"date": "2024-10-01", "kind": "strawberries", "place": "BC"}, "result": {"rate": 102700, "unit": "tonne"}}
+{"request": {"date": "2024-12-31", "kind": "strawberries", "place": "BC"}, "result": {"rate": 106700, "unit": "tonne"}}
+{"request": {"date": "2025-04-01", "kind": "strawberries", "place": "BC"}, "result": {"rate": 106700, "unit": "tonne"}}
+{"request": {"date": "2025-05-01", "kind": "strawberries", "place": "BC"}, "result": {"rate": 106700, "unit": "tonne"}}
+{"request": {"date": "2025-06-01", "kind": "strawberries", "place": "BC"}, "result": {"rate": 106700, "unit": "tonne"}}
+{"request": {"date": "2025-08-31", "kind": "strawberries", "place": "BC"}, "result": {"rate": 106700, "unit": "tonne"}}
+{"request": {"date": "2025-09-01", "kind": "strawberries", "place": "BC"}, "result": {"rate": 106700, "unit": "tonne"}}
+{"request": {"date": "2025-10-01", "kind": "strawberries", "place": "BC"}, "result": {"rate": 106700, "unit": "tonne"}}
+{"request": {"date": "2026-03-31", "kind": "strawberries", "place": "BC"}, "result": {"rate": 109500, "unit": "tonne"}}
+{"request": {"date": "2026-04-01", "kind": "strawberries", "place": "BC"}, "result": {"rate": 109500, "unit": "tonne"}}
+{"request": {"date": "2026-05-01", "kind": "strawberries", "place": "BC"}, "result": {"rate": 109500, "unit": "tonne"}}
+{"request": {"date": "2026-06-01", "kind": "strawberries", "place": "BC"}, "result": {"rate": 109500, "unit": "tonne"}}
+{"request": {"date": "2026-08-31", "kind": "strawberries", "place": "BC"}, "result": {"rate": 109500, "unit": "tonne"}}
+{"request": {"date": "2026-09-01", "kind": "strawberries", "place": "BC"}, "result": {"rate": 109500, "unit": "tonne"}}
+{"request": {"date": "2026-10-01", "kind": "strawberries", "place": "BC"}, "result": {"rate": 109500, "unit": "tonne"}}
+{"request": {"date": "2024-01-01", "kind": "residentCaretakerSuite", "place": "BC"}, "result": {"rate": 4017, "unit": "suite"}}
+{"request": {"date": "2024-03-31", "kind": "residentCaretakerSuite", "place": "BC"}, "result": {"rate": 4017, "unit": "suite"}}
+{"request": {"date": "2024-04-01", "kind": "residentCaretakerSuite", "place": "BC"}, "result": {"rate": 4017, "unit": "suite"}}
+{"request": {"date": "2024-06-01", "kind": "residentCaretakerSuite", "place": "BC"}, "result": {"rate": 4174, "unit": "suite"}}
+{"request": {"date": "2024-09-03", "kind": "residentCaretakerSuite", "place": "BC"}, "result": {"rate": 4174, "unit": "suite"}}
+{"request": {"date": "2024-10-01", "kind": "residentCaretakerSuite", "place": "BC"}, "result": {"rate": 4174, "unit": "suite"}}
+{"request": {"date": "2024-12-31", "kind": "residentCaretakerSuite", "place": "BC"}, "result": {"rate": 4174, "unit": "suite"}}
+{"request": {"date": "2025-04-01", "kind": "residentCaretakerSuite", "place": "BC"}, "result": {"rate": 4174, "unit": "suite"}}
+{"request": {"date": "2025-05-01", "kind": "residentCaretakerSuite", "place": "BC"}, "result": {"rate": 4174, "unit": "suite"}}
+{"request": {"date": "2025-06-01", "kind": "residentCaretakerSuite", "place": "BC"}, "result": {"rate": 4284, "unit": "suite"}}
+{"request": {"date": "2025-08-31", "kind": "residentCaretakerSuite", "place": "BC"}, "result": {"rate": 4284, "unit": "suite"}}
+{"request": {"date": "2025-09-01", "kind": "residentCaretakerSuite", "place": "BC"}, "result": {"rate": 4284, "unit": "suite"}}
+{"request": {"date": "2025-10-01", "kind": "residentCaretakerSuite", "place": "BC"}, "result": {"rate": 4284, "unit": "suite"}}
+{"request": {"date": "2026-03-31", "kind": "residentCaretakerSuite", "place": "BC"}, "result": {"rate": 4284, "unit": "suite"}}
+{"request": {"date": "2026-04-01", "kind": "residentCaretakerSuite", "place": "BC"}, "result": {"rate": 4284, "unit": "suite"}}
+{"request": {"date": "2026-05-01", "kind": "residentCaretakerSuite", "place": "BC"}, "result": {"rate": 4284, "unit": "suite"}}
+{"request": {"date": "2026-06-01", "kind": "residentCaretakerSuite", "place": "BC"}, "result": {"rate": 4375, "unit": "suite"}}
+{"request": {"date": "2026-08-31", "kind": "residentCaretakerSuite", "place": "BC"}, "result": {"rate": 4375, "unit": "suite"}}
+{"request": {"date": "2026-09-01", "kind": "residentCaretakerSuite", "place": "BC"}, "result": {"rate": 4375, "unit": "suite"}}
+{"request": {"date": "2026-10-01", "kind": "residentCaretakerSuite", "place": "BC"}, "result": {"rate": 4375, "unit": "suite"}}
+{"request": {"date": "2026-12-31", "kind": "residentCaretakerSuite", "place": "BC"}, "result": {"rate": 4375, "unit": "suite"}}
+{"request": {"date": "2027-03-31", "kind": "residentCaretakerSuite", "place": "BC"}, "result": {"rate": 4375, "unit": "suite"}}
+{"request": {"date": "2027-04-01", "kind": "residentCaretakerSuite", "place": "BC"}, "result": {"rate": 4375, "unit": "suite"}}
+{"request": {"date": "2027-05-31", "kind": "residentCaretakerSuite", "place": "BC"}, "result": {"rate": 4375, "unit": "suite"}}
+{"request": {"date": "2024-01-01", "kind": "residentCaretakerLarge", "place": "BC"}, "result": {"rate": 341485, "unit": "month"}}
+{"request": {"date": "2024-03-31", "kind": "residentCaretakerLarge", "place": "BC"}, "result": {"rate": 341485, "unit": "month"}}
+{"request": {"date": "2024-04-01", "kind": "residentCaretakerLarge", "place": "BC"}, "result": {"rate": 341485, "unit": "month"}}
+{"request": {"date": "2024-06-01", "kind": "residentCaretakerLarge", "place": "BC"}, "result": {"rate": 354863, "unit": "month"}}
+{"request": {"date": "2024-09-03", "kind": "residentCaretakerLarge", "place": "BC"}, "result": {"rate": 354863, "unit": "month"}}
+{"request": {"date": "2024-10-01", "kind": "residentCaretakerLarge", "place": "BC"}, "result": {"rate": 354863, "unit": "month"}}
+{"request": {"date": "2024-12-31", "kind": "residentCaretakerLarge", "place": "BC"}, "result": {"rate": 354863, "unit": "month"}}
+{"request": {"date": "2025-04-01", "kind": "residentCaretakerLarge", "place": "BC"}, "result": {"rate": 354863, "unit": "month"}}
+{"request": {"date": "2025-05-01", "kind": "residentCaretakerLarge", "place": "BC"}, "result": {"rate": 354863, "unit": "month"}}
+{"request": {"date": "2025-06-01", "kind": "residentCaretakerLarge", "place": "BC"}, "result": {"rate": 364251, "unit": "month"}}
+{"request": {"date": "2025-08-31", "kind": "residentCaretakerLarge", "place": "BC"}, "result": {"rate": 364251, "unit": "month"}}
+{"request": {"date": "2025-09-01", "kind": "residentCaretakerLarge", "place": "BC"}, "result": {"rate": 364251, "unit": "month"}}
+{"request": {"date": "2025-10-01", "kind": "residentCaretakerLarge", "place": "BC"}, "result": {"rate": 364251, "unit": "month"}}
+{"request": {"date": "2026-03-31", "kind": "residentCaretakerLarge", "place": "BC"}, "result": {"rate": 364251, "unit": "month"}}
+{"request": {"date": "2026-04-01", "kind": "residentCaretakerLarge", "place": "BC"}, "result": {"rate": 364251, "unit": "month"}}
+{"request": {"date": "2026-05-01", "kind": "residentCaretakerLarge", "place": "BC"}, "result": {"rate": 364251, "unit": "month"}}
+{"request": {"date": "2026-06-01", "kind": "residentCaretakerLarge", "place": "BC"}, "result": {"rate": 371996, "unit": "month"}}
+{"request": {"date": "2026-08-31", "kind": "residentCaretakerLarge", "place": "BC"}, "result": {"rate": 371996, "unit": "month"}}
+{"request": {"date": "2026-09-01", "kind": "residentCaretakerLarge", "place": "BC"}, "result": {"rate": 371996, "unit": "month"}}
+{"request": {"date": "2026-10-01", "kind": "residentCaretakerLarge", "place": "BC"}, "result": {"rate": 371996, "unit": "month"}}
+{"request": {"date": "2026-12-31", "kind": "residentCaretakerLarge", "place": "BC"}, "result": {"rate": 371996, "unit": "month"}}
+{"request": {"date": "2027-03-31", "kind": "residentCaretakerLarge", "place": "BC"}, "result": {"rate": 371996, "unit": "month"}}
+{"request": {"date": "2027-04-01", "kind": "residentCaretakerLarge", "place": "BC"}, "result": {"rate": 371996, "unit": "month"}}
+{"request": {"date": "2027-05-31", "kind": "residentCaretakerLarge", "place": "BC"}, "result": {"rate": 371996, "unit": "month"}}
+{"request": {"date": "2024-01-01", "kind": "residentCaretakerBase", "place": "BC"}, "result": {"rate": 100253, "unit": "month"}}
+{"request": {"date": "2024-03-31", "kind": "residentCaretakerBase", "place": "BC"}, "result": {"rate": 100253, "unit": "month"}}
+{"request": {"date": "2024-04-01", "kind": "residentCaretakerBase", "place": "BC"}, "result": {"rate": 100253, "unit": "month"}}
+{"request": {"date": "2024-06-01", "kind": "residentCaretakerBase", "place": "BC"}, "result": {"rate": 104180, "unit": "month"}}
+{"request": {"date": "2024-09-03", "kind": "residentCaretakerBase", "place": "BC"}, "result": {"rate": 104180, "unit": "month"}}
+{"request": {"date": "2024-10-01", "kind": "residentCaretakerBase", "place": "BC"}, "result": {"rate": 104180, "unit": "month"}}
+{"request": {"date": "2024-12-31", "kind": "residentCaretakerBase", "place": "BC"}, "result": {"rate": 104180, "unit": "month"}}
+{"request": {"date": "2025-04-01", "kind": "residentCaretakerBase", "place": "BC"}, "result": {"rate": 104180, "unit": "month"}}
+{"request": {"date": "2025-05-01", "kind": "residentCaretakerBase", "place": "BC"}, "result": {"rate": 104180, "unit": "month"}}
+{"request": {"date": "2025-06-01", "kind": "residentCaretakerBase", "place": "BC"}, "result": {"rate": 106936, "unit": "month"}}
+{"request": {"date": "2025-08-31", "kind": "residentCaretakerBase", "place": "BC"}, "result": {"rate": 106936, "unit": "month"}}
+{"request": {"date": "2025-09-01", "kind": "residentCaretakerBase", "place": "BC"}, "result": {"rate": 106936, "unit": "month"}}
+{"request": {"date": "2025-10-01", "kind": "residentCaretakerBase", "place": "BC"}, "result": {"rate": 106936, "unit": "month"}}
+{"request": {"date": "2026-03-31", "kind": "residentCaretakerBase", "place": "BC"}, "result": {"rate": 106936, "unit": "month"}}
+{"request": {"date": "2026-04-01", "kind": "residentCaretakerBase", "place": "BC"}, "result": {"rate": 106936, "unit": "month"}}
+{"request": {"date": "2026-05-01", "kind": "residentCaretakerBase", "place": "BC"}, "result": {"rate": 106936, "unit": "month"}}
+{"request": {"date": "2026-06-01", "kind": "residentCaretakerBase", "place": "BC"}, "result": {"rate": 109210, "unit": "month"}}
+{"request": {"date": "2026-08-31", "kind": "residentCaretakerBase", "place": "BC"}, "result": {"rate": 109210, "unit": "month"}}
+{"request": {"date": "2026-09-01", "kind": "residentCaretakerBase", "place": "BC"}, "result": {"rate": 109210, "unit": "month"}}
+{"request": {"date": "2026-10-01", "kind": "residentCaretakerBase", "place": "BC"}, "result": {"rate": 109210, "unit": "month"}}
+{"request": {"date": "2026-12-31", "kind": "residentCaretakerBase", "place": "BC"}, "result": {"rate": 109210, "unit": "month"}}
+{"request": {"date": "2027-03-31", "kind": "residentCaretakerBase", "place": "BC"}, "result": {"rate": 109210, "unit": "month"}}
+{"request": {"date": "2027-04-01", "kind": "residentCaretakerBase", "place": "BC"}, "result": {"rate": 109210, "unit": "month"}}
+{"request": {"date": "2027-05-31", "kind": "residentCaretakerBase", "place": "BC"}, "result": {"rate": 109210, "unit": "month"}}
+{"request": {"date": "2024-01-01", "kind": "raspberries", "place": "BC"}, "result": {"rate": 106500, "unit": "tonne"}}
+{"request": {"date": "2024-03-31", "kind": "raspberries", "place": "BC"}, "result": {"rate": 106500, "unit": "tonne"}}
+{"request": {"date": "2024-04-01", "kind": "raspberries", "place": "BC"}, "result": {"rate": 106500, "unit": "tonne"}}
+{"request": {"date": "2024-06-01", "kind": "raspberries", "place": "BC"}, "result": {"rate": 106500, "unit": "tonne"}}
+{"request": {"date": "2024-09-03", "kind": "raspberries", "place": "BC"}, "result": {"rate": 106500, "unit": "tonne"}}
+{"request": {"date": "2024-10-01", "kind": "raspberries", "place": "BC"}, "result": {"rate": 106500, "unit": "tonne"}}
+{"request": {"date": "2024-12-31", "kind": "raspberries", "place": "BC"}, "result": {"rate": 110700, "unit": "tonne"}}
+{"request": {"date": "2025-04-01", "kind": "raspberries", "place": "BC"}, "result": {"rate": 110700, "unit": "tonne"}}
+{"request": {"date": "2025-05-01", "kind": "raspberries", "place": "BC"}, "result": {"rate": 110700, "unit": "tonne"}}
+{"request": {"date": "2025-06-01", "kind": "raspberries", "place": "BC"}, "result": {"rate": 110700, "unit": "tonne"}}
+{"request": {"date": "2025-08-31", "kind": "raspberries", "place": "BC"}, "result": {"rate": 110700, "unit": "tonne"}}
+{"request": {"date": "2025-09-01", "kind": "raspberries", "place": "BC"}, "result": {"rate": 110700, "unit": "tonne"}}
+{"request": {"date": "2025-10-01", "kind": "raspberries", "place": "BC"}, "result": {"rate": 110700, "unit": "tonne"}}
+{"request": {"date": "2026-03-31", "kind": "raspberries", "place": "BC"}, "result": {"rate": 113600, "unit": "tonne"}}
+{"request": {"date": "2026-04-01", "kind": "raspberries", "place": "BC"}, "result": {"rate": 113600, "unit": "tonne"}}
+{"request": {"date": "2026-05-01", "kind": "raspberries", "place": "BC"}, "result": {"rate": 113600, "unit": "tonne"}}
+{"request": {"date": "2026-06-01", "kind": "raspberries", "place": "BC"}, "result": {"rate": 113600, "unit": "tonne"}}
+{"request": {"date": "2026-08-31", "kind": "raspberries", "place": "BC"}, "result": {"rate": 113600, "unit": "tonne"}}
+{"request": {"date": "2026-09-01", "kind": "raspberries", "place": "BC"}, "result": {"rate": 113600, "unit": "tonne"}}
+{"request": {"date": "2026-10-01", "kind": "raspberries", "place": "BC"}, "result": {"rate": 113600, "unit": "tonne"}}
+{"request": {"date": "2024-01-01", "kind": "prunePlums", "place": "BC"}, "result": {"rate": 2606, "unit": "halfBin"}}
+{"request": {"date": "2024-03-31", "kind": "prunePlums", "place": "BC"}, "result": {"rate": 2606, "unit": "halfBin"}}
+{"request": {"date": "2024-04-01", "kind": "prunePlums", "place": "BC"}, "result": {"rate": 2606, "unit": "halfBin"}}
+{"request": {"date": "2024-06-01", "kind": "prunePlums", "place": "BC"}, "result": {"rate": 2606, "unit": "halfBin"}}
+{"request": {"date": "2024-09-03", "kind": "prunePlums", "place": "BC"}, "result": {"rate": 2606, "unit": "halfBin"}}
+{"request": {"date": "2024-10-01", "kind": "prunePlums", "place": "BC"}, "result": {"rate": 2606, "unit": "halfBin"}}
+{"request": {"date": "2024-12-31", "kind": "prunePlums", "place": "BC"}, "result": {"rate": 2708, "unit": "halfBin"}}
+{"request": {"date": "2025-04-01", "kind": "prunePlums", "place": "BC"}, "result": {"rate": 2708, "unit": "halfBin"}}
+{"request": {"date": "2025-05-01", "kind": "prunePlums", "place": "BC"}, "result": {"rate": 2708, "unit": "halfBin"}}
+{"request": {"date": "2025-06-01", "kind": "prunePlums", "place": "BC"}, "result": {"rate": 2708, "unit": "halfBin"}}
+{"request": {"date": "2025-08-31", "kind": "prunePlums", "place": "BC"}, "result": {"rate": 2708, "unit": "halfBin"}}
+{"request": {"date": "2025-09-01", "kind": "prunePlums", "place": "BC"}, "result": {"rate": 2708, "unit": "halfBin"}}
+{"request": {"date": "2025-10-01", "kind": "prunePlums", "place": "BC"}, "result": {"rate": 2708, "unit": "halfBin"}}
+{"request": {"date": "2026-03-31", "kind": "prunePlums", "place": "BC"}, "result": {"rate": 2780, "unit": "halfBin"}}
+{"request": {"date": "2026-04-01", "kind": "prunePlums", "place": "BC"}, "result": {"rate": 2780, "unit": "halfBin"}}
+{"request": {"date": "2026-05-01", "kind": "prunePlums", "place": "BC"}, "result": {"rate": 2780, "unit": "halfBin"}}
+{"request": {"date": "2026-06-01", "kind": "prunePlums", "place": "BC"}, "result": {"rate": 2780, "unit": "halfBin"}}
+{"request": {"date": "2026-08-31", "kind": "prunePlums", "place": "BC"}, "result": {"rate": 2780, "unit": "halfBin"}}
+{"request": {"date": "2026-09-01", "kind": "prunePlums", "place": "BC"}, "result": {"rate": 2780, "unit": "halfBin"}}
+{"request": {"date": "2026-10-01", "kind": "prunePlums", "place": "BC"}, "result": {"rate": 2780, "unit": "halfBin"}}
+{"request": {"date": "2024-01-01", "kind": "peas", "place": "BC"}, "result": {"rate": 87300, "unit": "tonne"}}
+{"request": {"date": "2024-03-31", "kind": "peas", "place": "BC"}, "result": {"rate": 87300, "unit": "tonne"}}
+{"request": {"date": "2024-04-01", "kind": "peas", "place": "BC"}, "result": {"rate": 87300, "unit": "tonne"}}
+{"request": {"date": "2024-06-01", "kind": "peas", "place": "BC"}, "result": {"rate": 87300, "unit": "tonne"}}
+{"request": {"date": "2024-09-03", "kind": "peas", "place": "BC"}, "result": {"rate": 87300, "unit": "tonne"}}
+{"request": {"date": "2024-10-01", "kind": "peas", "place": "BC"}, "result": {"rate": 87300, "unit": "tonne"}}
+{"request": {"date": "2024-12-31", "kind": "peas", "place": "BC"}, "result": {"rate": 90700, "unit": "tonne"}}
+{"request": {"date": "2025-04-01", "kind": "peas", "place": "BC"}, "result": {"rate": 90700, "unit": "tonne"}}
+{"request": {"date": "2025-05-01", "kind": "peas", "place": "BC"}, "result": {"rate": 90700, "unit": "tonne"}}
+{"request": {"date": "2025-06-01", "kind": "peas", "place": "BC"}, "result": {"rate": 90700, "unit": "tonne"}}
+{"request": {"date": "2025-08-31", "kind": "peas", "place": "BC"}, "result": {"rate": 90700, "unit": "tonne"}}
+{"request": {"date": "2025-09-01", "kind": "peas", "place": "BC"}, "result": {"rate": 90700, "unit": "tonne"}}
+{"request": {"date": "2025-10-01", "kind": "peas", "place": "BC"}, "result": {"rate": 90700, "unit": "tonne"}}
+{"request": {"date": "2026-03-31", "kind": "peas", "place": "BC"}, "result": {"rate": 93100, "unit": "tonne"}}
+{"request": {"date": "2026-04-01", "kind": "peas", "place": "BC"}, "result": {"rate": 93100, "unit": "tonne"}}
+{"request": {"date": "2026-05-01", "kind": "peas", "place": "BC"}, "result": {"rate": 93100, "unit": "tonne"}}
+{"request": {"date": "2026-06-01", "kind": "peas", "place": "BC"}, "result": {"rate": 93100, "unit": "tonne"}}
+{"request": {"date": "2026-08-31", "kind": "peas", "place": "BC"}, "result": {"rate": 93100, "unit": "tonne"}}
+{"request": {"date": "2026-09-01", "kind": "peas", "place": "BC"}, "result": {"rate": 93100, "unit": "tonne"}}
+{"request": {"date": "2026-10-01", "kind": "peas", "place": "BC"}, "result": {"rate": 93100, "unit": "tonne"}}
+{"request": {"date": "2024-01-01", "kind": "pears", "place": "BC"}, "result": {"rate": 2606, "unit": "bin"}}
+{"request": {"date": "2024-03-31", "kind": "pears", "place": "BC"}, "result": {"rate": 2606, "unit": "bin"}}
+{"request": {"date": "2024-04-01", "kind": "pears", "place": "BC"}, "result": {"rate": 2606, "unit": "bin"}}
+{"request": {"date": "2024-06-01", "kind": "pears", "place": "BC"}, "result": {"rate": 2606, "unit": "bin"}}
+{"request": {"date": "2024-09-03", "kind": "pears", "place": "BC"}, "result": {"rate": 2606, "unit": "bin"}}
+{"request": {"date": "2024-10-01", "kind": "pears", "place": "BC"}, "result": {"rate": 2606, "unit": "bin"}}
+{"request": {"date": "2024-12-31", "kind": "pears", "place": "BC"}, "result": {"rate": 2708, "unit": "bin"}}
+{"request": {"date": "2025-04-01", "kind": "pears", "place": "BC"}, "result": {"rate": 2708, "unit": "bin"}}
+{"request": {"date": "2025-05-01", "kind": "pears", "place": "BC"}, "result": {"rate": 2708, "unit": "bin"}}
+{"request": {"date": "2025-06-01", "kind": "pears", "place": "BC"}, "result": {"rate": 2708, "unit": "bin"}}
+{"request": {"date": "2025-08-31", "kind": "pears", "place": "BC"}, "result": {"rate": 2708, "unit": "bin"}}
+{"request": {"date": "2025-09-01", "kind": "pears", "place": "BC"}, "result": {"rate": 2708, "unit": "bin"}}
+{"request": {"date": "2025-10-01", "kind": "pears", "place": "BC"}, "result": {"rate": 2708, "unit": "bin"}}
+{"request": {"date": "2026-03-31", "kind": "pears", "place": "BC"}, "result": {"rate": 2780, "unit": "bin"}}
+{"request": {"date": "2026-04-01", "kind": "pears", "place": "BC"}, "result": {"rate": 2780, "unit": "bin"}}
+{"request": {"date": "2026-05-01", "kind": "pears", "place": "BC"}, "result": {"rate": 2780, "unit": "bin"}}
+{"request": {"date": "2026-06-01", "kind": "pears", "place": "BC"}, "result": {"rate": 2780, "unit": "bin"}}
+{"request": {"date": "2026-08-31", "kind": "pears", "place": "BC"}, "result": {"rate": 2780, "unit": "bin"}}
+{"request": {"date": "2026-09-01", "kind": "pears", "place": "BC"}, "result": {"rate": 2780, "unit": "bin"}}
+{"request": {"date": "2026-10-01", "kind": "pears", "place": "BC"}, "result": {"rate": 2780, "unit": "bin"}}
+{"request": {"date": "2024-01-01", "kind": "peaches", "place": "BC"}, "result": {"rate": 2460, "unit": "halfBin"}}
+{"request": {"date": "2024-03-31", "kind": "peaches", "place": "BC"}, "result": {"rate": 2460, "unit": "halfBin"}}
+{"request": {"date": "2024-04-01", "kind": "peaches", "place": "BC"}, "result": {"rate": 2460, "unit": "halfBin"}}
+{"request": {"date": "2024-06-01", "kind": "peaches", "place": "BC"}, "result": {"rate": 2460, "unit": "halfBin"}}
+{"request": {"date": "2024-09-03", "kind": "peaches", "place": "BC"}, "result": {"rate": 2460, "unit": "halfBin"}}
+{"request": {"date": "2024-10-01", "kind": "peaches", "place": "BC"}, "result": {"rate": 2460, "unit": "halfBin"}}
+{"request": {"date": "2024-12-31", "kind": "peaches", "place": "BC"}, "result": {"rate": 2556, "unit": "halfBin"}}
+{"request": {"date": "2025-04-01", "kind": "peaches", "place": "BC"}, "result": {"rate": 2556, "unit": "halfBin"}}
+{"request": {"date": "2025-05-01", "kind": "peaches", "place": "BC"}, "result": {"rate": 2556, "unit": "halfBin"}}
+{"request": {"date": "2025-06-01", "kind": "peaches", "place": "BC"}, "result": {"rate": 2556, "unit": "halfBin"}}
+{"request": {"date": "2025-08-31", "kind": "peaches", "place": "BC"}, "result": {"rate": 2556, "unit": "halfBin"}}
+{"request": {"date": "2025-09-01", "kind": "peaches", "place": "BC"}, "result": {"rate": 2556, "unit": "halfBin"}}
+{"request": {"date": "2025-10-01", "kind": "peaches", "place": "BC"}, "result": {"rate": 2556, "unit": "halfBin"}}
+{"request": {"date": "2026-03-31", "kind": "peaches", "place": "BC"}, "result": {"rate": 2624, "unit": "halfBin"}}
+{"request": {"date": "2026-04-01", "kind": "peaches", "place": "BC"}, "result": {"rate": 2624, "unit": "halfBin"}}
+{"request": {"date": "2026-05-01", "kind": "peaches", "place": "BC"}, "result": {"rate": 2624, "unit": "halfBin"}}
+{"request": {"date": "2026-06-01", "kind": "peaches", "place": "BC"}, "result": {"rate": 2624, "unit": "halfBin"}}
+{"request": {"date": "2026-08-31", "kind": "peaches", "place": "BC"}, "result": {"rate": 2624, "unit": "halfBin"}}
+{"request": {"date": "2026-09-01", "kind": "peaches", "place": "BC"}, "result": {"rate": 2624, "unit": "halfBin"}}
+{"request": {"date": "2026-10-01", "kind": "peaches", "place": "BC"}, "result": {"rate": 2624, "unit": "halfBin"}}
+{"request": {"date": "2024-01-01", "kind": "mushrooms", "place": "BC"}, "result": {"rate": 70300, "unit": "tonne"}}
+{"request": {"date": "2024-03-31", "kind": "mushrooms", "place": "BC"}, "result": {"rate": 70300, "unit": "tonne"}}
+{"request": {"date": "2024-04-01", "kind": "mushrooms", "place": "BC"}, "result": {"rate": 70300, "unit": "tonne"}}
+{"request": {"date": "2024-06-01", "kind": "mushrooms", "place": "BC"}, "result": {"rate": 70300, "unit": "tonne"}}
+{"request": {"date": "2024-09-03", "kind": "mushrooms", "place": "BC"}, "result": {"rate": 70300, "unit": "tonne"}}
+{"request": {"date": "2024-10-01", "kind": "mushrooms", "place": "BC"}, "result": {"rate": 70300, "unit": "tonne"}}
+{"request": {"date": "2024-12-31", "kind": "mushrooms", "place": "BC"}, "result": {"rate": 73100, "unit": "tonne"}}
+{"request": {"date": "2025-04-01", "kind": "mushrooms", "place": "BC"}, "result": {"rate": 73100, "unit": "tonne"}}
+{"request": {"date": "2025-05-01", "kind": "mushrooms", "place": "BC"}, "result": {"rate": 73100, "unit": "tonne"}}
+{"request": {"date": "2025-06-01", "kind": "mushrooms", "place": "BC"}, "result": {"rate": 73100, "unit": "tonne"}}
+{"request": {"date": "2025-08-31", "kind": "mushrooms", "place": "BC"}, "result": {"rate": 73100, "unit": "tonne"}}
+{"request": {"date": "2025-09-01", "kind": "mushrooms", "place": "BC"}, "result": {"rate": 73100, "unit": "tonne"}}
+{"request": {"date": "2025-10-01", "kind": "mushrooms", "place": "BC"}, "result": {"rate": 73100, "unit": "tonne"}}
+{"request": {"date": "2026-03-31", "kind": "mushrooms", "place": "BC"}, "result": {"rate": 75000, "unit": "tonne"}}
+{"request": {"date": "2026-04-01", "kind": "mushrooms", "place": "BC"}, "result": {"rate": 75000, "unit": "tonne"}}
+{"request": {"date": "2026-05-01", "kind": "mushrooms", "place": "BC"}, "result": {"rate": 75000, "unit": "tonne"}}
+{"request": {"date": "2026-06-01", "kind": "mushrooms", "place": "BC"}, "result": {"rate": 75000, "unit": "tonne"}}
+{"request": {"date": "2026-08-31", "kind": "mushrooms", "place": "BC"}, "result": {"rate": 75000, "unit": "tonne"}}
+{"request": {"date": "2026-09-01", "kind": "mushrooms", "place": "BC"}, "result": {"rate": 75000, "unit": "tonne"}}
+{"request": {"date": "2026-10-01", "kind": "mushrooms", "place": "BC"}, "result": {"rate": 75000, "unit": "tonne"}}
+{"request": {"date": "2024-01-01", "kind": "liveInHomeSupport", "place": "BC"}, "result": {"rate": 12473, "unit": "day"}}
+{"request": {"date": "2024-03-31", "kind": "liveInHomeSupport", "place": "BC"}, "result": {"rate": 12473, "unit": "day"}}
+{"request": {"date": "2024-04-01", "kind": "liveInHomeSupport", "place": "BC"}, "result": {"rate": 12473, "unit": "day"}}
+{"request": {"date": "2024-06-01", "kind": "liveInHomeSupport", "place": "BC"}, "result": {"rate": 12962, "unit": "day"}}
+{"request": {"date": "2024-09-03", "kind": "liveInHomeSupport", "place": "BC"}, "result": {"rate": 12962, "unit": "day"}}
+{"request": {"date": "2024-10-01", "kind": "liveInHomeSupport", "place": "BC"}, "result": {"rate": 12962, "unit": "day"}}
+{"request": {"date": "2024-12-31", "kind": "liveInHomeSupport", "place": "BC"}, "result": {"rate": 12962, "unit": "day"}}
+{"request": {"date": "2025-04-01", "kind": "liveInHomeSupport", "place": "BC"}, "result": {"rate": 12962, "unit": "day"}}
+{"request": {"date": "2025-05-01", "kind": "liveInHomeSupport", "place": "BC"}, "result": {"rate": 12962, "unit": "day"}}
+{"request": {"date": "2025-06-01", "kind": "liveInHomeSupport", "place": "BC"}, "result": {"rate": 13305, "unit": "day"}}
+{"request": {"date": "2025-08-31", "kind": "liveInHomeSupport", "place": "BC"}, "result": {"rate": 13305, "unit": "day"}}
+{"request": {"date": "2025-09-01", "kind": "liveInHomeSupport", "place": "BC"}, "result": {"rate": 13305, "unit": "day"}}
+{"request": {"date": "2025-10-01", "kind": "liveInHomeSupport", "place": "BC"}, "result": {"rate": 13305, "unit": "day"}}
+{"request": {"date": "2026-03-31", "kind": "liveInHomeSupport", "place": "BC"}, "result": {"rate": 13305, "unit": "day"}}
+{"request": {"date": "2026-04-01", "kind": "liveInHomeSupport", "place": "BC"}, "result": {"rate": 13305, "unit": "day"}}
+{"request": {"date": "2026-05-01", "kind": "liveInHomeSupport", "place": "BC"}, "result": {"rate": 13305, "unit": "day"}}
+{"request": {"date": "2026-06-01", "kind": "liveInHomeSupport", "place": "BC"}, "result": {"rate": 13588, "unit": "day"}}
+{"request": {"date": "2026-08-31", "kind": "liveInHomeSupport", "place": "BC"}, "result": {"rate": 13588, "unit": "day"}}
+{"request": {"date": "2026-09-01", "kind": "liveInHomeSupport", "place": "BC"}, "result": {"rate": 13588, "unit": "day"}}
+{"request": {"date": "2026-10-01", "kind": "liveInHomeSupport", "place": "BC"}, "result": {"rate": 13588, "unit": "day"}}
+{"request": {"date": "2026-12-31", "kind": "liveInHomeSupport", "place": "BC"}, "result": {"rate": 13588, "unit": "day"}}
+{"request": {"date": "2027-03-31", "kind": "liveInHomeSupport", "place": "BC"}, "result": {"rate": 13588, "unit": "day"}}
+{"request": {"date": "2027-04-01", "kind": "liveInHomeSupport", "place": "BC"}, "result": {"rate": 13588, "unit": "day"}}
+{"request": {"date": "2027-05-31", "kind": "liveInHomeSupport", "place": "BC"}, "result": {"rate": 13588, "unit": "day"}}
+{"request": {"date": "2024-01-01", "kind": "liveInCampLeader", "place": "BC"}, "result": {"rate": 13369, "unit": "day"}}
+{"request": {"date": "2024-03-31", "kind": "liveInCampLeader", "place": "BC"}, "result": {"rate": 13369, "unit": "day"}}
+{"request": {"date": "2024-04-01", "kind": "liveInCampLeader", "place": "BC"}, "result": {"rate": 13369, "unit": "day"}}
+{"request": {"date": "2024-06-01", "kind": "liveInCampLeader", "place": "BC"}, "result": {"rate": 13893, "unit": "day"}}
+{"request": {"date": "2024-09-03", "kind": "liveInCampLeader", "place": "BC"}, "result": {"rate": 13893, "unit": "day"}}
+{"request": {"date": "2024-10-01", "kind": "liveInCampLeader", "place": "BC"}, "result": {"rate": 13893, "unit": "day"}}
+{"request": {"date": "2024-12-31", "kind": "liveInCampLeader", "place": "BC"}, "result": {"rate": 13893, "unit": "day"}}
+{"request": {"date": "2025-04-01", "kind": "liveInCampLeader", "place": "BC"}, "result": {"rate": 13893, "unit": "day"}}
+{"request": {"date": "2025-05-01", "kind": "liveInCampLeader", "place": "BC"}, "result": {"rate": 13893, "unit": "day"}}
+{"request": {"date": "2025-06-01", "kind": "liveInCampLeader", "place": "BC"}, "result": {"rate": 14261, "unit": "day"}}
+{"request": {"date": "2025-08-31", "kind": "liveInCampLeader", "place": "BC"}, "result": {"rate": 14261, "unit": "day"}}
+{"request": {"date": "2025-09-01", "kind": "liveInCampLeader", "place": "BC"}, "result": {"rate": 14261, "unit": "day"}}
+{"request": {"date": "2025-10-01", "kind": "liveInCampLeader", "place": "BC"}, "result": {"rate": 14261, "unit": "day"}}
+{"request": {"date": "2026-03-31", "kind": "liveInCampLeader", "place": "BC"}, "result": {"rate": 14261, "unit": "day"}}
+{"request": {"date": "2026-04-01", "kind": "liveInCampLeader", "place": "BC"}, "result": {"rate": 14261, "unit": "day"}}
+{"request": {"date": "2026-05-01", "kind": "liveInCampLeader", "place": "BC"}, "result": {"rate": 14261, "unit": "day"}}
+{"request": {"date": "2026-06-01", "kind": "liveInCampLeader", "place": "BC"}, "result": {"rate": 14564, "unit": "day"}}
+{"request": {"date": "2026-08-31", "kind": "liveInCampLeader", "place": "BC"}, "result": {"rate": 14564, "unit": "day"}}
+{"request": {"date": "2026-09-01", "kind": "liveInCampLeader", "place": "BC"}, "result": {"rate": 14564, "unit": "day"}}
+{"request": {"date": "2026-10-01", "kind": "liveInCampLeader", "place": "BC"}, "result": {"rate": 14564, "unit": "day"}}
+{"request": {"date": "2026-12-31", "kind": "liveInCampLeader", "place": "BC"}, "result": {"rate": 14564, "unit": "day"}}
+{"request": {"date": "2027-03-31", "kind": "liveInCampLeader", "place": "BC"}, "result": {"rate": 14564, "unit": "day"}}
+{"request": {"date": "2027-04-01", "kind": "liveInCampLeader", "place": "BC"}, "result": {"rate": 14564, "unit": "day"}}
+{"request": {"date": "2027-05-31", "kind": "liveInCampLeader", "place": "BC"}, "result": {"rate": 14564, "unit": "day"}}
+{"request": {"date": "2024-01-01", "kind": "grapes", "place": "BC"}, "result": {"rate": 2460, "unit": "halfBin"}}
+{"request": {"date": "2024-03-31", "kind": "grapes", "place": "BC"}, "result": {"rate": 2460, "unit": "halfBin"}}
+{"request": {"date": "2024-04-01", "kind": "grapes", "place": "BC"}, "result": {"rate": 2460, "unit": "halfBin"}}
+{"request": {"date": "2024-06-01", "kind": "grapes", "place": "BC"}, "result": {"rate": 2460, "unit": "halfBin"}}
+{"request": {"date": "2024-09-03", "kind": "grapes", "place": "BC"}, "result": {"rate": 2460, "unit": "halfBin"}}
+{"request": {"date": "2024-10-01", "kind": "grapes", "place": "BC"}, "result": {"rate": 2460, "unit": "halfBin"}}
+{"request": {"date": "2024-12-31", "kind": "grapes", "place": "BC"}, "result": {"rate": 2556, "unit": "halfBin"}}
+{"request": {"date": "2025-04-01", "kind": "grapes", "place": "BC"}, "result": {"rate": 2556, "unit": "halfBin"}}
+{"request": {"date": "2025-05-01", "kind": "grapes", "place": "BC"}, "result": {"rate": 2556, "unit": "halfBin"}}
+{"request": {"date": "2025-06-01", "kind": "grapes", "place": "BC"}, "result": {"rate": 2556, "unit": "halfBin"}}
+{"request": {"date": "2025-08-31", "kind": "grapes", "place": "BC"}, "result": {"rate": 2556, "unit": "halfBin"}}
+{"request": {"date": "2025-09-01", "kind": "grapes", "place": "BC"}, "result": {"rate": 2556, "unit": "halfBin"}}
+{"request": {"date": "2025-10-01", "kind": "grapes", "place": "BC"}, "result": {"rate": 2556, "unit": "halfBin"}}
+{"request": {"date": "2026-03-31", "kind": "grapes", "place": "BC"}, "result": {"rate": 2624, "unit": "halfBin"}}
+{"request": {"date": "2026-04-01", "kind": "grapes", "place": "BC"}, "result": {"rate": 2624, "unit": "halfBin"}}
+{"request": {"date": "2026-05-01", "kind": "grapes", "place": "BC"}, "result": {"rate": 2624, "unit": "halfBin"}}
+{"request": {"date": "2026-06-01", "kind": "grapes", "place": "BC"}, "result": {"rate": 2624, "unit": "halfBin"}}
+{"request": {"date": "2026-08-31", "kind": "grapes", "place": "BC"}, "result": {"rate": 2624, "unit": "halfBin"}}
+{"request": {"date": "2026-09-01", "kind": "grapes", "place": "BC"}, "result": {"rate": 2624, "unit": "halfBin"}}
+{"request": {"date": "2026-10-01", "kind": "grapes", "place": "BC"}, "result": {"rate": 2624, "unit": "halfBin"}}
+{"request": {"date": "2024-09-03", "kind": "delivery", "place": "BC"}, "result": {"rate": 2088, "unit": "hour"}}
+{"request": {"date": "2024-10-01", "kind": "delivery", "place": "BC"}, "result": {"rate": 2088, "unit": "hour"}}
+{"request": {"date": "2024-12-31", "kind": "delivery", "place": "BC"}, "result": {"rate": 2088, "unit": "hour"}}
+{"request": {"date": "2025-04-01", "kind": "delivery", "place": "BC"}, "result": {"rate": 2088, "unit": "hour"}}
+{"request": {"date": "2025-05-01", "kind": "delivery", "place": "BC"}, "result": {"rate": 2088, "unit": "hour"}}
+{"request": {"date": "2025-06-01", "kind": "delivery", "place": "BC"}, "result": {"rate": 2143, "unit": "hour"}}
+{"request": {"date": "2025-08-31", "kind": "delivery", "place": "BC"}, "result": {"rate": 2143, "unit": "hour"}}
+{"request": {"date": "2025-09-01", "kind": "delivery", "place": "BC"}, "result": {"rate": 2143, "unit": "hour"}}
+{"request": {"date": "2025-10-01", "kind": "delivery", "place": "BC"}, "result": {"rate": 2143, "unit": "hour"}}
+{"request": {"date": "2026-03-31", "kind": "delivery", "place": "BC"}, "result": {"rate": 2143, "unit": "hour"}}
+{"request": {"date": "2026-04-01", "kind": "delivery", "place": "BC"}, "result": {"rate": 2143, "unit": "hour"}}
+{"request": {"date": "2026-05-01", "kind": "delivery", "place": "BC"}, "result": {"rate": 2143, "unit": "hour"}}
+{"request": {"date": "2026-06-01", "kind": "delivery", "place": "BC"}, "result": {"rate": 2189, "unit": "hour"}}
+{"request": {"date": "2026-08-31", "kind": "delivery", "place": "BC"}, "result": {"rate": 2189, "unit": "hour"}}
+{"request": {"date": "2026-09-01", "kind": "delivery", "place": "BC"}, "result": {"rate": 2189, "unit": "hour"}}
+{"request": {"date": "2026-10-01", "kind": "delivery", "place": "BC"}, "result": {"rate": 2189, "unit": "hour"}}
+{"request": {"date": "2026-12-31", "kind": "delivery", "place": "BC"}, "result": {"rate": 2189, "unit": "hour"}}
+{"request": {"date": "2027-03-31", "kind": "delivery", "place": "BC"}, "result": {"rate": 2189, "unit": "hour"}}
+{"request": {"date": "2027-04-01", "kind": "delivery", "place": "BC"}, "result": {"rate": 2189, "unit": "hour"}}
+{"request": {"date": "2027-05-31", "kind": "delivery", "place": "BC"}, "result": {"rate": 2189, "unit": "hour"}}
+{"request": {"date": "2024-01-01", "kind": "daffodils", "place": "BC"}, "result": {"rate": 18600, "unit": "thousandBunches"}}
+{"request": {"date": "2024-03-31", "kind": "daffodils", "place": "BC"}, "result": {"rate": 18600, "unit": "thousandBunches"}}
+{"request": {"date": "2024-04-01", "kind": "daffodils", "place": "BC"}, "result": {"rate": 18600, "unit": "thousandBunches"}}
+{"request": {"date": "2024-06-01", "kind": "daffodils", "place": "BC"}, "result": {"rate": 18600, "unit": "thousandBunches"}}
+{"request": {"date": "2024-09-03", "kind": "daffodils", "place": "BC"}, "result": {"rate": 18600, "unit": "thousandBunches"}}
+{"request": {"date": "2024-10-01", "kind": "daffodils", "place": "BC"}, "result": {"rate": 18600, "unit": "thousandBunches"}}
+{"request": {"date": "2024-12-31", "kind": "daffodils", "place": "BC"}, "result": {"rate": 19300, "unit": "thousandBunches"}}
+{"request": {"date": "2025-04-01", "kind": "daffodils", "place": "BC"}, "result": {"rate": 19300, "unit": "thousandBunches"}}
+{"request": {"date": "2025-05-01", "kind": "daffodils", "place": "BC"}, "result": {"rate": 19300, "unit": "thousandBunches"}}
+{"request": {"date": "2025-06-01", "kind": "daffodils", "place": "BC"}, "result": {"rate": 19300, "unit": "thousandBunches"}}
+{"request": {"date": "2025-08-31", "kind": "daffodils", "place": "BC"}, "result": {"rate": 19300, "unit": "thousandBunches"}}
+{"request": {"date": "2025-09-01", "kind": "daffodils", "place": "BC"}, "result": {"rate": 19300, "unit": "thousandBunches"}}
+{"request": {"date": "2025-10-01", "kind": "daffodils", "place": "BC"}, "result": {"rate": 19300, "unit": "thousandBunches"}}
+{"request": {"date": "2026-03-31", "kind": "daffodils", "place": "BC"}, "result": {"rate": 19800, "unit": "thousandBunches"}}
+{"request": {"date": "2026-04-01", "kind": "daffodils", "place": "BC"}, "result": {"rate": 19800, "unit": "thousandBunches"}}
+{"request": {"date": "2026-05-01", "kind": "daffodils", "place": "BC"}, "result": {"rate": 19800, "unit": "thousandBunches"}}
+{"request": {"date": "2026-06-01", "kind": "daffodils", "place": "BC"}, "result": {"rate": 19800, "unit": "thousandBunches"}}
+{"request": {"date": "2026-08-31", "kind": "daffodils", "place": "BC"}, "result": {"rate": 19800, "unit": "thousandBunches"}}
+{"request": {"date": "2026-09-01", "kind": "daffodils", "place": "BC"}, "result": {"rate": 19800, "unit": "thousandBunches"}}
+{"request": {"date": "2026-10-01", "kind": "daffodils", "place": "BC"}, "result": {"rate": 19800, "unit": "thousandBunches"}}
+{"request": {"date": "2024-01-01", "kind": "cherries", "place": "BC"}, "result": {"rate": 67200, "unit": "tonne"}}
+{"request": {"date": "2024-03-31", "kind": "cherries", "place": "BC"}, "result": {"rate": 67200, "unit": "tonne"}}
+{"request": {"date": "2024-04-01", "kind": "cherries", "place": "BC"}, "result": {"rate": 67200, "unit": "tonne"}}
+{"request": {"date": "2024-06-01", "kind": "cherries", "place": "BC"}, "result": {"rate": 67200, "unit": "tonne"}}
+{"request": {"date": "2024-09-03", "kind": "cherries", "place": "BC"}, "result": {"rate": 67200, "unit": "tonne"}}
+{"request": {"date": "2024-10-01", "kind": "cherries", "place": "BC"}, "result": {"rate": 67200, "unit": "tonne"}}
+{"request": {"date": "2024-12-31", "kind": "cherries", "place": "BC"}, "result": {"rate": 69800, "unit": "tonne"}}
+{"request": {"date": "2025-04-01", "kind": "cherries", "place": "BC"}, "result": {"rate": 69800, "unit": "tonne"}}
+{"request": {"date": "2025-05-01", "kind": "cherries", "place": "BC"}, "result": {"rate": 69800, "unit": "tonne"}}
+{"request": {"date": "2025-06-01", "kind": "cherries", "place": "BC"}, "result": {"rate": 69800, "unit": "tonne"}}
+{"request": {"date": "2025-08-31", "kind": "cherries", "place": "BC"}, "result": {"rate": 69800, "unit": "tonne"}}
+{"request": {"date": "2025-09-01", "kind": "cherries", "place": "BC"}, "result": {"rate": 69800, "unit": "tonne"}}
+{"request": {"date": "2025-10-01", "kind": "cherries", "place": "BC"}, "result": {"rate": 69800, "unit": "tonne"}}
+{"request": {"date": "2026-03-31", "kind": "cherries", "place": "BC"}, "result": {"rate": 71600, "unit": "tonne"}}
+{"request": {"date": "2026-04-01", "kind": "cherries", "place": "BC"}, "result": {"rate": 71600, "unit": "tonne"}}
+{"request": {"date": "2026-05-01", "kind": "cherries", "place": "BC"}, "result": {"rate": 71600, "unit": "tonne"}}
+{"request": {"date": "2026-06-01", "kind": "cherries", "place": "BC"}, "result": {"rate": 71600, "unit": "tonne"}}
+{"request": {"date": "2026-08-31", "kind": "cherries", "place": "BC"}, "result": {"rate": 71600, "unit": "tonne"}}
+{"request": {"date": "2026-09-01", "kind": "cherries", "place": "BC"}, "result": {"rate": 71600, "unit": "tonne"}}
+{"request": {"date": "2026-10-01", "kind": "cherries", "place": "BC"}, "result": {"rate": 71600, "unit": "tonne"}}
+{"request": {"date": "2024-01-01", "kind": "brusselsSprouts", "place": "BC"}, "result": {"rate": 48700, "unit": "tonne"}}
+{"request": {"date": "2024-03-31", "kind": "brusselsSprouts", "place": "BC"}, "result": {"rate": 48700, "unit": "tonne"}}
+{"request": {"date": "2024-04-01", "kind": "brusselsSprouts", "place": "BC"}, "result": {"rate": 48700, "unit": "tonne"}}
+{"request": {"date": "2024-06-01", "kind": "brusselsSprouts", "place": "BC"}, "result": {"rate": 48700, "unit": "tonne"}}
+{"request": {"date": "2024-09-03", "kind": "brusselsSprouts", "place": "BC"}, "result": {"rate": 48700, "unit": "tonne"}}
+{"request": {"date": "2024-10-01", "kind": "brusselsSprouts", "place": "BC"}, "result": {"rate": 48700, "unit": "tonne"}}
+{"request": {"date": "2024-12-31", "kind": "brusselsSprouts", "place": "BC"}, "result": {"rate": 50600, "unit": "tonne"}}
+{"request": {"date": "2025-04-01", "kind": "brusselsSprouts", "place": "BC"}, "result": {"rate": 50600, "unit": "tonne"}}
+{"request": {"date": "2025-05-01", "kind": "brusselsSprouts", "place": "BC"}, "result": {"rate": 50600, "unit": "tonne"}}
+{"request": {"date": "2025-06-01", "kind": "brusselsSprouts", "place": "BC"}, "result": {"rate": 50600, "unit": "tonne"}}
+{"request": {"date": "2025-08-31", "kind": "brusselsSprouts", "place": "BC"}, "result": {"rate": 50600, "unit": "tonne"}}
+{"request": {"date": "2025-09-01", "kind": "brusselsSprouts", "place": "BC"}, "result": {"rate": 50600, "unit": "tonne"}}
+{"request": {"date": "2025-10-01", "kind": "brusselsSprouts", "place": "BC"}, "result": {"rate": 50600, "unit": "tonne"}}
+{"request": {"date": "2026-03-31", "kind": "brusselsSprouts", "place": "BC"}, "result": {"rate": 51900, "unit": "tonne"}}
+{"request": {"date": "2026-04-01", "kind": "brusselsSprouts", "place": "BC"}, "result": {"rate": 51900, "unit": "tonne"}}
+{"request": {"date": "2026-05-01", "kind": "brusselsSprouts", "place": "BC"}, "result": {"rate": 51900, "unit": "tonne"}}
+{"request": {"date": "2026-06-01", "kind": "brusselsSprouts", "place": "BC"}, "result": {"rate": 51900, "unit": "tonne"}}
+{"request": {"date": "2026-08-31", "kind": "brusselsSprouts", "place": "BC"}, "result": {"rate": 51900, "unit": "tonne"}}
+{"request": {"date": "2026-09-01", "kind": "brusselsSprouts", "place": "BC"}, "result": {"rate": 51900, "unit": "tonne"}}
+{"request": {"date": "2026-10-01", "kind": "brusselsSprouts", "place": "BC"}, "result": {"rate": 51900, "unit": "tonne"}}
+{"request": {"date": "2024-01-01", "kind": "blueberries", "place": "BC"}, "result": {"rate": 118400, "unit": "tonne"}}
+{"request": {"date": "2024-03-31", "kind": "blueberries", "place": "BC"}, "result": {"rate": 118400, "unit": "tonne"}}
+{"request": {"date": "2024-04-01", "kind": "blueberries", "place": "BC"}, "result": {"rate": 118400, "unit": "tonne"}}
+{"request": {"date": "2024-06-01", "kind": "blueberries", "place": "BC"}, "result": {"rate": 118400, "unit": "tonne"}}
+{"request": {"date": "2024-09-03", "kind": "blueberries", "place": "BC"}, "result": {"rate": 118400, "unit": "tonne"}}
+{"request": {"date": "2024-10-01", "kind": "blueberries", "place": "BC"}, "result": {"rate": 118400, "unit": "tonne"}}
+{"request": {"date": "2024-12-31", "kind": "blueberries", "place": "BC"}, "result": {"rate": 123000, "unit": "tonne"}}
+{"request": {"date": "2025-04-01", "kind": "blueberries", "place": "BC"}, "result": {"rate": 123000, "unit": "tonne"}}
+{"request": {"date": "2025-05-01", "kind": "blueberries", "place": "BC"}, "result": {"rate": 123000, "unit": "tonne"}}
+{"request": {"date": "2025-06-01", "kind": "blueberries", "place": "BC"}, "result": {"rate": 123000, "unit": "tonne"}}
+{"request": {"date": "2025-08-31", "kind": "blueberries", "place": "BC"}, "result": {"rate": 123000, "unit": "tonne"}}
+{"request": {"date": "2025-09-01", "kind": "blueberries", "place": "BC"}, "result": {"rate": 123000, "unit": "tonne"}}
+{"request": {"date": "2025-10-01", "kind": "blueberries", "place": "BC"}, "result": {"rate": 123000, "unit": "tonne"}}
+{"request": {"date": "2026-03-31", "kind": "blueberries", "place": "BC"}, "result": {"rate": 126300, "unit": "tonne"}}
+{"request": {"date": "2026-04-01", "kind": "blueberries", "place": "BC"}, "result": {"rate": 126300, "unit": "tonne"}}
+{"request": {"date": "2026-05-01", "kind": "blueberries", "place": "BC"}, "result": {"rate": 126300, "unit": "tonne"}}
+{"request": {"date": "2026-06-01", "kind": "blueberries", "place": "BC"}, "result": {"rate": 126300, "unit": "tonne"}}
+{"request": {"date": "2026-08-31", "kind": "blueberries", "place": "BC"}, "result": {"rate": 126300, "unit": "tonne"}}
+{"request": {"date": "2026-09-01", "kind": "blueberries", "place": "BC"}, "result": {"rate": 126300, "unit": "tonne"}}
+{"request": {"date": "2026-10-01", "kind": "blueberries", "place": "BC"}, "result": {"rate": 126300, "unit": "tonne"}}
+{"request": {"date": "2024-01-01", "kind": "beans", "place": "BC"}, "result": {"rate": 69900, "unit": "tonne"}}
+{"request": {"date": "2024-03-31", "kind": "beans", "place": "BC"}, "result": {"rate": 69900, "unit": "tonne"}}
+{"request": {"date": "2024-04-01", "kind": "beans", "place": "BC"}, "result": {"rate": 69900, "unit": "tonne"}}
+{"request": {"date": "2024-06-01", "kind": "beans", "place": "BC"}, "result": {"rate": 69900, "unit": "tonne"}}
+{"request": {"date": "2024-09-03", "kind": "beans", "place": "BC"}, "result": {"rate": 69900, "unit": "tonne"}}
+{"request": {"date": "2024-10-01", "kind": "beans", "place": "BC"}, "result": {"rate": 69900, "unit": "tonne"}}
+{"request": {"date": "2024-12-31", "kind": "beans", "place": "BC"}, "result": {"rate": 72600, "unit": "tonne"}}
+{"request": {"date": "2025-04-01", "kind": "beans", "place": "BC"}, "result": {"rate": 72600, "unit": "tonne"}}
+{"request": {"date": "2025-05-01", "kind": "beans", "place": "BC"}, "result": {"rate": 72600, "unit": "tonne"}}
+{"request": {"date": "2025-06-01", "kind": "beans", "place": "BC"}, "result": {"rate": 72600, "unit": "tonne"}}
+{"request": {"date": "2025-08-31", "kind": "beans", "place": "BC"}, "result": {"rate": 72600, "unit": "tonne"}}
+{"request": {"date": "2025-09-01", "kind": "beans", "place": "BC"}, "result": {"rate": 72600, "unit": "tonne"}}
+{"request": {"date": "2025-10-01", "kind": "beans", "place": "BC"}, "result": {"rate": 72600, "unit": "tonne"}}
+{"request": {"date": "2026-03-31", "kind": "beans", "place": "BC"}, "result": {"rate": 74500, "unit": "tonne"}}
+{"request": {"date": "2026-04-01", "kind": "beans", "place": "BC"}, "result": {"rate": 74500, "unit": "tonne"}}
+{"request": {"date": "2026-05-01", "kind": "beans", "place": "BC"}, "result": {"rate": 74500, "unit": "tonne"}}
+{"request": {"date": "2026-06-01", "kind": "beans", "place": "BC"}, "result": {"rate": 74500, "unit": "tonne"}}
+{"request": {"date": "2026-08-31", "kind": "beans", "place": "BC"}, "result": {"rate": 74500, "unit": "tonne"}}
+{"request": {"date": "2026-09-01", "kind": "beans", "place": "BC"}, "result": {"rate": 74500, "unit": "tonne"}}
+{"request": {"date": "2026-10-01", "kind": "beans", "place": "BC"}, "result": {"rate": 74500, "unit": "tonne"}}
+{"request": {"date": "2024-01-01", "kind": "apricots", "place": "BC"}, "result": {"rate": 2663, "unit": "halfBin"}}
+{"request": {"date": "2024-03-31", "kind": "apricots", "place": "BC"}, "result": {"rate": 2663, "unit": "halfBin"}}
+{"request": {"date": "2024-04-01", "kind": "apricots", "place": "BC"}, "result": {"rate": 2663, "unit": "halfBin"}}
+{"request": {"date": "2024-06-01", "kind": "apricots", "place": "BC"}, "result": {"rate": 2663, "unit": "halfBin"}}
+{"request": {"date": "2024-09-03", "kind": "apricots", "place": "BC"}, "result": {"rate": 2663, "unit": "halfBin"}}
+{"request": {"date": "2024-10-01", "kind": "apricots", "place": "BC"}, "result": {"rate": 2663, "unit": "halfBin"}}
+{"request": {"date": "2024-12-31", "kind": "apricots", "place": "BC"}, "result": {"rate": 2767, "unit": "halfBin"}}
+{"request": {"date": "2025-04-01", "kind": "apricots", "place": "BC"}, "result": {"rate": 2767, "unit": "halfBin"}}
+{"request": {"date": "2025-05-01", "kind": "apricots", "place": "BC"}, "result": {"rate": 2767, "unit": "halfBin"}}
+{"request": {"date": "2025-06-01", "kind": "apricots", "place": "BC"}, "result": {"rate": 2767, "unit": "halfBin"}}
+{"request": {"date": "2025-08-31", "kind": "apricots", "place": "BC"}, "result": {"rate": 2767, "unit": "halfBin"}}
+{"request": {"date": "2025-09-01", "kind": "apricots", "place": "BC"}, "result": {"rate": 2767, "unit": "halfBin"}}
+{"request": {"date": "2025-10-01", "kind": "apricots", "place": "BC"}, "result": {"rate": 2767, "unit": "halfBin"}}
+{"request": {"date": "2026-03-31", "kind": "apricots", "place": "BC"}, "result": {"rate": 2840, "unit": "halfBin"}}
+{"request": {"date": "2026-04-01", "kind": "apricots", "place": "BC"}, "result": {"rate": 2840, "unit": "halfBin"}}
+{"request": {"date": "2026-05-01", "kind": "apricots", "place": "BC"}, "result": {"rate": 2840, "unit": "halfBin"}}
+{"request": {"date": "2026-06-01", "kind": "apricots", "place": "BC"}, "result": {"rate": 2840, "unit": "halfBin"}}
+{"request": {"date": "2026-08-31", "kind": "apricots", "place": "BC"}, "result": {"rate": 2840, "unit": "halfBin"}}
+{"request": {"date": "2026-09-01", "kind": "apricots", "place": "BC"}, "result": {"rate": 2840, "unit": "halfBin"}}
+{"request": {"date": "2026-10-01", "kind": "apricots", "place": "BC"}, "result": {"rate": 2840, "unit": "halfBin"}}
+{"request": {"date": "2024-01-01", "kind": "apples", "place": "BC"}, "result": {"rate": 2314, "unit": "bin"}}
+{"request": {"date": "2024-03-31", "kind": "apples", "place": "BC"}, "result": {"rate": 2314, "unit": "bin"}}
+{"request": {"date": "2024-04-01", "kind": "apples", "place": "BC"}, "result": {"rate": 2314, "unit": "bin"}}
+{"request": {"date": "2024-06-01", "kind": "apples", "place": "BC"}, "result": {"rate": 2314, "unit": "bin"}}
+{"request": {"date": "2024-09-03", "kind": "apples", "place": "BC"}, "result": {"rate": 2314, "unit": "bin"}}
+{"request": {"date": "2024-10-01", "kind": "apples", "place": "BC"}, "result": {"rate": 2314, "unit": "bin"}}
+{"request": {"date": "2024-12-31", "kind": "apples", "place": "BC"}, "result": {"rate": 2405, "unit": "bin"}}
+{"request": {"date": "2025-04-01", "kind": "apples", "place": "BC"}, "result": {"rate": 2405, "unit": "bin"}}
+{"request": {"date": "2025-05-01", "kind": "apples", "place": "BC"}, "result": {"rate": 2405, "unit": "bin"}}
+{"request": {"date": "2025-06-01", "kind": "apples", "place": "BC"}, "result": {"rate": 2405, "unit": "bin"}}
+{"request": {"date": "2025-08-31", "kind": "apples", "place": "BC"}, "result": {"rate": 2405, "unit": "bin"}}
+{"request": {"date": "2025-09-01", "kind": "apples", "place": "BC"}, "result": {"rate": 2405, "unit": "bin"}}
+{"request": {"date": "2025-10-01", "kind": "apples", "place": "BC"}, "result": {"rate": 2405, "unit": "bin"}}
+{"request": {"date": "2026-03-31", "kind": "apples", "place": "BC"}, "result": {"rate": 2469, "unit": "bin"}}
+{"request": {"date": "2026-04-01", "kind": "apples", "place": "BC"}, "result": {"rate": 2469, "unit": "bin"}}
+{"request": {"date": "2026-05-01", "kind": "apples", "place": "BC"}, "result": {"rate": 2469, "unit": "bin"}}
+{"request": {"date": "2026-06-01", "kind": "apples", "place": "BC"}, "result": {"rate": 2469, "unit": "bin"}}
+{"request": {"date": "2026-08-31", "kind": "apples", "place": "BC"}, "result": {"rate": 2469, "unit": "bin"}}
+{"request": {"date": "2026-09-01", "kind": "apples", "place": "BC"}, "result": {"rate": 2469, "unit": "bin"}}
+{"request": {"date": "2026-10-01", "kind": "apples", "place": "BC"}, "result": {"rate": 2469, "unit": "bin"}}
+{"request": {"date": "2024-01-01", "kind": "summerCamp", "place": "NB"}, "result": {"rate": 64900, "unit": "week"}}
+{"request": {"date": "2024-03-31", "kind": "summerCamp", "place": "NB"}, "result": {"rate": 64900, "unit": "week"}}
+{"request": {"date": "2024-04-01", "kind": "summerCamp", "place": "NB"}, "result": {"rate": 67320, "unit": "week"}}
+{"request": {"date": "2024-06-01", "kind": "summerCamp", "place": "NB"}, "result": {"rate": 67320, "unit": "week"}}
+{"request": {"date": "2024-09-03", "kind": "summerCamp", "place": "NB"}, "result": {"rate": 67320, "unit": "week"}}
+{"request": {"date": "2024-10-01", "kind": "summerCamp", "place": "NB"}, "result": {"rate": 67320, "unit": "week"}}
+{"request": {"date": "2024-12-31", "kind": "summerCamp", "place": "NB"}, "result": {"rate": 67320, "unit": "week"}}
+{"request": {"date": "2025-04-01", "kind": "summerCamp", "place": "NB"}, "result": {"rate": 68860, "unit": "week"}}
+{"request": {"date": "2025-05-01", "kind": "summerCamp", "place": "NB"}, "result": {"rate": 68860, "unit": "week"}}
+{"request": {"date": "2025-06-01", "kind": "summerCamp", "place": "NB"}, "result": {"rate": 68860, "unit": "week"}}
+{"request": {"date": "2025-08-31", "kind": "summerCamp", "place": "NB"}, "result": {"rate": 68860, "unit": "week"}}
+{"request": {"date": "2025-09-01", "kind": "summerCamp", "place": "NB"}, "result": {"rate": 68860, "unit": "week"}}
+{"request": {"date": "2025-10-01", "kind": "summerCamp", "place": "NB"}, "result": {"rate": 68860, "unit": "week"}}
+{"request": {"date": "2026-03-31", "kind": "summerCamp", "place": "NB"}, "result": {"rate": 68860, "unit": "week"}}
+{"request": {"date": "2026-04-01", "kind": "summerCamp", "place": "NB"}, "result": {"rate": 69960, "unit": "week"}}
+{"request": {"date": "2026-05-01", "kind": "summerCamp", "place": "NB"}, "result": {"rate": 69960, "unit": "week"}}
+{"request": {"date": "2026-06-01", "kind": "summerCamp", "place": "NB"}, "result": {"rate": 69960, "unit": "week"}}
+{"request": {"date": "2026-08-31", "kind": "summerCamp", "place": "NB"}, "result": {"rate": 69960, "unit": "week"}}
+{"request": {"date": "2026-09-01", "kind": "summerCamp", "place": "NB"}, "result": {"rate": 69960, "unit": "week"}}
+{"request": {"date": "2026-10-01", "kind": "summerCamp", "place": "NB"}, "result": {"rate": 69960, "unit": "week"}}
+{"request": {"date": "2026-12-31", "kind": "summerCamp", "place": "NB"}, "result": {"rate": 69960, "unit": "week"}}
+{"request": {"date": "2027-03-31", "kind": "summerCamp", "place": "NB"}, "result": {"rate": 69960, "unit": "week"}}
+{"request": {"date": "2024-01-01", "kind": "loggingOtherWorker", "place": "NS"}, "result": {"rate": 294900, "unit": "month"}}
+{"request": {"date": "2024-03-31", "kind": "loggingOtherWorker", "place": "NS"}, "result": {"rate": 294900, "unit": "month"}}
+{"request": {"date": "2024-04-01", "kind": "loggingOtherWorker", "place": "NS"}, "result": {"rate": 298830, "unit": "month"}}
+{"request": {"date": "2024-06-01", "kind": "loggingOtherWorker", "place": "NS"}, "result": {"rate": 298830, "unit": "month"}}
+{"request": {"date": "2024-09-03", "kind": "loggingOtherWorker", "place": "NS"}, "result": {"rate": 298830, "unit": "month"}}
+{"request": {"date": "2024-10-01", "kind": "loggingOtherWorker", "place": "NS"}, "result": {"rate": 298830, "unit": "month"}}
+{"request": {"date": "2024-12-31", "kind": "loggingOtherWorker", "place": "NS"}, "result": {"rate": 298830, "unit": "month"}}
+{"request": {"date": "2025-04-01", "kind": "loggingOtherWorker", "place": "NS"}, "result": {"rate": 308660, "unit": "month"}}
+{"request": {"date": "2025-05-01", "kind": "loggingOtherWorker", "place": "NS"}, "result": {"rate": 308660, "unit": "month"}}
+{"request": {"date": "2025-06-01", "kind": "loggingOtherWorker", "place": "NS"}, "result": {"rate": 308660, "unit": "month"}}
+{"request": {"date": "2025-08-31", "kind": "loggingOtherWorker", "place": "NS"}, "result": {"rate": 308660, "unit": "month"}}
+{"request": {"date": "2025-09-01", "kind": "loggingOtherWorker", "place": "NS"}, "result": {"rate": 308660, "unit": "month"}}
+{"request": {"date": "2025-10-01", "kind": "loggingOtherWorker", "place": "NS"}, "result": {"rate": 324390, "unit": "month"}}
+{"request": {"date": "2026-03-31", "kind": "loggingOtherWorker", "place": "NS"}, "result": {"rate": 324390, "unit": "month"}}
+{"request": {"date": "2026-04-01", "kind": "loggingOtherWorker", "place": "NS"}, "result": {"rate": 329305, "unit": "month"}}
+{"request": {"date": "2026-05-01", "kind": "loggingOtherWorker", "place": "NS"}, "result": {"rate": 329305, "unit": "month"}}
+{"request": {"date": "2026-06-01", "kind": "loggingOtherWorker", "place": "NS"}, "result": {"rate": 329305, "unit": "month"}}
+{"request": {"date": "2026-08-31", "kind": "loggingOtherWorker", "place": "NS"}, "result": {"rate": 329305, "unit": "month"}}
+{"request": {"date": "2026-09-01", "kind": "loggingOtherWorker", "place": "NS"}, "result": {"rate": 329305, "unit": "month"}}
+{"request": {"date": "2026-10-01", "kind": "loggingOtherWorker", "place": "NS"}, "result": {"rate": 334220, "unit": "month"}}
+{"request": {"date": "2026-12-31", "kind": "loggingOtherWorker", "place": "NS"}, "result": {"rate": 334220, "unit": "month"}}
+{"request": {"date": "2027-03-31", "kind": "loggingOtherWorker", "place": "NS"}, "result": {"rate": 334220, "unit": "month"}}
+{"request": {"date": "2024-01-01", "kind": "student", "place": "ON"}, "result": {"rate": 1560, "unit": "hour"}}
+{"request": {"date": "2024-03-31", "kind": "student", "place": "ON"}, "result": {"rate": 1560, "unit": "hour"}}
+{"request": {"date": "2024-04-01", "kind": "student", "place": "ON"}, "result": {"rate": 1560, "unit": "hour"}}
+{"request": {"date": "2024-06-01", "kind": "student", "place": "ON"}, "result": {"rate": 1560, "unit": "hour"}}
+{"request": {"date": "2024-09-03", "kind": "student", "place": "ON"}, "result": {"rate": 1560, "unit": "hour"}}
+{"request": {"date": "2024-10-01", "kind": "student", "place": "ON"}, "result": {"rate": 1620, "unit": "hour"}}
+{"request": {"date": "2024-12-31", "kind": "student", "place": "ON"}, "result": {"rate": 1620, "unit": "hour"}}
+{"request": {"date": "2025-04-01", "kind": "student", "place": "ON"}, "result": {"rate": 1620, "unit": "hour"}}
+{"request": {"date": "2025-05-01", "kind": "student", "place": "ON"}, "result": {"rate": 1620, "unit": "hour"}}
+{"request": {"date": "2025-06-01", "kind": "student", "place": "ON"}, "result": {"rate": 1620, "unit": "hour"}}
+{"request": {"date": "2025-08-31", "kind": "student", "place": "ON"}, "result": {"rate": 1620, "unit": "hour"}}
+{"request": {"date": "2025-09-01", "kind": "student", "place": "ON"}, "result": {"rate": 1620, "unit": "hour"}}
+{"request": {"date": "2025-10-01", "kind": "student", "place": "ON"}, "result": {"rate": 1660, "unit": "hour"}}
+{"request": {"date": "2026-03-31", "kind": "student", "place": "ON"}, "result": {"rate": 1660, "unit": "hour"}}
+{"request": {"date": "2026-04-01", "kind": "student", "place": "ON"}, "result": {"rate": 1660, "unit": "hour"}}
+{"request": {"date": "2026-05-01", "kind": "student", "place": "ON"}, "result": {"rate": 1660, "unit": "hour"}}
+{"request": {"date": "2026-06-01", "kind": "student", "place": "ON"}, "result": {"rate": 1660, "unit": "hour"}}
+{"request": {"date": "2026-08-31", "kind": "student", "place": "ON"}, "result": {"rate": 1660, "unit": "hour"}}
+{"request": {"date": "2026-09-01", "kind": "student", "place": "ON"}, "result": {"rate": 1660, "unit": "hour"}}
+{"request": {"date": "2026-10-01", "kind": "student", "place": "ON"}, "result": {"rate": 1690, "unit": "hour"}}
+{"request": {"date": "2026-12-31", "kind": "student", "place": "ON"}, "result": {"rate": 1690, "unit": "hour"}}
+{"request": {"date": "2027-03-31", "kind": "student", "place": "ON"}, "result": {"rate": 1690, "unit": "hour"}}
+{"request": {"date": "2027-04-01", "kind": "student", "place": "ON"}, "result": {"rate": 1690, "unit": "hour"}}
+{"request": {"date": "2027-05-31", "kind": "student", "place": "ON"}, "result": {"rate": 1690, "unit": "hour"}}
+{"request": {"date": "2027-09-30", "kind": "student", "place": "ON"}, "result": {"rate": 1690, "unit": "hour"}}
+{"request": {"date": "2024-01-01", "kind": "homeworker", "place": "ON"}, "result": {"rate": 1820, "unit": "hour"}}
+{"request": {"date": "2024-03-31", "kind": "homeworker", "place": "ON"}, "result": {"rate": 1820, "unit": "hour"}}
+{"request": {"date": "2024-04-01", "kind": "homeworker", "place": "ON"}, "result": {"rate": 1820, "unit": "hour"}}
+{"request": {"date": "2024-06-01", "kind": "homeworker", "place": "ON"}, "result": {"rate": 1820, "unit": "hour"}}
+{"request": {"date": "2024-09-03", "kind": "homeworker", "place": "ON"}, "result": {"rate": 1820, "unit": "hour"}}
+{"request": {"date": "2024-10-01", "kind": "homeworker", "place": "ON"}, "result": {"rate": 1890, "unit": "hour"}}
+{"request": {"date": "2024-12-31", "kind": "homeworker", "place": "ON"}, "result": {"rate": 1890, "unit": "hour"}}
+{"request": {"date": "2025-04-01", "kind": "homeworker", "place": "ON"}, "result": {"rate": 1890, "unit": "hour"}}
+{"request": {"date": "2025-05-01", "kind": "homeworker", "place": "ON"}, "result": {"rate": 1890, "unit": "hour"}}
+{"request": {"date": "2025-06-01", "kind": "homeworker", "place": "ON"}, "result": {"rate": 1890, "unit": "hour"}}
+{"request": {"date": "2025-08-31", "kind": "homeworker", "place": "ON"}, "result": {"rate": 1890, "unit": "hour"}}
+{"request": {"date": "2025-09-01", "kind": "homeworker", "place": "ON"}, "result": {"rate": 1890, "unit": "hour"}}
+{"request": {"date": "2025-10-01", "kind": "homeworker", "place": "ON"}, "result": {"rate": 1935, "unit": "hour"}}
+{"request": {"date": "2026-03-31", "kind": "homeworker", "place": "ON"}, "result": {"rate": 1935, "unit": "hour"}}
+{"request": {"date": "2026-04-01", "kind": "homeworker", "place": "ON"}, "result": {"rate": 1935, "unit": "hour"}}
+{"request": {"date": "2026-05-01", "kind": "homeworker", "place": "ON"}, "result": {"rate": 1935, "unit": "hour"}}
+{"request": {"date": "2026-06-01", "kind": "homeworker", "place": "ON"}, "result": {"rate": 1935, "unit": "hour"}}
+{"request": {"date": "2026-08-31", "kind": "homeworker", "place": "ON"}, "result": {"rate": 1935, "unit": "hour"}}
+{"request": {"date": "2026-09-01", "kind": "homeworker", "place": "ON"}, "result": {"rate": 1935, "unit": "hour"}}
+{"request": {"date": "2026-10-01", "kind": "homeworker", "place": "ON"}, "result": {"rate": 1970, "unit": "hour"}}
+{"request": {"date": "2026-12-31", "kind": "homeworker", "place": "ON"}, "result": {"rate": 1970, "unit": "hour"}}
+{"request": {"date": "2027-03-31", "kind": "homeworker", "place": "ON"}, "result": {"rate": 1970, "unit": "hour"}}
+{"request": {"date": "2027-04-01", "kind": "homeworker", "place": "ON"}, "result": {"rate": 1970, "unit": "hour"}}
+{"request": {"date": "2027-05-31", "kind": "homeworker", "place": "ON"}, "result": {"rate": 1970, "unit": "hour"}}
+{"request": {"date": "2027-09-30", "kind": "homeworker", "place": "ON"}, "result": {"rate": 1970, "unit": "hour"}}
+{"request": {"date": "2024-01-01", "kind": "guideUnderFiveHours", "place": "ON"}, "result": {"rate": 8285, "unit": "day"}}
+{"request": {"date": "2024-03-31", "kind": "guideUnderFiveHours", "place": "ON"}, "result": {"rate": 8285, "unit": "day"}}
+{"request": {"date": "2024-04-01", "kind": "guideUnderFiveHours", "place": "ON"}, "result": {"rate": 8285, "unit": "day"}}
+{"request": {"date": "2024-06-01", "kind": "guideUnderFiveHours", "place": "ON"}, "result": {"rate": 8285, "unit": "day"}}
+{"request": {"date": "2024-09-03", "kind": "guideUnderFiveHours", "place": "ON"}, "result": {"rate": 8285, "unit": "day"}}
+{"request": {"date": "2024-10-01", "kind": "guideUnderFiveHours", "place": "ON"}, "result": {"rate": 8600, "unit": "day"}}
+{"request": {"date": "2024-12-31", "kind": "guideUnderFiveHours", "place": "ON"}, "result": {"rate": 8600, "unit": "day"}}
+{"request": {"date": "2025-04-01", "kind": "guideUnderFiveHours", "place": "ON"}, "result": {"rate": 8600, "unit": "day"}}
+{"request": {"date": "2025-05-01", "kind": "guideUnderFiveHours", "place": "ON"}, "result": {"rate": 8600, "unit": "day"}}
+{"request": {"date": "2025-06-01", "kind": "guideUnderFiveHours", "place": "ON"}, "result": {"rate": 8600, "unit": "day"}}
+{"request": {"date": "2025-08-31", "kind": "guideUnderFiveHours", "place": "ON"}, "result": {"rate": 8600, "unit": "day"}}
+{"request": {"date": "2025-09-01", "kind": "guideUnderFiveHours", "place": "ON"}, "result": {"rate": 8600, "unit": "day"}}
+{"request": {"date": "2025-10-01", "kind": "guideUnderFiveHours", "place": "ON"}, "result": {"rate": 8805, "unit": "day"}}
+{"request": {"date": "2026-03-31", "kind": "guideUnderFiveHours", "place": "ON"}, "result": {"rate": 8805, "unit": "day"}}
+{"request": {"date": "2026-04-01", "kind": "guideUnderFiveHours", "place": "ON"}, "result": {"rate": 8805, "unit": "day"}}
+{"request": {"date": "2026-05-01", "kind": "guideUnderFiveHours", "place": "ON"}, "result": {"rate": 8805, "unit": "day"}}
+{"request": {"date": "2026-06-01", "kind": "guideUnderFiveHours", "place": "ON"}, "result": {"rate": 8805, "unit": "day"}}
+{"request": {"date": "2026-08-31", "kind": "guideUnderFiveHours", "place": "ON"}, "result": {"rate": 8805, "unit": "day"}}
+{"request": {"date": "2026-09-01", "kind": "guideUnderFiveHours", "place": "ON"}, "result": {"rate": 8805, "unit": "day"}}
+{"request": {"date": "2026-10-01", "kind": "guideUnderFiveHours", "place": "ON"}, "result": {"rate": 8975, "unit": "day"}}
+{"request": {"date": "2026-12-31", "kind": "guideUnderFiveHours", "place": "ON"}, "result": {"rate": 8975, "unit": "day"}}
+{"request": {"date": "2027-03-31", "kind": "guideUnderFiveHours", "place": "ON"}, "result": {"rate": 8975, "unit": "day"}}
+{"request": {"date": "2027-04-01", "kind": "guideUnderFiveHours", "place": "ON"}, "result": {"rate": 8975, "unit": "day"}}
+{"request": {"date": "2027-05-31", "kind": "guideUnderFiveHours", "place": "ON"}, "result": {"rate": 8975, "unit": "day"}}
+{"request": {"date": "2027-09-30", "kind": "guideUnderFiveHours", "place": "ON"}, "result": {"rate": 8975, "unit": "day"}}
+{"request": {"date": "2024-01-01", "kind": "guideFiveHours", "place": "ON"}, "result": {"rate": 16575, "unit": "day"}}
+{"request": {"date": "2024-03-31", "kind": "guideFiveHours", "place": "ON"}, "result": {"rate": 16575, "unit": "day"}}
+{"request": {"date": "2024-04-01", "kind": "guideFiveHours", "place": "ON"}, "result": {"rate": 16575, "unit": "day"}}
+{"request": {"date": "2024-06-01", "kind": "guideFiveHours", "place": "ON"}, "result": {"rate": 16575, "unit": "day"}}
+{"request": {"date": "2024-09-03", "kind": "guideFiveHours", "place": "ON"}, "result": {"rate": 16575, "unit": "day"}}
+{"request": {"date": "2024-10-01", "kind": "guideFiveHours", "place": "ON"}, "result": {"rate": 17205, "unit": "day"}}
+{"request": {"date": "2024-12-31", "kind": "guideFiveHours", "place": "ON"}, "result": {"rate": 17205, "unit": "day"}}
+{"request": {"date": "2025-04-01", "kind": "guideFiveHours", "place": "ON"}, "result": {"rate": 17205, "unit": "day"}}
+{"request": {"date": "2025-05-01", "kind": "guideFiveHours", "place": "ON"}, "result": {"rate": 17205, "unit": "day"}}
+{"request": {"date": "2025-06-01", "kind": "guideFiveHours", "place": "ON"}, "result": {"rate": 17205, "unit": "day"}}
+{"request": {"date": "2025-08-31", "kind": "guideFiveHours", "place": "ON"}, "result": {"rate": 17205, "unit": "day"}}
+{"request": {"date": "2025-09-01", "kind": "guideFiveHours", "place": "ON"}, "result": {"rate": 17205, "unit": "day"}}
+{"request": {"date": "2025-10-01", "kind": "guideFiveHours", "place": "ON"}, "result": {"rate": 17615, "unit": "day"}}
+{"request": {"date": "2026-03-31", "kind": "guideFiveHours", "place": "ON"}, "result": {"rate": 17615, "unit": "day"}}
+{"request": {"date": "2026-04-01", "kind": "guideFiveHours", "place": "ON"}, "result": {"rate": 17615, "unit": "day"}}
+{"request": {"date": "2026-05-01", "kind": "guideFiveHours", "place": "ON"}, "result": {"rate": 17615, "unit": "day"}}
+{"request": {"date": "2026-06-01", "kind": "guideFiveHours", "place": "ON"}, "result": {"rate": 17615, "unit": "day"}}
+{"request": {"date": "2026-08-31", "kind": "guideFiveHours", "place": "ON"}, "result": {"rate": 17615, "unit": "day"}}
+{"request": {"date": "2026-09-01", "kind": "guideFiveHours", "place": "ON"}, "result": {"rate": 17615, "unit": "day"}}
+{"request": {"date": "2026-10-01", "kind": "guideFiveHours", "place": "ON"}, "result": {"rate": 17950, "unit": "day"}}
+{"request": {"date": "2026-12-31", "kind": "guideFiveHours", "place": "ON"}, "result": {"rate": 17950, "unit": "day"}}
+{"request": {"date": "2027-03-31", "kind": "guideFiveHours", "place": "ON"}, "result": {"rate": 17950, "unit": "day"}}
+{"request": {"date": "2027-04-01", "kind": "guideFiveHours", "place": "ON"}, "result": {"rate": 17950, "unit": "day"}}
+{"request": {"date": "2027-05-31", "kind": "guideFiveHours", "place": "ON"}, "result": {"rate": 17950, "unit": "day"}}
+{"request": {"date": "2027-09-30", "kind": "guideFiveHours", "place": "ON"}, "result": {"rate": 17950, "unit": "day"}}
+{"request": {"date": "2024-01-01", "kind": "tips", "place": "QC"}, "result": {"rate": 1220, "unit": "hour"}}
+{"request": {"date": "2024-03-31", "kind": "tips", "place": "QC"}, "result": {"rate": 1220, "unit": "hour"}}
+{"request": {"date": "2024-04-01", "kind": "tips", "place": "QC"}, "result": {"rate": 1220, "unit": "hour"}}
+{"request": {"date": "2024-06-01", "kind": "tips", "place": "QC"}, "result": {"rate": 1260, "unit": "hour"}}
+{"request": {"date": "2024-09-03", "kind": "tips", "place": "QC"}, "result": {"rate": 1260, "unit": "hour"}}
+{"request": {"date": "2024-10-01", "kind": "tips", "place": "QC"}, "result": {"rate": 1260, "unit": "hour"}}
+{"request": {"date": "2024-12-31", "kind": "tips", "place": "QC"}, "result": {"rate": 1260, "unit": "hour"}}
+{"request": {"date": "2025-04-01", "kind": "tips", "place": "QC"}, "result": {"rate": 1260, "unit": "hour"}}
+{"request": {"date": "2025-05-01", "kind": "tips", "place": "QC"}, "result": {"rate": 1290, "unit": "hour"}}
+{"request": {"date": "2025-06-01", "kind": "tips", "place": "QC"}, "result": {"rate": 1290, "unit": "hour"}}
+{"request": {"date": "2025-08-31", "kind": "tips", "place": "QC"}, "result": {"rate": 1290, "unit": "hour"}}
+{"request": {"date": "2025-09-01", "kind": "tips", "place": "QC"}, "result": {"rate": 1290, "unit": "hour"}}
+{"request": {"date": "2025-10-01", "kind": "tips", "place": "QC"}, "result": {"rate": 1290, "unit": "hour"}}
+{"request": {"date": "2026-03-31", "kind": "tips", "place": "QC"}, "result": {"rate": 1290, "unit": "hour"}}
+{"request": {"date": "2026-04-01", "kind": "tips", "place": "QC"}, "result": {"rate": 1290, "unit": "hour"}}
+{"request": {"date": "2026-05-01", "kind": "tips", "place": "QC"}, "result": {"rate": 1330, "unit": "hour"}}
+{"request": {"date": "2026-06-01", "kind": "tips", "place": "QC"}, "result": {"rate": 1330, "unit": "hour"}}
+{"request": {"date": "2026-08-31", "kind": "tips", "place": "QC"}, "result": {"rate": 1330, "unit": "hour"}}
+{"request": {"date": "2026-09-01", "kind": "tips", "place": "QC"}, "result": {"rate": 1330, "unit": "hour"}}
+{"request": {"date": "2026-10-01", "kind": "tips", "place": "QC"}, "result": {"rate": 1330, "unit": "hour"}}
+{"request": {"date": "2026-12-31", "kind": "tips", "place": "QC"}, "result": {"rate": 1330, "unit": "hour"}}
+{"request": {"date": "2027-03-31", "kind": "tips", "place": "QC"}, "result": {"rate": 1330, "unit": "hour"}}
+{"request": {"date": "2027-04-01", "kind": "tips", "place": "QC"}, "result": {"rate": 1330, "unit": "hour"}}
+{"request": {"date": "2024-01-01", "kind": "strawberries", "place": "QC"}, "result": {"rate": 121, "unit": "kilogram"}}
+{"request": {"date": "2024-03-31", "kind": "strawberries", "place": "QC"}, "result": {"rate": 121, "unit": "kilogram"}}
+{"request": {"date": "2024-04-01", "kind": "strawberries", "place": "QC"}, "result": {"rate": 121, "unit": "kilogram"}}
+{"request": {"date": "2024-06-01", "kind": "strawberries", "place": "QC"}, "result": {"rate": 125, "unit": "kilogram"}}
+{"request": {"date": "2024-09-03", "kind": "strawberries", "place": "QC"}, "result": {"rate": 125, "unit": "kilogram"}}
+{"request": {"date": "2024-10-01", "kind": "strawberries", "place": "QC"}, "result": {"rate": 125, "unit": "kilogram"}}
+{"request": {"date": "2024-12-31", "kind": "strawberries", "place": "QC"}, "result": {"rate": 125, "unit": "kilogram"}}
+{"request": {"date": "2025-04-01", "kind": "strawberries", "place": "QC"}, "result": {"rate": 125, "unit": "kilogram"}}
+{"request": {"date": "2025-05-01", "kind": "strawberries", "place": "QC"}, "result": {"rate": 128, "unit": "kilogram"}}
+{"request": {"date": "2025-06-01", "kind": "strawberries", "place": "QC"}, "result": {"rate": 128, "unit": "kilogram"}}
+{"request": {"date": "2025-08-31", "kind": "strawberries", "place": "QC"}, "result": {"rate": 128, "unit": "kilogram"}}
+{"request": {"date": "2025-09-01", "kind": "strawberries", "place": "QC"}, "result": {"rate": 128, "unit": "kilogram"}}
+{"request": {"date": "2025-10-01", "kind": "strawberries", "place": "QC"}, "result": {"rate": 128, "unit": "kilogram"}}
+{"request": {"date": "2026-03-31", "kind": "strawberries", "place": "QC"}, "result": {"rate": 128, "unit": "kilogram"}}
+{"request": {"date": "2026-04-01", "kind": "strawberries", "place": "QC"}, "result": {"rate": 128, "unit": "kilogram"}}
+{"request": {"date": "2026-05-01", "kind": "strawberries", "place": "QC"}, "result": {"rate": 132, "unit": "kilogram"}}
+{"request": {"date": "2026-06-01", "kind": "strawberries", "place": "QC"}, "result": {"rate": 132, "unit": "kilogram"}}
+{"request": {"date": "2026-08-31", "kind": "strawberries", "place": "QC"}, "result": {"rate": 132, "unit": "kilogram"}}
+{"request": {"date": "2026-09-01", "kind": "strawberries", "place": "QC"}, "result": {"rate": 132, "unit": "kilogram"}}
+{"request": {"date": "2026-10-01", "kind": "strawberries", "place": "QC"}, "result": {"rate": 132, "unit": "kilogram"}}
+{"request": {"date": "2026-12-31", "kind": "strawberries", "place": "QC"}, "result": {"rate": 132, "unit": "kilogram"}}
+{"request": {"date": "2027-03-31", "kind": "strawberries", "place": "QC"}, "result": {"rate": 132, "unit": "kilogram"}}
+{"request": {"date": "2027-04-01", "kind": "strawberries", "place": "QC"}, "result": {"rate": 132, "unit": "kilogram"}}
+{"request": {"date": "2024-01-01", "kind": "raspberries", "place": "QC"}, "result": {"rate": 453, "unit": "kilogram"}}
+{"request": {"date": "2024-03-31", "kind": "raspberries", "place": "QC"}, "result": {"rate": 453, "unit": "kilogram"}}
+{"request": {"date": "2024-04-01", "kind": "raspberries", "place": "QC"}, "result": {"rate": 453, "unit": "kilogram"}}
+{"request": {"date": "2024-06-01", "kind": "raspberries", "place": "QC"}, "result": {"rate": 468, "unit": "kilogram"}}
+{"request": {"date": "2024-09-03", "kind": "raspberries", "place": "QC"}, "result": {"rate": 468, "unit": "kilogram"}}
+{"request": {"date": "2024-10-01", "kind": "raspberries", "place": "QC"}, "result": {"rate": 468, "unit": "kilogram"}}
+{"request": {"date": "2024-12-31", "kind": "raspberries", "place": "QC"}, "result": {"rate": 468, "unit": "kilogram"}}
+{"request": {"date": "2025-04-01", "kind": "raspberries", "place": "QC"}, "result": {"rate": 468, "unit": "kilogram"}}
+{"request": {"date": "2025-05-01", "kind": "raspberries", "place": "QC"}, "result": {"rate": 478, "unit": "kilogram"}}
+{"request": {"date": "2025-06-01", "kind": "raspberries", "place": "QC"}, "result": {"rate": 478, "unit": "kilogram"}}
+{"request": {"date": "2025-08-31", "kind": "raspberries", "place": "QC"}, "result": {"rate": 478, "unit": "kilogram"}}
+{"request": {"date": "2025-09-01", "kind": "raspberries", "place": "QC"}, "result": {"rate": 478, "unit": "kilogram"}}
+{"request": {"date": "2025-10-01", "kind": "raspberries", "place": "QC"}, "result": {"rate": 478, "unit": "kilogram"}}
+{"request": {"date": "2026-03-31", "kind": "raspberries", "place": "QC"}, "result": {"rate": 478, "unit": "kilogram"}}
+{"request": {"date": "2026-04-01", "kind": "raspberries", "place": "QC"}, "result": {"rate": 478, "unit": "kilogram"}}
+{"request": {"date": "2026-05-01", "kind": "raspberries", "place": "QC"}, "result": {"rate": 493, "unit": "kilogram"}}
+{"request": {"date": "2026-06-01", "kind": "raspberries", "place": "QC"}, "result": {"rate": 493, "unit": "kilogram"}}
+{"request": {"date": "2026-08-31", "kind": "raspberries", "place": "QC"}, "result": {"rate": 493, "unit": "kilogram"}}
+{"request": {"date": "2026-09-01", "kind": "raspberries", "place": "QC"}, "result": {"rate": 493, "unit": "kilogram"}}
+{"request": {"date": "2026-10-01", "kind": "raspberries", "place": "QC"}, "result": {"rate": 493, "unit": "kilogram"}}
+{"request": {"date": "2026-12-31", "kind": "raspberries", "place": "QC"}, "result": {"rate": 493, "unit": "kilogram"}}
+{"request": {"date": "2027-03-31", "kind": "raspberries", "place": "QC"}, "result": {"rate": 493, "unit": "kilogram"}}
+{"request": {"date": "2027-04-01", "kind": "raspberries", "place": "QC"}, "result": {"rate": 493, "unit": "kilogram"}}

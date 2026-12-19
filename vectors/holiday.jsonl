@@ -517,38 +517,38 @@
 {"request": {"days": 1, "minutes": 781, "place": "PE", "rate": 1999, "wages": 0}, "result": {"eligible": true, "holidayPay": 0, "total": 39030, "workedPay": 39030}}
 {"request": {"absent": true, "days": 1, "place": "PE", "wages": 0}, "result": {"eligible": true, "holidayPay": 0, "total": 0, "workedPay": 0}}
 {"request": {"days": 20, "place": "QC", "wages": 288000}, "result": {"eligible": true, "holidayPay": 14400, "total": 14400, "workedPay": 0}}
-{"request": {"days": 20, "minutes": 480, "place": "QC", "rate": 2500, "wages": 288000}, "result": {"eligible": true, "holidayPay": 14400, "total": 44400, "workedPay": 30000}}
-{"request": {"days": 20, "minutes": 781, "place": "QC", "rate": 1999, "wages": 288000}, "result": {"eligible": true, "holidayPay": 14400, "total": 53430, "workedPay": 39030}}
+{"request": {"days": 20, "minutes": 480, "place": "QC", "rate": 2500, "wages": 288000}, "result": {"eligible": true, "holidayPay": 14400, "total": 34400, "workedPay": 20000}}
+{"request": {"days": 20, "minutes": 781, "place": "QC", "rate": 1999, "wages": 288000}, "result": {"eligible": true, "holidayPay": 14400, "total": 40420, "workedPay": 26020}}
 {"request": {"absent": true, "days": 20, "place": "QC", "wages": 288000}, "result": {"eligible": false, "holidayPay": 0, "total": 0, "workedPay": 0}}
 {"request": {"commission": true, "days": 20, "place": "QC", "wages": 288000}, "result": {"eligible": true, "holidayPay": 4800, "total": 4800, "workedPay": 0}}
 {"request": {"days": 13, "place": "QC", "wages": 239200}, "result": {"eligible": true, "holidayPay": 11960, "total": 11960, "workedPay": 0}}
-{"request": {"days": 13, "minutes": 480, "place": "QC", "rate": 2500, "wages": 239200}, "result": {"eligible": true, "holidayPay": 11960, "total": 41960, "workedPay": 30000}}
-{"request": {"days": 13, "minutes": 781, "place": "QC", "rate": 1999, "wages": 239200}, "result": {"eligible": true, "holidayPay": 11960, "total": 50990, "workedPay": 39030}}
+{"request": {"days": 13, "minutes": 480, "place": "QC", "rate": 2500, "wages": 239200}, "result": {"eligible": true, "holidayPay": 11960, "total": 31960, "workedPay": 20000}}
+{"request": {"days": 13, "minutes": 781, "place": "QC", "rate": 1999, "wages": 239200}, "result": {"eligible": true, "holidayPay": 11960, "total": 37980, "workedPay": 26020}}
 {"request": {"absent": true, "days": 13, "place": "QC", "wages": 239200}, "result": {"eligible": false, "holidayPay": 0, "total": 0, "workedPay": 0}}
 {"request": {"commission": true, "days": 13, "place": "QC", "wages": 239200}, "result": {"eligible": true, "holidayPay": 3987, "total": 3987, "workedPay": 0}}
 {"request": {"days": 10, "place": "QC", "wages": 172000}, "result": {"eligible": true, "holidayPay": 8600, "total": 8600, "workedPay": 0}}
-{"request": {"days": 10, "minutes": 480, "place": "QC", "rate": 2500, "wages": 172000}, "result": {"eligible": true, "holidayPay": 8600, "total": 38600, "workedPay": 30000}}
-{"request": {"days": 10, "minutes": 781, "place": "QC", "rate": 1999, "wages": 172000}, "result": {"eligible": true, "holidayPay": 8600, "total": 47630, "workedPay": 39030}}
+{"request": {"days": 10, "minutes": 480, "place": "QC", "rate": 2500, "wages": 172000}, "result": {"eligible": true, "holidayPay": 8600, "total": 28600, "workedPay": 20000}}
+{"request": {"days": 10, "minutes": 781, "place": "QC", "rate": 1999, "wages": 172000}, "result": {"eligible": true, "holidayPay": 8600, "total": 34620, "workedPay": 26020}}
 {"request": {"absent": true, "days": 10, "place": "QC", "wages": 172000}, "result": {"eligible": false, "holidayPay": 0, "total": 0, "workedPay": 0}}
 {"request": {"commission": true, "days": 10, "place": "QC", "wages": 172000}, "result": {"eligible": true, "holidayPay": 2867, "total": 2867, "workedPay": 0}}
 {"request": {"days": 19, "place": "QC", "wages": 340000}, "result": {"eligible": true, "holidayPay": 17000, "total": 17000, "workedPay": 0}}
-{"request": {"days": 19, "minutes": 480, "place": "QC", "rate": 2500, "wages": 340000}, "result": {"eligible": true, "holidayPay": 17000, "total": 47000, "workedPay": 30000}}
-{"request": {"days": 19, "minutes": 781, "place": "QC", "rate": 1999, "wages": 340000}, "result": {"eligible": true, "holidayPay": 17000, "total": 56030, "workedPay": 39030}}
+{"request": {"days": 19, "minutes": 480, "place": "QC", "rate": 2500, "wages": 340000}, "result": {"eligible": true, "holidayPay": 17000, "total": 37000, "workedPay": 20000}}
+{"request": {"days": 19, "minutes": 781, "place": "QC", "rate": 1999, "wages": 340000}, "result": {"eligible": true, "holidayPay": 17000, "total": 43020, "workedPay": 26020}}
 {"request": {"absent": true, "days": 19, "place": "QC", "wages": 340000}, "result": {"eligible": false, "holidayPay": 0, "total": 0, "workedPay": 0}}
 {"request": {"commission": true, "days": 19, "place": "QC", "wages": 340000}, "result": {"eligible": true, "holidayPay": 5667, "total": 5667, "workedPay": 0}}
 {"request": {"days": 17, "place": "QC", "wages": 204000}, "result": {"eligible": true, "holidayPay": 10200, "total": 10200, "workedPay": 0}}
-{"request": {"days": 17, "minutes": 480, "place": "QC", "rate": 2500, "wages": 204000}, "result": {"eligible": true, "holidayPay": 10200, "total": 40200, "workedPay": 30000}}
-{"request": {"days": 17, "minutes": 781, "place": "QC", "rate": 1999, "wages": 204000}, "result": {"eligible": true, "holidayPay": 10200, "total": 49230, "workedPay": 39030}}
+{"request": {"days": 17, "minutes": 480, "place": "QC", "rate": 2500, "wages": 204000}, "result": {"eligible": true, "holidayPay": 10200, "total": 30200, "workedPay": 20000}}
+{"request": {"days": 17, "minutes": 781, "place": "QC", "rate": 1999, "wages": 204000}, "result": {"eligible": true, "holidayPay": 10200, "total": 36220, "workedPay": 26020}}
 {"request": {"absent": true, "days": 17, "place": "QC", "wages": 204000}, "result": {"eligible": false, "holidayPay": 0, "total": 0, "workedPay": 0}}
 {"request": {"commission": true, "days": 17, "place": "QC", "wages": 204000}, "result": {"eligible": true, "holidayPay": 3400, "total": 3400, "workedPay": 0}}
 {"request": {"days": 7, "place": "QC", "wages": 100001}, "result": {"eligible": true, "holidayPay": 5000, "total": 5000, "workedPay": 0}}
-{"request": {"days": 7, "minutes": 480, "place": "QC", "rate": 2500, "wages": 100001}, "result": {"eligible": true, "holidayPay": 5000, "total": 35000, "workedPay": 30000}}
-{"request": {"days": 7, "minutes": 781, "place": "QC", "rate": 1999, "wages": 100001}, "result": {"eligible": true, "holidayPay": 5000, "total": 44030, "workedPay": 39030}}
+{"request": {"days": 7, "minutes": 480, "place": "QC", "rate": 2500, "wages": 100001}, "result": {"eligible": true, "holidayPay": 5000, "total": 25000, "workedPay": 20000}}
+{"request": {"days": 7, "minutes": 781, "place": "QC", "rate": 1999, "wages": 100001}, "result": {"eligible": true, "holidayPay": 5000, "total": 31020, "workedPay": 26020}}
 {"request": {"absent": true, "days": 7, "place": "QC", "wages": 100001}, "result": {"eligible": false, "holidayPay": 0, "total": 0, "workedPay": 0}}
 {"request": {"commission": true, "days": 7, "place": "QC", "wages": 100001}, "result": {"eligible": true, "holidayPay": 1667, "total": 1667, "workedPay": 0}}
 {"request": {"days": 1, "place": "QC", "wages": 0}, "result": {"eligible": true, "holidayPay": 0, "total": 0, "workedPay": 0}}
-{"request": {"days": 1, "minutes": 480, "place": "QC", "rate": 2500, "wages": 0}, "result": {"eligible": true, "holidayPay": 0, "total": 30000, "workedPay": 30000}}
-{"request": {"days": 1, "minutes": 781, "place": "QC", "rate": 1999, "wages": 0}, "result": {"eligible": true, "holidayPay": 0, "total": 39030, "workedPay": 39030}}
+{"request": {"days": 1, "minutes": 480, "place": "QC", "rate": 2500, "wages": 0}, "result": {"eligible": true, "holidayPay": 0, "total": 20000, "workedPay": 20000}}
+{"request": {"days": 1, "minutes": 781, "place": "QC", "rate": 1999, "wages": 0}, "result": {"eligible": true, "holidayPay": 0, "total": 26020, "workedPay": 26020}}
 {"request": {"absent": true, "days": 1, "place": "QC", "wages": 0}, "result": {"eligible": false, "holidayPay": 0, "total": 0, "workedPay": 0}}
 {"request": {"commission": true, "days": 1, "place": "QC", "wages": 0}, "result": {"eligible": true, "holidayPay": 0, "total": 0, "workedPay": 0}}
 {"request": {"days": 20, "place": "SK", "wages": 288000}, "result": {"eligible": true, "holidayPay": 14400, "total": 14400, "workedPay": 0}}

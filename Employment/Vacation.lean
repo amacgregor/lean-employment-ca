@@ -37,6 +37,28 @@ def pay (p : Place) (years : Nat) (wages : Int) : Int :=
   let s := step p years
   roundDiv (wages * s.num) s.den
 
+/-- The parts of the pay of a pay period. `holidayWork` is the pay for time worked on a holiday, and
+`reporting` is the pay for reporting to work that is over the pay for the time worked. -/
+inductive Part where
+  | overtime | holiday | holidayWork | reporting
+  deriving DecidableEq, Repr
+
+/-- Whether a part of the pay is in the wages that the vacation pay is a share of. Regular pay always
+is. `none` for a part: the law doesn't say. `none` for a place: the law counts vacation pay paid
+earlier as wages, or we found no clear rule, so the caller gives the wages.
+
+Manitoba, sections 1(1) and 39(1): not "overtime wages". New Brunswick, section 1: not "public holiday
+pay". Nova Scotia, section 2(u): with the pay of sections 37, 40 and 41. Ontario, sections 1(1) and
+35.2: "any payment required to be made" under the Act, without vacation pay. Prince Edward Island,
+sections 1(w) and 23: not "holiday pay". -/
+def base : Place → Option (Part → Option Bool)
+  | .MB => some fun | .overtime => some false | _ => some true
+  | .NB => some fun | .overtime => some true | .holiday => some false | _ => none
+  | .NS => some fun | .reporting => none | _ => some true
+  | .ON => some fun _ => some true
+  | .PE => some fun | .overtime | .reporting => some true | .holiday => some false | .holidayWork => none
+  | _ => none
+
 /-- Saskatchewan, with 9 years and 10. Quebec, with 2 and 3. Ontario: Janice and Quinn. -/
 example : [pay .SK 9 2800000, pay .SK 10 2800000, pay .QC 2 2560000, pay .QC 3 4500000, pay .ON 4 1600000,
     pay .ON 7 1600000] = [161538, 215385, 102400, 270000, 64000, 96000] := by decide

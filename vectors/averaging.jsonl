@@ -54,9 +54,20 @@
 {"request": {"minutes": [0, 0], "place": "QC", "rate": 2000}, "result": {"double": 0, "half": 0, "overtimeRate": 3000, "pay": 0, "regular": 0}}
 {"request": {"minutes": [2640, 2640, 2640, 2700], "place": "QC", "rate": 1775}, "result": {"double": 0, "half": 1020, "overtimeRate": 2663, "pay": 329271, "regular": 9600}}
 {"request": {"minutes": [2640, 2640, 2640, 2700], "place": "QC", "rate": 2000}, "result": {"double": 0, "half": 1020, "overtimeRate": 3000, "pay": 371000, "regular": 9600}}
+{"request": {"minutes": [2880, 2880], "place": "YT", "rate": 1775}, "result": {"double": 0, "half": 960, "overtimeRate": 2663, "pay": 184608, "regular": 4800}}
+{"request": {"minutes": [2880, 2880], "place": "YT", "rate": 2000}, "result": {"double": 0, "half": 960, "overtimeRate": 3000, "pay": 208000, "regular": 4800}}
+{"request": {"minutes": [0, 0], "place": "YT", "rate": 1775}, "result": {"double": 0, "half": 0, "overtimeRate": 2663, "pay": 0, "regular": 0}}
+{"request": {"minutes": [0, 0], "place": "YT", "rate": 2000}, "result": {"double": 0, "half": 0, "overtimeRate": 3000, "pay": 0, "regular": 0}}
 {"request": {"holidays": 1, "minutes": [3000, 2400], "place": "CA", "rate": 2000}, "result": {"double": 0, "half": 1080, "overtimeRate": 3000, "pay": 198000, "regular": 4320}}
 {"request": {"authorized": true, "minutes": [3000, 3540, 2940, 0, 3000, 3300, 3420, 0], "place": "QC", "rate": 2000}, "result": {"double": 0, "half": 0, "overtimeRate": 3000, "pay": 640000, "regular": 19200}}
 {"request": {"minutes": [3240, 2160], "place": "ON", "rate": 2500}, "result": {"double": 0, "half": 120, "overtimeRate": 3750, "pay": 227500, "regular": 5280}}
+{"request": {"minutes": [2880, 2040], "place": "YT", "rate": 2000}, "result": {"double": 0, "half": 120, "overtimeRate": 3000, "pay": 166000, "regular": 4800}}
+{"request": {"group": "oilTruck", "minutes": [3000, 2100, 2400], "place": "SK", "rate": 3000}, "result": {"double": 0, "half": 300, "overtimeRate": 4500, "pay": 382500, "regular": 7200}}
+{"request": {"group": "finFishLiveIn", "minutes": [3600, 3600, 1800, 1200], "place": "BC", "rate": 2500}, "result": {"double": 0, "half": 600, "overtimeRate": 3750, "pay": 437500, "regular": 9600}}
+{"request": {"group": "finFishLiveIn", "minutes": [3000], "place": "BC", "rate": 2500}, "result": {"double": 0, "half": 600, "overtimeRate": 3750, "pay": 137500, "regular": 2400}}
+{"request": {"group": "oilTruck", "holidays": 1, "minutes": [3000, 2100, 2400], "place": "SK", "rate": 3000}, "result": {"double": 0, "half": 780, "overtimeRate": 4500, "pay": 394500, "regular": 6720}}
+{"request": {"group": "oilTruck", "minutes": [2400, 2400, 2400, 2400, 2400, 2400, 2400, 2400, 2400, 2400, 2400, 2400, 2400, 2400, 2400, 2400, 2400, 2400, 2400, 2400, 2400, 2400, 2400, 2400, 2400, 2400, 3000, 3000, 3000, 3000, 3000, 3000, 3000, 3000, 3000, 3000, 3000, 3000, 3000, 3000, 3000, 3000, 3000, 3000, 3000, 3000, 3000, 3000, 3000, 3000, 3000, 3000], "place": "SK", "rate": 3000}, "result": {"double": 0, "half": 15600, "overtimeRate": 4500, "pay": 7410000, "regular": 124800}}
+{"request": {"minutes": [2880, 2160], "place": "YT", "rate": 2000}, "result": {"double": 0, "half": 240, "overtimeRate": 3000, "pay": 172000, "regular": 4800}}
 {"request": {"minutes": [2220, 2820], "place": "QC", "rate": 2000}, "result": {"double": 0, "half": 240, "overtimeRate": 3000, "pay": 172000, "regular": 4800}}
 {"request": {"days": [660, 780, 540, 300], "place": "BC", "rate": 2000, "scheduled": [600, 720, 480, 240], "weeks": 1}, "result": {"double": 60, "half": 120, "overtimeRate": 3000, "pay": 80000, "regular": 2100}}
 {"request": {"days": [660, 780, 540, 300], "place": "AB", "rate": 2000, "scheduled": [600, 720, 480, 240], "weeks": 1}, "result": {"double": 0, "half": 180, "overtimeRate": 3000, "pay": 79000, "regular": 2100}}

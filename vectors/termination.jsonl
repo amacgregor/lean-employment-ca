@@ -1,0 +1,1081 @@
+{"request": {"days": 20, "months": 0, "place": "CA", "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 20, "months": 0, "place": "CA", "serviceDays": 29, "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 20, "months": 0, "place": "CA", "serviceDays": 29, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": null, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 20, "months": 0, "noticeGiven": 1, "place": "CA", "serviceDays": 29, "weekWage": 53846, "years": 0}, "result": {"employeeWeeks": null, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 1, "place": "CA", "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 1, "place": "CA", "serviceDays": 30, "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 1, "place": "CA", "serviceDays": 30, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": null, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 1, "noticeGiven": 1, "place": "CA", "serviceDays": 30, "weekWage": 53846, "years": 0}, "result": {"employeeWeeks": null, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 29, "months": 2, "place": "CA", "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 29, "months": 2, "place": "CA", "serviceDays": 90, "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 29, "months": 2, "place": "CA", "serviceDays": 90, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": null, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 29, "months": 2, "noticeGiven": 1, "place": "CA", "serviceDays": 90, "weekWage": 53846, "years": 0}, "result": {"employeeWeeks": null, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 3, "place": "CA", "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 3, "place": "CA", "serviceDays": 91, "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 3, "place": "CA", "serviceDays": 91, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": null, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 3, "noticeGiven": 1, "place": "CA", "serviceDays": 91, "weekWage": 53846, "years": 0}, "result": {"employeeWeeks": null, "pay": 53846, "payWeeks": 1, "weeks": 2}}
+{"request": {"days": 1, "months": 3, "place": "CA", "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 1, "months": 3, "place": "CA", "serviceDays": 92, "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 1, "months": 3, "place": "CA", "serviceDays": 92, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": null, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 1, "months": 3, "noticeGiven": 1, "place": "CA", "serviceDays": 92, "weekWage": 53846, "years": 0}, "result": {"employeeWeeks": null, "pay": 53846, "payWeeks": 1, "weeks": 2}}
+{"request": {"days": 0, "months": 6, "place": "CA", "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 6, "place": "CA", "serviceDays": 92, "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 6, "place": "CA", "serviceDays": 92, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": null, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 6, "noticeGiven": 1, "place": "CA", "serviceDays": 92, "weekWage": 53846, "years": 0}, "result": {"employeeWeeks": null, "pay": 53846, "payWeeks": 1, "weeks": 2}}
+{"request": {"days": 31, "months": 11, "place": "CA", "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 31, "months": 11, "place": "CA", "serviceDays": 92, "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 31, "months": 11, "place": "CA", "serviceDays": 92, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": null, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 31, "months": 11, "noticeGiven": 1, "place": "CA", "serviceDays": 92, "weekWage": 53846, "years": 0}, "result": {"employeeWeeks": null, "pay": 53846, "payWeeks": 1, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "CA", "years": 1}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "CA", "weekWage": 80000, "years": 1}, "result": {"employeeWeeks": null, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "noticeGiven": 1, "place": "CA", "weekWage": 53846, "years": 1}, "result": {"employeeWeeks": null, "pay": 53846, "payWeeks": 1, "weeks": 2}}
+{"request": {"days": 1, "months": 0, "place": "CA", "years": 1}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 1, "months": 0, "place": "CA", "weekWage": 80000, "years": 1}, "result": {"employeeWeeks": null, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 1, "months": 0, "noticeGiven": 1, "place": "CA", "weekWage": 53846, "years": 1}, "result": {"employeeWeeks": null, "pay": 53846, "payWeeks": 1, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "CA", "years": 2}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "CA", "weekWage": 80000, "years": 2}, "result": {"employeeWeeks": null, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "noticeGiven": 1, "place": "CA", "weekWage": 53846, "years": 2}, "result": {"employeeWeeks": null, "pay": 53846, "payWeeks": 1, "weeks": 2}}
+{"request": {"days": 0, "months": 11, "place": "CA", "years": 2}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 11, "place": "CA", "weekWage": 80000, "years": 2}, "result": {"employeeWeeks": null, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 11, "noticeGiven": 1, "place": "CA", "weekWage": 53846, "years": 2}, "result": {"employeeWeeks": null, "pay": 53846, "payWeeks": 1, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "CA", "years": 3}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 3, "weeks": 3}}
+{"request": {"days": 0, "months": 0, "place": "CA", "weekWage": 80000, "years": 3}, "result": {"employeeWeeks": null, "pay": 240000, "payWeeks": 3, "weeks": 3}}
+{"request": {"days": 0, "months": 0, "noticeGiven": 1, "place": "CA", "weekWage": 53846, "years": 3}, "result": {"employeeWeeks": null, "pay": 107692, "payWeeks": 2, "weeks": 3}}
+{"request": {"days": 1, "months": 0, "place": "CA", "years": 3}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 3, "weeks": 3}}
+{"request": {"days": 1, "months": 0, "place": "CA", "weekWage": 80000, "years": 3}, "result": {"employeeWeeks": null, "pay": 240000, "payWeeks": 3, "weeks": 3}}
+{"request": {"days": 1, "months": 0, "noticeGiven": 1, "place": "CA", "weekWage": 53846, "years": 3}, "result": {"employeeWeeks": null, "pay": 107692, "payWeeks": 2, "weeks": 3}}
+{"request": {"days": 0, "months": 6, "place": "CA", "years": 4}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 6, "place": "CA", "weekWage": 80000, "years": 4}, "result": {"employeeWeeks": null, "pay": 320000, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 6, "noticeGiven": 1, "place": "CA", "weekWage": 53846, "years": 4}, "result": {"employeeWeeks": null, "pay": 161538, "payWeeks": 3, "weeks": 4}}
+{"request": {"days": 0, "months": 0, "place": "CA", "years": 5}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 5, "weeks": 5}}
+{"request": {"days": 0, "months": 0, "place": "CA", "weekWage": 80000, "years": 5}, "result": {"employeeWeeks": null, "pay": 400000, "payWeeks": 5, "weeks": 5}}
+{"request": {"days": 0, "months": 0, "noticeGiven": 1, "place": "CA", "weekWage": 53846, "years": 5}, "result": {"employeeWeeks": null, "pay": 215384, "payWeeks": 4, "weeks": 5}}
+{"request": {"days": 1, "months": 0, "place": "CA", "years": 5}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 5, "weeks": 5}}
+{"request": {"days": 1, "months": 0, "place": "CA", "weekWage": 80000, "years": 5}, "result": {"employeeWeeks": null, "pay": 400000, "payWeeks": 5, "weeks": 5}}
+{"request": {"days": 1, "months": 0, "noticeGiven": 1, "place": "CA", "weekWage": 53846, "years": 5}, "result": {"employeeWeeks": null, "pay": 215384, "payWeeks": 4, "weeks": 5}}
+{"request": {"days": 0, "months": 0, "place": "CA", "years": 6}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 0, "months": 0, "place": "CA", "weekWage": 80000, "years": 6}, "result": {"employeeWeeks": null, "pay": 480000, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 0, "months": 0, "noticeGiven": 1, "place": "CA", "weekWage": 53846, "years": 6}, "result": {"employeeWeeks": null, "pay": 269230, "payWeeks": 5, "weeks": 6}}
+{"request": {"days": 14, "months": 9, "place": "CA", "years": 7}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 7, "weeks": 7}}
+{"request": {"days": 14, "months": 9, "place": "CA", "weekWage": 80000, "years": 7}, "result": {"employeeWeeks": null, "pay": 560000, "payWeeks": 7, "weeks": 7}}
+{"request": {"days": 14, "months": 9, "noticeGiven": 1, "place": "CA", "weekWage": 53846, "years": 7}, "result": {"employeeWeeks": null, "pay": 323076, "payWeeks": 6, "weeks": 7}}
+{"request": {"days": 0, "months": 0, "place": "CA", "years": 8}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "CA", "weekWage": 80000, "years": 8}, "result": {"employeeWeeks": null, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "noticeGiven": 1, "place": "CA", "weekWage": 53846, "years": 8}, "result": {"employeeWeeks": null, "pay": 376922, "payWeeks": 7, "weeks": 8}}
+{"request": {"days": 1, "months": 0, "place": "CA", "years": 8}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 1, "months": 0, "place": "CA", "weekWage": 80000, "years": 8}, "result": {"employeeWeeks": null, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 1, "months": 0, "noticeGiven": 1, "place": "CA", "weekWage": 53846, "years": 8}, "result": {"employeeWeeks": null, "pay": 376922, "payWeeks": 7, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "CA", "years": 10}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "CA", "weekWage": 80000, "years": 10}, "result": {"employeeWeeks": null, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "noticeGiven": 1, "place": "CA", "weekWage": 53846, "years": 10}, "result": {"employeeWeeks": null, "pay": 376922, "payWeeks": 7, "weeks": 8}}
+{"request": {"days": 1, "months": 0, "place": "CA", "years": 10}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 1, "months": 0, "place": "CA", "weekWage": 80000, "years": 10}, "result": {"employeeWeeks": null, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 1, "months": 0, "noticeGiven": 1, "place": "CA", "weekWage": 53846, "years": 10}, "result": {"employeeWeeks": null, "pay": 376922, "payWeeks": 7, "weeks": 8}}
+{"request": {"days": 0, "months": 11, "place": "CA", "years": 14}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 11, "place": "CA", "weekWage": 80000, "years": 14}, "result": {"employeeWeeks": null, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 11, "noticeGiven": 1, "place": "CA", "weekWage": 53846, "years": 14}, "result": {"employeeWeeks": null, "pay": 376922, "payWeeks": 7, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "CA", "years": 15}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "CA", "weekWage": 80000, "years": 15}, "result": {"employeeWeeks": null, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "noticeGiven": 1, "place": "CA", "weekWage": 53846, "years": 15}, "result": {"employeeWeeks": null, "pay": 376922, "payWeeks": 7, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "CA", "years": 30}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "CA", "weekWage": 80000, "years": 30}, "result": {"employeeWeeks": null, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "noticeGiven": 1, "place": "CA", "weekWage": 53846, "years": 30}, "result": {"employeeWeeks": null, "pay": 376922, "payWeeks": 7, "weeks": 8}}
+{"request": {"days": 20, "months": 0, "place": "AB", "serviceDays": 29, "years": 0}, "result": {"employeeWeeks": 0, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 20, "months": 0, "place": "AB", "serviceDays": 29, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": 0, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 20, "months": 0, "noticeGiven": 1, "place": "AB", "serviceDays": 29, "weekWage": 53846, "years": 0}, "result": {"employeeWeeks": 0, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 20, "months": 0, "place": "AB", "serviceDays": 29, "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 0}, "result": {"employeeWeeks": 0, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 20, "months": 0, "place": "AB", "serviceDays": 29, "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 0}, "result": {"employeeWeeks": 0, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 1, "place": "AB", "serviceDays": 30, "years": 0}, "result": {"employeeWeeks": 0, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 1, "place": "AB", "serviceDays": 30, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": 0, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 1, "noticeGiven": 1, "place": "AB", "serviceDays": 30, "weekWage": 53846, "years": 0}, "result": {"employeeWeeks": 0, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 1, "place": "AB", "serviceDays": 30, "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 0}, "result": {"employeeWeeks": 0, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 1, "place": "AB", "serviceDays": 30, "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 0}, "result": {"employeeWeeks": 0, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 29, "months": 2, "place": "AB", "serviceDays": 90, "years": 0}, "result": {"employeeWeeks": 0, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 29, "months": 2, "place": "AB", "serviceDays": 90, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": 0, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 29, "months": 2, "noticeGiven": 1, "place": "AB", "serviceDays": 90, "weekWage": 53846, "years": 0}, "result": {"employeeWeeks": 0, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 29, "months": 2, "place": "AB", "serviceDays": 90, "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 0}, "result": {"employeeWeeks": 0, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 29, "months": 2, "place": "AB", "serviceDays": 90, "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 0}, "result": {"employeeWeeks": 0, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 3, "place": "AB", "serviceDays": 91, "years": 0}, "result": {"employeeWeeks": 1, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 3, "place": "AB", "serviceDays": 91, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": 1, "pay": 80000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 3, "noticeGiven": 1, "place": "AB", "serviceDays": 91, "weekWage": 53846, "years": 0}, "result": {"employeeWeeks": 1, "pay": 0, "payWeeks": 0, "weeks": 1}}
+{"request": {"days": 0, "months": 3, "place": "AB", "serviceDays": 91, "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 0}, "result": {"employeeWeeks": 1, "pay": 61250, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 3, "place": "AB", "serviceDays": 91, "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 0}, "result": {"employeeWeeks": 1, "pay": 18000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 1, "months": 3, "place": "AB", "serviceDays": 92, "years": 0}, "result": {"employeeWeeks": 1, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 1, "months": 3, "place": "AB", "serviceDays": 92, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": 1, "pay": 80000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 1, "months": 3, "noticeGiven": 1, "place": "AB", "serviceDays": 92, "weekWage": 53846, "years": 0}, "result": {"employeeWeeks": 1, "pay": 0, "payWeeks": 0, "weeks": 1}}
+{"request": {"days": 1, "months": 3, "place": "AB", "serviceDays": 92, "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 0}, "result": {"employeeWeeks": 1, "pay": 61250, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 1, "months": 3, "place": "AB", "serviceDays": 92, "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 0}, "result": {"employeeWeeks": 1, "pay": 18000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 6, "place": "AB", "serviceDays": 92, "years": 0}, "result": {"employeeWeeks": 1, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 6, "place": "AB", "serviceDays": 92, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": 1, "pay": 80000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 6, "noticeGiven": 1, "place": "AB", "serviceDays": 92, "weekWage": 53846, "years": 0}, "result": {"employeeWeeks": 1, "pay": 0, "payWeeks": 0, "weeks": 1}}
+{"request": {"days": 0, "months": 6, "place": "AB", "serviceDays": 92, "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 0}, "result": {"employeeWeeks": 1, "pay": 61250, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 6, "place": "AB", "serviceDays": 92, "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 0}, "result": {"employeeWeeks": 1, "pay": 18000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 31, "months": 11, "place": "AB", "serviceDays": 92, "years": 0}, "result": {"employeeWeeks": 1, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 31, "months": 11, "place": "AB", "serviceDays": 92, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": 1, "pay": 80000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 31, "months": 11, "noticeGiven": 1, "place": "AB", "serviceDays": 92, "weekWage": 53846, "years": 0}, "result": {"employeeWeeks": 1, "pay": 0, "payWeeks": 0, "weeks": 1}}
+{"request": {"days": 31, "months": 11, "place": "AB", "serviceDays": 92, "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 0}, "result": {"employeeWeeks": 1, "pay": 61250, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 31, "months": 11, "place": "AB", "serviceDays": 92, "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 0}, "result": {"employeeWeeks": 1, "pay": 18000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 0, "place": "AB", "years": 1}, "result": {"employeeWeeks": 1, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 0, "place": "AB", "weekWage": 80000, "years": 1}, "result": {"employeeWeeks": 1, "pay": 80000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 0, "noticeGiven": 1, "place": "AB", "weekWage": 53846, "years": 1}, "result": {"employeeWeeks": 1, "pay": 0, "payWeeks": 0, "weeks": 1}}
+{"request": {"days": 0, "months": 0, "place": "AB", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 1}, "result": {"employeeWeeks": 1, "pay": 61250, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 0, "place": "AB", "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 1}, "result": {"employeeWeeks": 1, "pay": 18000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 1, "months": 0, "place": "AB", "years": 1}, "result": {"employeeWeeks": 1, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 1, "months": 0, "place": "AB", "weekWage": 80000, "years": 1}, "result": {"employeeWeeks": 1, "pay": 80000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 1, "months": 0, "noticeGiven": 1, "place": "AB", "weekWage": 53846, "years": 1}, "result": {"employeeWeeks": 1, "pay": 0, "payWeeks": 0, "weeks": 1}}
+{"request": {"days": 1, "months": 0, "place": "AB", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 1}, "result": {"employeeWeeks": 1, "pay": 61250, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 1, "months": 0, "place": "AB", "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 1}, "result": {"employeeWeeks": 1, "pay": 18000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 0, "place": "AB", "years": 2}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "AB", "weekWage": 80000, "years": 2}, "result": {"employeeWeeks": 2, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "noticeGiven": 1, "place": "AB", "weekWage": 53846, "years": 2}, "result": {"employeeWeeks": 2, "pay": 53846, "payWeeks": 1, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "AB", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 2}, "result": {"employeeWeeks": 2, "pay": 122500, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "AB", "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 2}, "result": {"employeeWeeks": 2, "pay": 36000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 11, "place": "AB", "years": 2}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 11, "place": "AB", "weekWage": 80000, "years": 2}, "result": {"employeeWeeks": 2, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 11, "noticeGiven": 1, "place": "AB", "weekWage": 53846, "years": 2}, "result": {"employeeWeeks": 2, "pay": 53846, "payWeeks": 1, "weeks": 2}}
+{"request": {"days": 0, "months": 11, "place": "AB", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 2}, "result": {"employeeWeeks": 2, "pay": 122500, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 11, "place": "AB", "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 2}, "result": {"employeeWeeks": 2, "pay": 36000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "AB", "years": 3}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "AB", "weekWage": 80000, "years": 3}, "result": {"employeeWeeks": 2, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "noticeGiven": 1, "place": "AB", "weekWage": 53846, "years": 3}, "result": {"employeeWeeks": 2, "pay": 53846, "payWeeks": 1, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "AB", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 3}, "result": {"employeeWeeks": 2, "pay": 122500, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "AB", "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 3}, "result": {"employeeWeeks": 2, "pay": 36000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 1, "months": 0, "place": "AB", "years": 3}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 1, "months": 0, "place": "AB", "weekWage": 80000, "years": 3}, "result": {"employeeWeeks": 2, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 1, "months": 0, "noticeGiven": 1, "place": "AB", "weekWage": 53846, "years": 3}, "result": {"employeeWeeks": 2, "pay": 53846, "payWeeks": 1, "weeks": 2}}
+{"request": {"days": 1, "months": 0, "place": "AB", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 3}, "result": {"employeeWeeks": 2, "pay": 122500, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 1, "months": 0, "place": "AB", "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 3}, "result": {"employeeWeeks": 2, "pay": 36000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 6, "place": "AB", "years": 4}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 6, "place": "AB", "weekWage": 80000, "years": 4}, "result": {"employeeWeeks": 2, "pay": 320000, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 6, "noticeGiven": 1, "place": "AB", "weekWage": 53846, "years": 4}, "result": {"employeeWeeks": 2, "pay": 161538, "payWeeks": 3, "weeks": 4}}
+{"request": {"days": 0, "months": 6, "place": "AB", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 4}, "result": {"employeeWeeks": 2, "pay": 245001, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 6, "place": "AB", "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 4}, "result": {"employeeWeeks": 2, "pay": 72000, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 0, "place": "AB", "years": 5}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 0, "place": "AB", "weekWage": 80000, "years": 5}, "result": {"employeeWeeks": 2, "pay": 320000, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 0, "noticeGiven": 1, "place": "AB", "weekWage": 53846, "years": 5}, "result": {"employeeWeeks": 2, "pay": 161538, "payWeeks": 3, "weeks": 4}}
+{"request": {"days": 0, "months": 0, "place": "AB", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 5}, "result": {"employeeWeeks": 2, "pay": 245001, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 0, "place": "AB", "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 5}, "result": {"employeeWeeks": 2, "pay": 72000, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 1, "months": 0, "place": "AB", "years": 5}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 1, "months": 0, "place": "AB", "weekWage": 80000, "years": 5}, "result": {"employeeWeeks": 2, "pay": 320000, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 1, "months": 0, "noticeGiven": 1, "place": "AB", "weekWage": 53846, "years": 5}, "result": {"employeeWeeks": 2, "pay": 161538, "payWeeks": 3, "weeks": 4}}
+{"request": {"days": 1, "months": 0, "place": "AB", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 5}, "result": {"employeeWeeks": 2, "pay": 245001, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 1, "months": 0, "place": "AB", "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 5}, "result": {"employeeWeeks": 2, "pay": 72000, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 0, "place": "AB", "years": 6}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 5, "weeks": 5}}
+{"request": {"days": 0, "months": 0, "place": "AB", "weekWage": 80000, "years": 6}, "result": {"employeeWeeks": 2, "pay": 400000, "payWeeks": 5, "weeks": 5}}
+{"request": {"days": 0, "months": 0, "noticeGiven": 1, "place": "AB", "weekWage": 53846, "years": 6}, "result": {"employeeWeeks": 2, "pay": 215384, "payWeeks": 4, "weeks": 5}}
+{"request": {"days": 0, "months": 0, "place": "AB", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 6}, "result": {"employeeWeeks": 2, "pay": 306251, "payWeeks": 5, "weeks": 5}}
+{"request": {"days": 0, "months": 0, "place": "AB", "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 6}, "result": {"employeeWeeks": 2, "pay": 90000, "payWeeks": 5, "weeks": 5}}
+{"request": {"days": 14, "months": 9, "place": "AB", "years": 7}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 5, "weeks": 5}}
+{"request": {"days": 14, "months": 9, "place": "AB", "weekWage": 80000, "years": 7}, "result": {"employeeWeeks": 2, "pay": 400000, "payWeeks": 5, "weeks": 5}}
+{"request": {"days": 14, "months": 9, "noticeGiven": 1, "place": "AB", "weekWage": 53846, "years": 7}, "result": {"employeeWeeks": 2, "pay": 215384, "payWeeks": 4, "weeks": 5}}
+{"request": {"days": 14, "months": 9, "place": "AB", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 7}, "result": {"employeeWeeks": 2, "pay": 306251, "payWeeks": 5, "weeks": 5}}
+{"request": {"days": 14, "months": 9, "place": "AB", "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 7}, "result": {"employeeWeeks": 2, "pay": 90000, "payWeeks": 5, "weeks": 5}}
+{"request": {"days": 0, "months": 0, "place": "AB", "years": 8}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 0, "months": 0, "place": "AB", "weekWage": 80000, "years": 8}, "result": {"employeeWeeks": 2, "pay": 480000, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 0, "months": 0, "noticeGiven": 1, "place": "AB", "weekWage": 53846, "years": 8}, "result": {"employeeWeeks": 2, "pay": 269230, "payWeeks": 5, "weeks": 6}}
+{"request": {"days": 0, "months": 0, "place": "AB", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 8}, "result": {"employeeWeeks": 2, "pay": 367501, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 0, "months": 0, "place": "AB", "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 8}, "result": {"employeeWeeks": 2, "pay": 108000, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 1, "months": 0, "place": "AB", "years": 8}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 1, "months": 0, "place": "AB", "weekWage": 80000, "years": 8}, "result": {"employeeWeeks": 2, "pay": 480000, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 1, "months": 0, "noticeGiven": 1, "place": "AB", "weekWage": 53846, "years": 8}, "result": {"employeeWeeks": 2, "pay": 269230, "payWeeks": 5, "weeks": 6}}
+{"request": {"days": 1, "months": 0, "place": "AB", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 8}, "result": {"employeeWeeks": 2, "pay": 367501, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 1, "months": 0, "place": "AB", "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 8}, "result": {"employeeWeeks": 2, "pay": 108000, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 0, "months": 0, "place": "AB", "years": 10}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "AB", "weekWage": 80000, "years": 10}, "result": {"employeeWeeks": 2, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "noticeGiven": 1, "place": "AB", "weekWage": 53846, "years": 10}, "result": {"employeeWeeks": 2, "pay": 376922, "payWeeks": 7, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "AB", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 10}, "result": {"employeeWeeks": 2, "pay": 490001, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "AB", "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 10}, "result": {"employeeWeeks": 2, "pay": 144000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 1, "months": 0, "place": "AB", "years": 10}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 1, "months": 0, "place": "AB", "weekWage": 80000, "years": 10}, "result": {"employeeWeeks": 2, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 1, "months": 0, "noticeGiven": 1, "place": "AB", "weekWage": 53846, "years": 10}, "result": {"employeeWeeks": 2, "pay": 376922, "payWeeks": 7, "weeks": 8}}
+{"request": {"days": 1, "months": 0, "place": "AB", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 10}, "result": {"employeeWeeks": 2, "pay": 490001, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 1, "months": 0, "place": "AB", "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 10}, "result": {"employeeWeeks": 2, "pay": 144000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 11, "place": "AB", "years": 14}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 11, "place": "AB", "weekWage": 80000, "years": 14}, "result": {"employeeWeeks": 2, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 11, "noticeGiven": 1, "place": "AB", "weekWage": 53846, "years": 14}, "result": {"employeeWeeks": 2, "pay": 376922, "payWeeks": 7, "weeks": 8}}
+{"request": {"days": 0, "months": 11, "place": "AB", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 14}, "result": {"employeeWeeks": 2, "pay": 490001, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 11, "place": "AB", "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 14}, "result": {"employeeWeeks": 2, "pay": 144000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "AB", "years": 15}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "AB", "weekWage": 80000, "years": 15}, "result": {"employeeWeeks": 2, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "noticeGiven": 1, "place": "AB", "weekWage": 53846, "years": 15}, "result": {"employeeWeeks": 2, "pay": 376922, "payWeeks": 7, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "AB", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 15}, "result": {"employeeWeeks": 2, "pay": 490001, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "AB", "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 15}, "result": {"employeeWeeks": 2, "pay": 144000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "AB", "years": 30}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "AB", "weekWage": 80000, "years": 30}, "result": {"employeeWeeks": 2, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "noticeGiven": 1, "place": "AB", "weekWage": 53846, "years": 30}, "result": {"employeeWeeks": 2, "pay": 376922, "payWeeks": 7, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "AB", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 30}, "result": {"employeeWeeks": 2, "pay": 490001, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "AB", "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 30}, "result": {"employeeWeeks": 2, "pay": 144000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 20, "months": 0, "place": "BC", "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 20, "months": 0, "place": "BC", "serviceDays": 29, "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 20, "months": 0, "place": "BC", "serviceDays": 29, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": null, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 20, "months": 0, "noticeGiven": 1, "place": "BC", "serviceDays": 29, "weekWage": 53846, "years": 0}, "result": {"employeeWeeks": null, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 20, "months": 0, "place": "BC", "serviceDays": 29, "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 0}, "result": {"employeeWeeks": null, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 1, "place": "BC", "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 1, "place": "BC", "serviceDays": 30, "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 1, "place": "BC", "serviceDays": 30, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": null, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 1, "noticeGiven": 1, "place": "BC", "serviceDays": 30, "weekWage": 53846, "years": 0}, "result": {"employeeWeeks": null, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 1, "place": "BC", "serviceDays": 30, "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 0}, "result": {"employeeWeeks": null, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 29, "months": 2, "place": "BC", "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 29, "months": 2, "place": "BC", "serviceDays": 90, "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 29, "months": 2, "place": "BC", "serviceDays": 90, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": null, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 29, "months": 2, "noticeGiven": 1, "place": "BC", "serviceDays": 90, "weekWage": 53846, "years": 0}, "result": {"employeeWeeks": null, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 29, "months": 2, "place": "BC", "serviceDays": 90, "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 0}, "result": {"employeeWeeks": null, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 3, "place": "BC", "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 3, "place": "BC", "serviceDays": 91, "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 3, "place": "BC", "serviceDays": 91, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": null, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 3, "noticeGiven": 1, "place": "BC", "serviceDays": 91, "weekWage": 53846, "years": 0}, "result": {"employeeWeeks": null, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 3, "place": "BC", "serviceDays": 91, "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 0}, "result": {"employeeWeeks": null, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 1, "months": 3, "place": "BC", "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 1, "months": 3, "place": "BC", "serviceDays": 92, "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 1, "months": 3, "place": "BC", "serviceDays": 92, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": null, "pay": 80000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 1, "months": 3, "noticeGiven": 1, "place": "BC", "serviceDays": 92, "weekWage": 53846, "years": 0}, "result": {"employeeWeeks": null, "pay": 0, "payWeeks": 0, "weeks": 1}}
+{"request": {"days": 1, "months": 3, "place": "BC", "serviceDays": 92, "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 0}, "result": {"employeeWeeks": null, "pay": 61250, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 6, "place": "BC", "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 6, "place": "BC", "serviceDays": 92, "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 6, "place": "BC", "serviceDays": 92, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": null, "pay": 80000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 6, "noticeGiven": 1, "place": "BC", "serviceDays": 92, "weekWage": 53846, "years": 0}, "result": {"employeeWeeks": null, "pay": 0, "payWeeks": 0, "weeks": 1}}
+{"request": {"days": 0, "months": 6, "place": "BC", "serviceDays": 92, "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 0}, "result": {"employeeWeeks": null, "pay": 61250, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 31, "months": 11, "place": "BC", "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 31, "months": 11, "place": "BC", "serviceDays": 92, "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 31, "months": 11, "place": "BC", "serviceDays": 92, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": null, "pay": 80000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 31, "months": 11, "noticeGiven": 1, "place": "BC", "serviceDays": 92, "weekWage": 53846, "years": 0}, "result": {"employeeWeeks": null, "pay": 0, "payWeeks": 0, "weeks": 1}}
+{"request": {"days": 31, "months": 11, "place": "BC", "serviceDays": 92, "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 0}, "result": {"employeeWeeks": null, "pay": 61250, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 0, "place": "BC", "years": 1}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 0, "place": "BC", "weekWage": 80000, "years": 1}, "result": {"employeeWeeks": null, "pay": 80000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 0, "noticeGiven": 1, "place": "BC", "weekWage": 53846, "years": 1}, "result": {"employeeWeeks": null, "pay": 0, "payWeeks": 0, "weeks": 1}}
+{"request": {"days": 0, "months": 0, "place": "BC", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 1}, "result": {"employeeWeeks": null, "pay": 61250, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 1, "months": 0, "place": "BC", "years": 1}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 1, "months": 0, "place": "BC", "weekWage": 80000, "years": 1}, "result": {"employeeWeeks": null, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 1, "months": 0, "noticeGiven": 1, "place": "BC", "weekWage": 53846, "years": 1}, "result": {"employeeWeeks": null, "pay": 53846, "payWeeks": 1, "weeks": 2}}
+{"request": {"days": 1, "months": 0, "place": "BC", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 1}, "result": {"employeeWeeks": null, "pay": 122500, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "BC", "years": 2}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "BC", "weekWage": 80000, "years": 2}, "result": {"employeeWeeks": null, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "noticeGiven": 1, "place": "BC", "weekWage": 53846, "years": 2}, "result": {"employeeWeeks": null, "pay": 53846, "payWeeks": 1, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "BC", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 2}, "result": {"employeeWeeks": null, "pay": 122500, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 11, "place": "BC", "years": 2}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 11, "place": "BC", "weekWage": 80000, "years": 2}, "result": {"employeeWeeks": null, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 11, "noticeGiven": 1, "place": "BC", "weekWage": 53846, "years": 2}, "result": {"employeeWeeks": null, "pay": 53846, "payWeeks": 1, "weeks": 2}}
+{"request": {"days": 0, "months": 11, "place": "BC", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 2}, "result": {"employeeWeeks": null, "pay": 122500, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "BC", "years": 3}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "BC", "weekWage": 80000, "years": 3}, "result": {"employeeWeeks": null, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "noticeGiven": 1, "place": "BC", "weekWage": 53846, "years": 3}, "result": {"employeeWeeks": null, "pay": 53846, "payWeeks": 1, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "BC", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 3}, "result": {"employeeWeeks": null, "pay": 122500, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 1, "months": 0, "place": "BC", "years": 3}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 3, "weeks": 3}}
+{"request": {"days": 1, "months": 0, "place": "BC", "weekWage": 80000, "years": 3}, "result": {"employeeWeeks": null, "pay": 240000, "payWeeks": 3, "weeks": 3}}
+{"request": {"days": 1, "months": 0, "noticeGiven": 1, "place": "BC", "weekWage": 53846, "years": 3}, "result": {"employeeWeeks": null, "pay": 107692, "payWeeks": 2, "weeks": 3}}
+{"request": {"days": 1, "months": 0, "place": "BC", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 3}, "result": {"employeeWeeks": null, "pay": 183750, "payWeeks": 3, "weeks": 3}}
+{"request": {"days": 0, "months": 6, "place": "BC", "years": 4}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 6, "place": "BC", "weekWage": 80000, "years": 4}, "result": {"employeeWeeks": null, "pay": 320000, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 6, "noticeGiven": 1, "place": "BC", "weekWage": 53846, "years": 4}, "result": {"employeeWeeks": null, "pay": 161538, "payWeeks": 3, "weeks": 4}}
+{"request": {"days": 0, "months": 6, "place": "BC", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 4}, "result": {"employeeWeeks": null, "pay": 245001, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 0, "place": "BC", "years": 5}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 0, "place": "BC", "weekWage": 80000, "years": 5}, "result": {"employeeWeeks": null, "pay": 320000, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 0, "noticeGiven": 1, "place": "BC", "weekWage": 53846, "years": 5}, "result": {"employeeWeeks": null, "pay": 161538, "payWeeks": 3, "weeks": 4}}
+{"request": {"days": 0, "months": 0, "place": "BC", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 5}, "result": {"employeeWeeks": null, "pay": 245001, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 1, "months": 0, "place": "BC", "years": 5}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 5, "weeks": 5}}
+{"request": {"days": 1, "months": 0, "place": "BC", "weekWage": 80000, "years": 5}, "result": {"employeeWeeks": null, "pay": 400000, "payWeeks": 5, "weeks": 5}}
+{"request": {"days": 1, "months": 0, "noticeGiven": 1, "place": "BC", "weekWage": 53846, "years": 5}, "result": {"employeeWeeks": null, "pay": 215384, "payWeeks": 4, "weeks": 5}}
+{"request": {"days": 1, "months": 0, "place": "BC", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 5}, "result": {"employeeWeeks": null, "pay": 306251, "payWeeks": 5, "weeks": 5}}
+{"request": {"days": 0, "months": 0, "place": "BC", "years": 6}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 5, "weeks": 5}}
+{"request": {"days": 0, "months": 0, "place": "BC", "weekWage": 80000, "years": 6}, "result": {"employeeWeeks": null, "pay": 400000, "payWeeks": 5, "weeks": 5}}
+{"request": {"days": 0, "months": 0, "noticeGiven": 1, "place": "BC", "weekWage": 53846, "years": 6}, "result": {"employeeWeeks": null, "pay": 215384, "payWeeks": 4, "weeks": 5}}
+{"request": {"days": 0, "months": 0, "place": "BC", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 6}, "result": {"employeeWeeks": null, "pay": 306251, "payWeeks": 5, "weeks": 5}}
+{"request": {"days": 14, "months": 9, "place": "BC", "years": 7}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 7, "weeks": 7}}
+{"request": {"days": 14, "months": 9, "place": "BC", "weekWage": 80000, "years": 7}, "result": {"employeeWeeks": null, "pay": 560000, "payWeeks": 7, "weeks": 7}}
+{"request": {"days": 14, "months": 9, "noticeGiven": 1, "place": "BC", "weekWage": 53846, "years": 7}, "result": {"employeeWeeks": null, "pay": 323076, "payWeeks": 6, "weeks": 7}}
+{"request": {"days": 14, "months": 9, "place": "BC", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 7}, "result": {"employeeWeeks": null, "pay": 428751, "payWeeks": 7, "weeks": 7}}
+{"request": {"days": 0, "months": 0, "place": "BC", "years": 8}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 7, "weeks": 7}}
+{"request": {"days": 0, "months": 0, "place": "BC", "weekWage": 80000, "years": 8}, "result": {"employeeWeeks": null, "pay": 560000, "payWeeks": 7, "weeks": 7}}
+{"request": {"days": 0, "months": 0, "noticeGiven": 1, "place": "BC", "weekWage": 53846, "years": 8}, "result": {"employeeWeeks": null, "pay": 323076, "payWeeks": 6, "weeks": 7}}
+{"request": {"days": 0, "months": 0, "place": "BC", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 8}, "result": {"employeeWeeks": null, "pay": 428751, "payWeeks": 7, "weeks": 7}}
+{"request": {"days": 1, "months": 0, "place": "BC", "years": 8}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 1, "months": 0, "place": "BC", "weekWage": 80000, "years": 8}, "result": {"employeeWeeks": null, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 1, "months": 0, "noticeGiven": 1, "place": "BC", "weekWage": 53846, "years": 8}, "result": {"employeeWeeks": null, "pay": 376922, "payWeeks": 7, "weeks": 8}}
+{"request": {"days": 1, "months": 0, "place": "BC", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 8}, "result": {"employeeWeeks": null, "pay": 490001, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "BC", "years": 10}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "BC", "weekWage": 80000, "years": 10}, "result": {"employeeWeeks": null, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "noticeGiven": 1, "place": "BC", "weekWage": 53846, "years": 10}, "result": {"employeeWeeks": null, "pay": 376922, "payWeeks": 7, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "BC", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 10}, "result": {"employeeWeeks": null, "pay": 490001, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 1, "months": 0, "place": "BC", "years": 10}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 1, "months": 0, "place": "BC", "weekWage": 80000, "years": 10}, "result": {"employeeWeeks": null, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 1, "months": 0, "noticeGiven": 1, "place": "BC", "weekWage": 53846, "years": 10}, "result": {"employeeWeeks": null, "pay": 376922, "payWeeks": 7, "weeks": 8}}
+{"request": {"days": 1, "months": 0, "place": "BC", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 10}, "result": {"employeeWeeks": null, "pay": 490001, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 11, "place": "BC", "years": 14}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 11, "place": "BC", "weekWage": 80000, "years": 14}, "result": {"employeeWeeks": null, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 11, "noticeGiven": 1, "place": "BC", "weekWage": 53846, "years": 14}, "result": {"employeeWeeks": null, "pay": 376922, "payWeeks": 7, "weeks": 8}}
+{"request": {"days": 0, "months": 11, "place": "BC", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 14}, "result": {"employeeWeeks": null, "pay": 490001, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "BC", "years": 15}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "BC", "weekWage": 80000, "years": 15}, "result": {"employeeWeeks": null, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "noticeGiven": 1, "place": "BC", "weekWage": 53846, "years": 15}, "result": {"employeeWeeks": null, "pay": 376922, "payWeeks": 7, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "BC", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 15}, "result": {"employeeWeeks": null, "pay": 490001, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "BC", "years": 30}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "BC", "weekWage": 80000, "years": 30}, "result": {"employeeWeeks": null, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "noticeGiven": 1, "place": "BC", "weekWage": 53846, "years": 30}, "result": {"employeeWeeks": null, "pay": 376922, "payWeeks": 7, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "BC", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 30}, "result": {"employeeWeeks": null, "pay": 490001, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 20, "months": 0, "place": "MB", "serviceDays": 29, "years": 0}, "result": {"employeeWeeks": 0, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 20, "months": 0, "place": "MB", "serviceDays": 29, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": 0, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 20, "months": 0, "noticeGiven": 1, "place": "MB", "serviceDays": 29, "weekWage": 53846, "years": 0}, "result": {"employeeWeeks": 0, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 1, "place": "MB", "serviceDays": 30, "years": 0}, "result": {"employeeWeeks": 1, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 1, "place": "MB", "serviceDays": 30, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": 1, "pay": 80000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 1, "noticeGiven": 1, "place": "MB", "serviceDays": 30, "weekWage": 53846, "years": 0}, "result": {"employeeWeeks": 1, "pay": 0, "payWeeks": 0, "weeks": 1}}
+{"request": {"days": 29, "months": 2, "place": "MB", "serviceDays": 90, "years": 0}, "result": {"employeeWeeks": 1, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 29, "months": 2, "place": "MB", "serviceDays": 90, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": 1, "pay": 80000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 29, "months": 2, "noticeGiven": 1, "place": "MB", "serviceDays": 90, "weekWage": 53846, "years": 0}, "result": {"employeeWeeks": 1, "pay": 0, "payWeeks": 0, "weeks": 1}}
+{"request": {"days": 0, "months": 3, "place": "MB", "serviceDays": 91, "years": 0}, "result": {"employeeWeeks": 1, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 3, "place": "MB", "serviceDays": 91, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": 1, "pay": 80000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 3, "noticeGiven": 1, "place": "MB", "serviceDays": 91, "weekWage": 53846, "years": 0}, "result": {"employeeWeeks": 1, "pay": 0, "payWeeks": 0, "weeks": 1}}
+{"request": {"days": 1, "months": 3, "place": "MB", "serviceDays": 92, "years": 0}, "result": {"employeeWeeks": 1, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 1, "months": 3, "place": "MB", "serviceDays": 92, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": 1, "pay": 80000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 1, "months": 3, "noticeGiven": 1, "place": "MB", "serviceDays": 92, "weekWage": 53846, "years": 0}, "result": {"employeeWeeks": 1, "pay": 0, "payWeeks": 0, "weeks": 1}}
+{"request": {"days": 0, "months": 6, "place": "MB", "serviceDays": 92, "years": 0}, "result": {"employeeWeeks": 1, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 6, "place": "MB", "serviceDays": 92, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": 1, "pay": 80000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 6, "noticeGiven": 1, "place": "MB", "serviceDays": 92, "weekWage": 53846, "years": 0}, "result": {"employeeWeeks": 1, "pay": 0, "payWeeks": 0, "weeks": 1}}
+{"request": {"days": 31, "months": 11, "place": "MB", "serviceDays": 92, "years": 0}, "result": {"employeeWeeks": 1, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 31, "months": 11, "place": "MB", "serviceDays": 92, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": 1, "pay": 80000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 31, "months": 11, "noticeGiven": 1, "place": "MB", "serviceDays": 92, "weekWage": 53846, "years": 0}, "result": {"employeeWeeks": 1, "pay": 0, "payWeeks": 0, "weeks": 1}}
+{"request": {"days": 0, "months": 0, "place": "MB", "years": 1}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "MB", "weekWage": 80000, "years": 1}, "result": {"employeeWeeks": 2, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "noticeGiven": 1, "place": "MB", "weekWage": 53846, "years": 1}, "result": {"employeeWeeks": 2, "pay": 53846, "payWeeks": 1, "weeks": 2}}
+{"request": {"days": 1, "months": 0, "place": "MB", "years": 1}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 1, "months": 0, "place": "MB", "weekWage": 80000, "years": 1}, "result": {"employeeWeeks": 2, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 1, "months": 0, "noticeGiven": 1, "place": "MB", "weekWage": 53846, "years": 1}, "result": {"employeeWeeks": 2, "pay": 53846, "payWeeks": 1, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "MB", "years": 2}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "MB", "weekWage": 80000, "years": 2}, "result": {"employeeWeeks": 2, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "noticeGiven": 1, "place": "MB", "weekWage": 53846, "years": 2}, "result": {"employeeWeeks": 2, "pay": 53846, "payWeeks": 1, "weeks": 2}}
+{"request": {"days": 0, "months": 11, "place": "MB", "years": 2}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 11, "place": "MB", "weekWage": 80000, "years": 2}, "result": {"employeeWeeks": 2, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 11, "noticeGiven": 1, "place": "MB", "weekWage": 53846, "years": 2}, "result": {"employeeWeeks": 2, "pay": 53846, "payWeeks": 1, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "MB", "years": 3}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 0, "place": "MB", "weekWage": 80000, "years": 3}, "result": {"employeeWeeks": 2, "pay": 320000, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 0, "noticeGiven": 1, "place": "MB", "weekWage": 53846, "years": 3}, "result": {"employeeWeeks": 2, "pay": 161538, "payWeeks": 3, "weeks": 4}}
+{"request": {"days": 1, "months": 0, "place": "MB", "years": 3}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 1, "months": 0, "place": "MB", "weekWage": 80000, "years": 3}, "result": {"employeeWeeks": 2, "pay": 320000, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 1, "months": 0, "noticeGiven": 1, "place": "MB", "weekWage": 53846, "years": 3}, "result": {"employeeWeeks": 2, "pay": 161538, "payWeeks": 3, "weeks": 4}}
+{"request": {"days": 0, "months": 6, "place": "MB", "years": 4}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 6, "place": "MB", "weekWage": 80000, "years": 4}, "result": {"employeeWeeks": 2, "pay": 320000, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 6, "noticeGiven": 1, "place": "MB", "weekWage": 53846, "years": 4}, "result": {"employeeWeeks": 2, "pay": 161538, "payWeeks": 3, "weeks": 4}}
+{"request": {"days": 0, "months": 0, "place": "MB", "years": 5}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 0, "months": 0, "place": "MB", "weekWage": 80000, "years": 5}, "result": {"employeeWeeks": 2, "pay": 480000, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 0, "months": 0, "noticeGiven": 1, "place": "MB", "weekWage": 53846, "years": 5}, "result": {"employeeWeeks": 2, "pay": 269230, "payWeeks": 5, "weeks": 6}}
+{"request": {"days": 1, "months": 0, "place": "MB", "years": 5}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 1, "months": 0, "place": "MB", "weekWage": 80000, "years": 5}, "result": {"employeeWeeks": 2, "pay": 480000, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 1, "months": 0, "noticeGiven": 1, "place": "MB", "weekWage": 53846, "years": 5}, "result": {"employeeWeeks": 2, "pay": 269230, "payWeeks": 5, "weeks": 6}}
+{"request": {"days": 0, "months": 0, "place": "MB", "years": 6}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 0, "months": 0, "place": "MB", "weekWage": 80000, "years": 6}, "result": {"employeeWeeks": 2, "pay": 480000, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 0, "months": 0, "noticeGiven": 1, "place": "MB", "weekWage": 53846, "years": 6}, "result": {"employeeWeeks": 2, "pay": 269230, "payWeeks": 5, "weeks": 6}}
+{"request": {"days": 14, "months": 9, "place": "MB", "years": 7}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 14, "months": 9, "place": "MB", "weekWage": 80000, "years": 7}, "result": {"employeeWeeks": 2, "pay": 480000, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 14, "months": 9, "noticeGiven": 1, "place": "MB", "weekWage": 53846, "years": 7}, "result": {"employeeWeeks": 2, "pay": 269230, "payWeeks": 5, "weeks": 6}}
+{"request": {"days": 0, "months": 0, "place": "MB", "years": 8}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 0, "months": 0, "place": "MB", "weekWage": 80000, "years": 8}, "result": {"employeeWeeks": 2, "pay": 480000, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 0, "months": 0, "noticeGiven": 1, "place": "MB", "weekWage": 53846, "years": 8}, "result": {"employeeWeeks": 2, "pay": 269230, "payWeeks": 5, "weeks": 6}}
+{"request": {"days": 1, "months": 0, "place": "MB", "years": 8}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 1, "months": 0, "place": "MB", "weekWage": 80000, "years": 8}, "result": {"employeeWeeks": 2, "pay": 480000, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 1, "months": 0, "noticeGiven": 1, "place": "MB", "weekWage": 53846, "years": 8}, "result": {"employeeWeeks": 2, "pay": 269230, "payWeeks": 5, "weeks": 6}}
+{"request": {"days": 0, "months": 0, "place": "MB", "years": 10}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "MB", "weekWage": 80000, "years": 10}, "result": {"employeeWeeks": 2, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "noticeGiven": 1, "place": "MB", "weekWage": 53846, "years": 10}, "result": {"employeeWeeks": 2, "pay": 376922, "payWeeks": 7, "weeks": 8}}
+{"request": {"days": 1, "months": 0, "place": "MB", "years": 10}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 1, "months": 0, "place": "MB", "weekWage": 80000, "years": 10}, "result": {"employeeWeeks": 2, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 1, "months": 0, "noticeGiven": 1, "place": "MB", "weekWage": 53846, "years": 10}, "result": {"employeeWeeks": 2, "pay": 376922, "payWeeks": 7, "weeks": 8}}
+{"request": {"days": 0, "months": 11, "place": "MB", "years": 14}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 11, "place": "MB", "weekWage": 80000, "years": 14}, "result": {"employeeWeeks": 2, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 11, "noticeGiven": 1, "place": "MB", "weekWage": 53846, "years": 14}, "result": {"employeeWeeks": 2, "pay": 376922, "payWeeks": 7, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "MB", "years": 15}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "MB", "weekWage": 80000, "years": 15}, "result": {"employeeWeeks": 2, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "noticeGiven": 1, "place": "MB", "weekWage": 53846, "years": 15}, "result": {"employeeWeeks": 2, "pay": 376922, "payWeeks": 7, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "MB", "years": 30}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "MB", "weekWage": 80000, "years": 30}, "result": {"employeeWeeks": 2, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "noticeGiven": 1, "place": "MB", "weekWage": 53846, "years": 30}, "result": {"employeeWeeks": 2, "pay": 376922, "payWeeks": 7, "weeks": 8}}
+{"request": {"days": 20, "months": 0, "place": "NB", "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 20, "months": 0, "place": "NB", "serviceDays": 29, "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 20, "months": 0, "place": "NB", "serviceDays": 29, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": null, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 1, "place": "NB", "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 1, "place": "NB", "serviceDays": 30, "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 1, "place": "NB", "serviceDays": 30, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": null, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 29, "months": 2, "place": "NB", "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 29, "months": 2, "place": "NB", "serviceDays": 90, "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 29, "months": 2, "place": "NB", "serviceDays": 90, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": null, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 3, "place": "NB", "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 3, "place": "NB", "serviceDays": 91, "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 3, "place": "NB", "serviceDays": 91, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": null, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 1, "months": 3, "place": "NB", "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 1, "months": 3, "place": "NB", "serviceDays": 92, "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 1, "months": 3, "place": "NB", "serviceDays": 92, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": null, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 6, "place": "NB", "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 6, "place": "NB", "serviceDays": 92, "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 6, "place": "NB", "serviceDays": 92, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": null, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 31, "months": 11, "place": "NB", "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 31, "months": 11, "place": "NB", "serviceDays": 92, "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 31, "months": 11, "place": "NB", "serviceDays": 92, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": null, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "NB", "years": 1}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "NB", "weekWage": 80000, "years": 1}, "result": {"employeeWeeks": null, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 1, "months": 0, "place": "NB", "years": 1}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 1, "months": 0, "place": "NB", "weekWage": 80000, "years": 1}, "result": {"employeeWeeks": null, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "NB", "years": 2}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "NB", "weekWage": 80000, "years": 2}, "result": {"employeeWeeks": null, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 11, "place": "NB", "years": 2}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 11, "place": "NB", "weekWage": 80000, "years": 2}, "result": {"employeeWeeks": null, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "NB", "years": 3}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "NB", "weekWage": 80000, "years": 3}, "result": {"employeeWeeks": null, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 1, "months": 0, "place": "NB", "years": 3}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 1, "months": 0, "place": "NB", "weekWage": 80000, "years": 3}, "result": {"employeeWeeks": null, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 6, "place": "NB", "years": 4}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 6, "place": "NB", "weekWage": 80000, "years": 4}, "result": {"employeeWeeks": null, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "NB", "years": 5}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 0, "place": "NB", "weekWage": 80000, "years": 5}, "result": {"employeeWeeks": null, "pay": 320000, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 1, "months": 0, "place": "NB", "years": 5}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 1, "months": 0, "place": "NB", "weekWage": 80000, "years": 5}, "result": {"employeeWeeks": null, "pay": 320000, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 0, "place": "NB", "years": 6}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 0, "place": "NB", "weekWage": 80000, "years": 6}, "result": {"employeeWeeks": null, "pay": 320000, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 14, "months": 9, "place": "NB", "years": 7}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 14, "months": 9, "place": "NB", "weekWage": 80000, "years": 7}, "result": {"employeeWeeks": null, "pay": 320000, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 0, "place": "NB", "years": 8}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 0, "place": "NB", "weekWage": 80000, "years": 8}, "result": {"employeeWeeks": null, "pay": 320000, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 1, "months": 0, "place": "NB", "years": 8}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 1, "months": 0, "place": "NB", "weekWage": 80000, "years": 8}, "result": {"employeeWeeks": null, "pay": 320000, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 0, "place": "NB", "years": 10}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 0, "place": "NB", "weekWage": 80000, "years": 10}, "result": {"employeeWeeks": null, "pay": 320000, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 1, "months": 0, "place": "NB", "years": 10}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 1, "months": 0, "place": "NB", "weekWage": 80000, "years": 10}, "result": {"employeeWeeks": null, "pay": 320000, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 11, "place": "NB", "years": 14}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 11, "place": "NB", "weekWage": 80000, "years": 14}, "result": {"employeeWeeks": null, "pay": 320000, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 0, "place": "NB", "years": 15}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 0, "place": "NB", "weekWage": 80000, "years": 15}, "result": {"employeeWeeks": null, "pay": 320000, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 0, "place": "NB", "years": 30}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 0, "place": "NB", "weekWage": 80000, "years": 30}, "result": {"employeeWeeks": null, "pay": 320000, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 20, "months": 0, "place": "NL", "years": 0}, "result": {"employeeWeeks": 0, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 20, "months": 0, "place": "NL", "serviceDays": 29, "years": 0}, "result": {"employeeWeeks": 0, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 20, "months": 0, "place": "NL", "serviceDays": 29, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": 0, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 1, "place": "NL", "years": 0}, "result": {"employeeWeeks": 0, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 1, "place": "NL", "serviceDays": 30, "years": 0}, "result": {"employeeWeeks": 0, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 1, "place": "NL", "serviceDays": 30, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": 0, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 29, "months": 2, "place": "NL", "years": 0}, "result": {"employeeWeeks": 0, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 29, "months": 2, "place": "NL", "serviceDays": 90, "years": 0}, "result": {"employeeWeeks": 0, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 29, "months": 2, "place": "NL", "serviceDays": 90, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": 0, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 3, "place": "NL", "years": 0}, "result": {"employeeWeeks": 1, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 3, "place": "NL", "serviceDays": 91, "years": 0}, "result": {"employeeWeeks": 1, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 3, "place": "NL", "serviceDays": 91, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": 1, "pay": 80000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 1, "months": 3, "place": "NL", "years": 0}, "result": {"employeeWeeks": 1, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 1, "months": 3, "place": "NL", "serviceDays": 92, "years": 0}, "result": {"employeeWeeks": 1, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 1, "months": 3, "place": "NL", "serviceDays": 92, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": 1, "pay": 80000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 6, "place": "NL", "years": 0}, "result": {"employeeWeeks": 1, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 6, "place": "NL", "serviceDays": 92, "years": 0}, "result": {"employeeWeeks": 1, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 6, "place": "NL", "serviceDays": 92, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": 1, "pay": 80000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 31, "months": 11, "place": "NL", "years": 0}, "result": {"employeeWeeks": 1, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 31, "months": 11, "place": "NL", "serviceDays": 92, "years": 0}, "result": {"employeeWeeks": 1, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 31, "months": 11, "place": "NL", "serviceDays": 92, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": 1, "pay": 80000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 0, "place": "NL", "years": 1}, "result": {"employeeWeeks": 1, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 0, "place": "NL", "weekWage": 80000, "years": 1}, "result": {"employeeWeeks": 1, "pay": 80000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 1, "months": 0, "place": "NL", "years": 1}, "result": {"employeeWeeks": 1, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 1, "months": 0, "place": "NL", "weekWage": 80000, "years": 1}, "result": {"employeeWeeks": 1, "pay": 80000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 0, "place": "NL", "years": 2}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "NL", "weekWage": 80000, "years": 2}, "result": {"employeeWeeks": 2, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 11, "place": "NL", "years": 2}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 11, "place": "NL", "weekWage": 80000, "years": 2}, "result": {"employeeWeeks": 2, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "NL", "years": 3}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "NL", "weekWage": 80000, "years": 3}, "result": {"employeeWeeks": 2, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 1, "months": 0, "place": "NL", "years": 3}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 1, "months": 0, "place": "NL", "weekWage": 80000, "years": 3}, "result": {"employeeWeeks": 2, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 6, "place": "NL", "years": 4}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 6, "place": "NL", "weekWage": 80000, "years": 4}, "result": {"employeeWeeks": 2, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "NL", "years": 5}, "result": {"employeeWeeks": 3, "pay": null, "payWeeks": 3, "weeks": 3}}
+{"request": {"days": 0, "months": 0, "place": "NL", "weekWage": 80000, "years": 5}, "result": {"employeeWeeks": 3, "pay": 240000, "payWeeks": 3, "weeks": 3}}
+{"request": {"days": 1, "months": 0, "place": "NL", "years": 5}, "result": {"employeeWeeks": 3, "pay": null, "payWeeks": 3, "weeks": 3}}
+{"request": {"days": 1, "months": 0, "place": "NL", "weekWage": 80000, "years": 5}, "result": {"employeeWeeks": 3, "pay": 240000, "payWeeks": 3, "weeks": 3}}
+{"request": {"days": 0, "months": 0, "place": "NL", "years": 6}, "result": {"employeeWeeks": 3, "pay": null, "payWeeks": 3, "weeks": 3}}
+{"request": {"days": 0, "months": 0, "place": "NL", "weekWage": 80000, "years": 6}, "result": {"employeeWeeks": 3, "pay": 240000, "payWeeks": 3, "weeks": 3}}
+{"request": {"days": 14, "months": 9, "place": "NL", "years": 7}, "result": {"employeeWeeks": 3, "pay": null, "payWeeks": 3, "weeks": 3}}
+{"request": {"days": 14, "months": 9, "place": "NL", "weekWage": 80000, "years": 7}, "result": {"employeeWeeks": 3, "pay": 240000, "payWeeks": 3, "weeks": 3}}
+{"request": {"days": 0, "months": 0, "place": "NL", "years": 8}, "result": {"employeeWeeks": 3, "pay": null, "payWeeks": 3, "weeks": 3}}
+{"request": {"days": 0, "months": 0, "place": "NL", "weekWage": 80000, "years": 8}, "result": {"employeeWeeks": 3, "pay": 240000, "payWeeks": 3, "weeks": 3}}
+{"request": {"days": 1, "months": 0, "place": "NL", "years": 8}, "result": {"employeeWeeks": 3, "pay": null, "payWeeks": 3, "weeks": 3}}
+{"request": {"days": 1, "months": 0, "place": "NL", "weekWage": 80000, "years": 8}, "result": {"employeeWeeks": 3, "pay": 240000, "payWeeks": 3, "weeks": 3}}
+{"request": {"days": 0, "months": 0, "place": "NL", "years": 10}, "result": {"employeeWeeks": 4, "pay": null, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 0, "place": "NL", "weekWage": 80000, "years": 10}, "result": {"employeeWeeks": 4, "pay": 320000, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 1, "months": 0, "place": "NL", "years": 10}, "result": {"employeeWeeks": 4, "pay": null, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 1, "months": 0, "place": "NL", "weekWage": 80000, "years": 10}, "result": {"employeeWeeks": 4, "pay": 320000, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 11, "place": "NL", "years": 14}, "result": {"employeeWeeks": 4, "pay": null, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 11, "place": "NL", "weekWage": 80000, "years": 14}, "result": {"employeeWeeks": 4, "pay": 320000, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 0, "place": "NL", "years": 15}, "result": {"employeeWeeks": 6, "pay": null, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 0, "months": 0, "place": "NL", "weekWage": 80000, "years": 15}, "result": {"employeeWeeks": 6, "pay": 480000, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 0, "months": 0, "place": "NL", "years": 30}, "result": {"employeeWeeks": 6, "pay": null, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 0, "months": 0, "place": "NL", "weekWage": 80000, "years": 30}, "result": {"employeeWeeks": 6, "pay": 480000, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 20, "months": 0, "place": "NS", "years": 0}, "result": {"employeeWeeks": 0, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 20, "months": 0, "place": "NS", "serviceDays": 29, "years": 0}, "result": {"employeeWeeks": 0, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 20, "months": 0, "place": "NS", "serviceDays": 29, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": 0, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 1, "place": "NS", "years": 0}, "result": {"employeeWeeks": 0, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 1, "place": "NS", "serviceDays": 30, "years": 0}, "result": {"employeeWeeks": 0, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 1, "place": "NS", "serviceDays": 30, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": 0, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 29, "months": 2, "place": "NS", "years": 0}, "result": {"employeeWeeks": 0, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 29, "months": 2, "place": "NS", "serviceDays": 90, "years": 0}, "result": {"employeeWeeks": 0, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 29, "months": 2, "place": "NS", "serviceDays": 90, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": 0, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 3, "place": "NS", "years": 0}, "result": {"employeeWeeks": 1, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 3, "place": "NS", "serviceDays": 91, "years": 0}, "result": {"employeeWeeks": 1, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 3, "place": "NS", "serviceDays": 91, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": 1, "pay": 80000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 1, "months": 3, "place": "NS", "years": 0}, "result": {"employeeWeeks": 1, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 1, "months": 3, "place": "NS", "serviceDays": 92, "years": 0}, "result": {"employeeWeeks": 1, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 1, "months": 3, "place": "NS", "serviceDays": 92, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": 1, "pay": 80000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 6, "place": "NS", "years": 0}, "result": {"employeeWeeks": 1, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 6, "place": "NS", "serviceDays": 92, "years": 0}, "result": {"employeeWeeks": 1, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 6, "place": "NS", "serviceDays": 92, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": 1, "pay": 80000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 31, "months": 11, "place": "NS", "years": 0}, "result": {"employeeWeeks": 1, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 31, "months": 11, "place": "NS", "serviceDays": 92, "years": 0}, "result": {"employeeWeeks": 1, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 31, "months": 11, "place": "NS", "serviceDays": 92, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": 1, "pay": 80000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 0, "place": "NS", "years": 1}, "result": {"employeeWeeks": 1, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 0, "place": "NS", "weekWage": 80000, "years": 1}, "result": {"employeeWeeks": 1, "pay": 80000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 1, "months": 0, "place": "NS", "years": 1}, "result": {"employeeWeeks": 1, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 1, "months": 0, "place": "NS", "weekWage": 80000, "years": 1}, "result": {"employeeWeeks": 1, "pay": 80000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 0, "place": "NS", "years": 2}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "NS", "weekWage": 80000, "years": 2}, "result": {"employeeWeeks": 2, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 11, "place": "NS", "years": 2}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 11, "place": "NS", "weekWage": 80000, "years": 2}, "result": {"employeeWeeks": 2, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "NS", "years": 3}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "NS", "weekWage": 80000, "years": 3}, "result": {"employeeWeeks": 2, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 1, "months": 0, "place": "NS", "years": 3}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 1, "months": 0, "place": "NS", "weekWage": 80000, "years": 3}, "result": {"employeeWeeks": 2, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 6, "place": "NS", "years": 4}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 6, "place": "NS", "weekWage": 80000, "years": 4}, "result": {"employeeWeeks": 2, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "NS", "years": 5}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 0, "place": "NS", "weekWage": 80000, "years": 5}, "result": {"employeeWeeks": 2, "pay": 320000, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 1, "months": 0, "place": "NS", "years": 5}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 1, "months": 0, "place": "NS", "weekWage": 80000, "years": 5}, "result": {"employeeWeeks": 2, "pay": 320000, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 0, "place": "NS", "years": 6}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 0, "place": "NS", "weekWage": 80000, "years": 6}, "result": {"employeeWeeks": 2, "pay": 320000, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 14, "months": 9, "place": "NS", "years": 7}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 14, "months": 9, "place": "NS", "weekWage": 80000, "years": 7}, "result": {"employeeWeeks": 2, "pay": 320000, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 0, "place": "NS", "years": 8}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 0, "place": "NS", "weekWage": 80000, "years": 8}, "result": {"employeeWeeks": 2, "pay": 320000, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 1, "months": 0, "place": "NS", "years": 8}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 1, "months": 0, "place": "NS", "weekWage": 80000, "years": 8}, "result": {"employeeWeeks": 2, "pay": 320000, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 0, "place": "NS", "years": 10}, "result": {"causeOnly": true, "employeeWeeks": 2, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "NS", "weekWage": 80000, "years": 10}, "result": {"causeOnly": true, "employeeWeeks": 2, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 1, "months": 0, "place": "NS", "years": 10}, "result": {"causeOnly": true, "employeeWeeks": 2, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 1, "months": 0, "place": "NS", "weekWage": 80000, "years": 10}, "result": {"causeOnly": true, "employeeWeeks": 2, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 11, "place": "NS", "years": 14}, "result": {"causeOnly": true, "employeeWeeks": 2, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 11, "place": "NS", "weekWage": 80000, "years": 14}, "result": {"causeOnly": true, "employeeWeeks": 2, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "NS", "years": 15}, "result": {"causeOnly": true, "employeeWeeks": 2, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "NS", "weekWage": 80000, "years": 15}, "result": {"causeOnly": true, "employeeWeeks": 2, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "NS", "years": 30}, "result": {"causeOnly": true, "employeeWeeks": 2, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "NS", "weekWage": 80000, "years": 30}, "result": {"causeOnly": true, "employeeWeeks": 2, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 20, "months": 0, "place": "NT", "serviceDays": 29, "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 20, "months": 0, "place": "NT", "serviceDays": 29, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": null, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 1, "place": "NT", "serviceDays": 30, "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 1, "place": "NT", "serviceDays": 30, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": null, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 29, "months": 2, "place": "NT", "serviceDays": 90, "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 29, "months": 2, "place": "NT", "serviceDays": 90, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": null, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 3, "place": "NT", "serviceDays": 91, "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 3, "place": "NT", "serviceDays": 91, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": null, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 1, "months": 3, "place": "NT", "serviceDays": 92, "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 1, "months": 3, "place": "NT", "serviceDays": 92, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": null, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 6, "place": "NT", "serviceDays": 92, "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 6, "place": "NT", "serviceDays": 92, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": null, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 31, "months": 11, "place": "NT", "serviceDays": 92, "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 31, "months": 11, "place": "NT", "serviceDays": 92, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": null, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "NT", "years": 1}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "NT", "weekWage": 80000, "years": 1}, "result": {"employeeWeeks": null, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 1, "months": 0, "place": "NT", "years": 1}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 1, "months": 0, "place": "NT", "weekWage": 80000, "years": 1}, "result": {"employeeWeeks": null, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "NT", "years": 2}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "NT", "weekWage": 80000, "years": 2}, "result": {"employeeWeeks": null, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 11, "place": "NT", "years": 2}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 11, "place": "NT", "weekWage": 80000, "years": 2}, "result": {"employeeWeeks": null, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "NT", "years": 3}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 3, "weeks": 3}}
+{"request": {"days": 0, "months": 0, "place": "NT", "weekWage": 80000, "years": 3}, "result": {"employeeWeeks": null, "pay": 240000, "payWeeks": 3, "weeks": 3}}
+{"request": {"days": 1, "months": 0, "place": "NT", "years": 3}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 3, "weeks": 3}}
+{"request": {"days": 1, "months": 0, "place": "NT", "weekWage": 80000, "years": 3}, "result": {"employeeWeeks": null, "pay": 240000, "payWeeks": 3, "weeks": 3}}
+{"request": {"days": 0, "months": 6, "place": "NT", "years": 4}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 6, "place": "NT", "weekWage": 80000, "years": 4}, "result": {"employeeWeeks": null, "pay": 320000, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 0, "place": "NT", "years": 5}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 5, "weeks": 5}}
+{"request": {"days": 0, "months": 0, "place": "NT", "weekWage": 80000, "years": 5}, "result": {"employeeWeeks": null, "pay": 400000, "payWeeks": 5, "weeks": 5}}
+{"request": {"days": 1, "months": 0, "place": "NT", "years": 5}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 5, "weeks": 5}}
+{"request": {"days": 1, "months": 0, "place": "NT", "weekWage": 80000, "years": 5}, "result": {"employeeWeeks": null, "pay": 400000, "payWeeks": 5, "weeks": 5}}
+{"request": {"days": 0, "months": 0, "place": "NT", "years": 6}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 0, "months": 0, "place": "NT", "weekWage": 80000, "years": 6}, "result": {"employeeWeeks": null, "pay": 480000, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 14, "months": 9, "place": "NT", "years": 7}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 7, "weeks": 7}}
+{"request": {"days": 14, "months": 9, "place": "NT", "weekWage": 80000, "years": 7}, "result": {"employeeWeeks": null, "pay": 560000, "payWeeks": 7, "weeks": 7}}
+{"request": {"days": 0, "months": 0, "place": "NT", "years": 8}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "NT", "weekWage": 80000, "years": 8}, "result": {"employeeWeeks": null, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 1, "months": 0, "place": "NT", "years": 8}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 1, "months": 0, "place": "NT", "weekWage": 80000, "years": 8}, "result": {"employeeWeeks": null, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "NT", "years": 10}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "NT", "weekWage": 80000, "years": 10}, "result": {"employeeWeeks": null, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 1, "months": 0, "place": "NT", "years": 10}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 1, "months": 0, "place": "NT", "weekWage": 80000, "years": 10}, "result": {"employeeWeeks": null, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 11, "place": "NT", "years": 14}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 11, "place": "NT", "weekWage": 80000, "years": 14}, "result": {"employeeWeeks": null, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "NT", "years": 15}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "NT", "weekWage": 80000, "years": 15}, "result": {"employeeWeeks": null, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "NT", "years": 30}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "NT", "weekWage": 80000, "years": 30}, "result": {"employeeWeeks": null, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 20, "months": 0, "place": "NU", "serviceDays": 29, "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 20, "months": 0, "place": "NU", "serviceDays": 29, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": null, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 1, "place": "NU", "serviceDays": 30, "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 1, "place": "NU", "serviceDays": 30, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": null, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 29, "months": 2, "place": "NU", "serviceDays": 90, "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 29, "months": 2, "place": "NU", "serviceDays": 90, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": null, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 3, "place": "NU", "serviceDays": 91, "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 3, "place": "NU", "serviceDays": 91, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": null, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 1, "months": 3, "place": "NU", "serviceDays": 92, "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 1, "months": 3, "place": "NU", "serviceDays": 92, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": null, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 6, "place": "NU", "serviceDays": 92, "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 6, "place": "NU", "serviceDays": 92, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": null, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 31, "months": 11, "place": "NU", "serviceDays": 92, "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 31, "months": 11, "place": "NU", "serviceDays": 92, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": null, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "NU", "years": 1}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "NU", "weekWage": 80000, "years": 1}, "result": {"employeeWeeks": null, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 1, "months": 0, "place": "NU", "years": 1}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 1, "months": 0, "place": "NU", "weekWage": 80000, "years": 1}, "result": {"employeeWeeks": null, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "NU", "years": 2}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "NU", "weekWage": 80000, "years": 2}, "result": {"employeeWeeks": null, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 11, "place": "NU", "years": 2}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 11, "place": "NU", "weekWage": 80000, "years": 2}, "result": {"employeeWeeks": null, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "NU", "years": 3}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 3, "weeks": 3}}
+{"request": {"days": 0, "months": 0, "place": "NU", "weekWage": 80000, "years": 3}, "result": {"employeeWeeks": null, "pay": 240000, "payWeeks": 3, "weeks": 3}}
+{"request": {"days": 1, "months": 0, "place": "NU", "years": 3}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 3, "weeks": 3}}
+{"request": {"days": 1, "months": 0, "place": "NU", "weekWage": 80000, "years": 3}, "result": {"employeeWeeks": null, "pay": 240000, "payWeeks": 3, "weeks": 3}}
+{"request": {"days": 0, "months": 6, "place": "NU", "years": 4}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 6, "place": "NU", "weekWage": 80000, "years": 4}, "result": {"employeeWeeks": null, "pay": 320000, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 0, "place": "NU", "years": 5}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 5, "weeks": 5}}
+{"request": {"days": 0, "months": 0, "place": "NU", "weekWage": 80000, "years": 5}, "result": {"employeeWeeks": null, "pay": 400000, "payWeeks": 5, "weeks": 5}}
+{"request": {"days": 1, "months": 0, "place": "NU", "years": 5}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 5, "weeks": 5}}
+{"request": {"days": 1, "months": 0, "place": "NU", "weekWage": 80000, "years": 5}, "result": {"employeeWeeks": null, "pay": 400000, "payWeeks": 5, "weeks": 5}}
+{"request": {"days": 0, "months": 0, "place": "NU", "years": 6}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 0, "months": 0, "place": "NU", "weekWage": 80000, "years": 6}, "result": {"employeeWeeks": null, "pay": 480000, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 14, "months": 9, "place": "NU", "years": 7}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 7, "weeks": 7}}
+{"request": {"days": 14, "months": 9, "place": "NU", "weekWage": 80000, "years": 7}, "result": {"employeeWeeks": null, "pay": 560000, "payWeeks": 7, "weeks": 7}}
+{"request": {"days": 0, "months": 0, "place": "NU", "years": 8}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "NU", "weekWage": 80000, "years": 8}, "result": {"employeeWeeks": null, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 1, "months": 0, "place": "NU", "years": 8}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 1, "months": 0, "place": "NU", "weekWage": 80000, "years": 8}, "result": {"employeeWeeks": null, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "NU", "years": 10}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "NU", "weekWage": 80000, "years": 10}, "result": {"employeeWeeks": null, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 1, "months": 0, "place": "NU", "years": 10}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 1, "months": 0, "place": "NU", "weekWage": 80000, "years": 10}, "result": {"employeeWeeks": null, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 11, "place": "NU", "years": 14}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 11, "place": "NU", "weekWage": 80000, "years": 14}, "result": {"employeeWeeks": null, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "NU", "years": 15}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "NU", "weekWage": 80000, "years": 15}, "result": {"employeeWeeks": null, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "NU", "years": 30}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "NU", "weekWage": 80000, "years": 30}, "result": {"employeeWeeks": null, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 20, "months": 0, "place": "ON", "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 20, "months": 0, "place": "ON", "serviceDays": 29, "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 20, "months": 0, "place": "ON", "serviceDays": 29, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": null, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 20, "months": 0, "noticeGiven": 1, "place": "ON", "serviceDays": 29, "weekWage": 53846, "years": 0}, "result": {"employeeWeeks": null, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 20, "months": 0, "place": "ON", "serviceDays": 29, "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 0}, "result": {"employeeWeeks": null, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 20, "months": 0, "place": "ON", "serviceDays": 29, "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 0}, "result": {"employeeWeeks": null, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 1, "place": "ON", "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 1, "place": "ON", "serviceDays": 30, "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 1, "place": "ON", "serviceDays": 30, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": null, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 1, "noticeGiven": 1, "place": "ON", "serviceDays": 30, "weekWage": 53846, "years": 0}, "result": {"employeeWeeks": null, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 1, "place": "ON", "serviceDays": 30, "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 0}, "result": {"employeeWeeks": null, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 1, "place": "ON", "serviceDays": 30, "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 0}, "result": {"employeeWeeks": null, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 29, "months": 2, "place": "ON", "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 29, "months": 2, "place": "ON", "serviceDays": 90, "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 29, "months": 2, "place": "ON", "serviceDays": 90, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": null, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 29, "months": 2, "noticeGiven": 1, "place": "ON", "serviceDays": 90, "weekWage": 53846, "years": 0}, "result": {"employeeWeeks": null, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 29, "months": 2, "place": "ON", "serviceDays": 90, "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 0}, "result": {"employeeWeeks": null, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 29, "months": 2, "place": "ON", "serviceDays": 90, "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 0}, "result": {"employeeWeeks": null, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 3, "place": "ON", "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 3, "place": "ON", "serviceDays": 91, "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 3, "place": "ON", "serviceDays": 91, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": null, "pay": 80000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 3, "noticeGiven": 1, "place": "ON", "serviceDays": 91, "weekWage": 53846, "years": 0}, "result": {"employeeWeeks": null, "pay": 0, "payWeeks": 0, "weeks": 1}}
+{"request": {"days": 0, "months": 3, "place": "ON", "serviceDays": 91, "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 0}, "result": {"employeeWeeks": null, "pay": 61250, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 3, "place": "ON", "serviceDays": 91, "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 0}, "result": {"employeeWeeks": null, "pay": 18000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 1, "months": 3, "place": "ON", "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 1, "months": 3, "place": "ON", "serviceDays": 92, "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 1, "months": 3, "place": "ON", "serviceDays": 92, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": null, "pay": 80000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 1, "months": 3, "noticeGiven": 1, "place": "ON", "serviceDays": 92, "weekWage": 53846, "years": 0}, "result": {"employeeWeeks": null, "pay": 0, "payWeeks": 0, "weeks": 1}}
+{"request": {"days": 1, "months": 3, "place": "ON", "serviceDays": 92, "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 0}, "result": {"employeeWeeks": null, "pay": 61250, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 1, "months": 3, "place": "ON", "serviceDays": 92, "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 0}, "result": {"employeeWeeks": null, "pay": 18000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 6, "place": "ON", "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 6, "place": "ON", "serviceDays": 92, "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 6, "place": "ON", "serviceDays": 92, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": null, "pay": 80000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 6, "noticeGiven": 1, "place": "ON", "serviceDays": 92, "weekWage": 53846, "years": 0}, "result": {"employeeWeeks": null, "pay": 0, "payWeeks": 0, "weeks": 1}}
+{"request": {"days": 0, "months": 6, "place": "ON", "serviceDays": 92, "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 0}, "result": {"employeeWeeks": null, "pay": 61250, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 6, "place": "ON", "serviceDays": 92, "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 0}, "result": {"employeeWeeks": null, "pay": 18000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 31, "months": 11, "place": "ON", "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 31, "months": 11, "place": "ON", "serviceDays": 92, "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 31, "months": 11, "place": "ON", "serviceDays": 92, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": null, "pay": 80000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 31, "months": 11, "noticeGiven": 1, "place": "ON", "serviceDays": 92, "weekWage": 53846, "years": 0}, "result": {"employeeWeeks": null, "pay": 0, "payWeeks": 0, "weeks": 1}}
+{"request": {"days": 31, "months": 11, "place": "ON", "serviceDays": 92, "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 0}, "result": {"employeeWeeks": null, "pay": 61250, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 31, "months": 11, "place": "ON", "serviceDays": 92, "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 0}, "result": {"employeeWeeks": null, "pay": 18000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 0, "place": "ON", "years": 1}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "ON", "weekWage": 80000, "years": 1}, "result": {"employeeWeeks": null, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "noticeGiven": 1, "place": "ON", "weekWage": 53846, "years": 1}, "result": {"employeeWeeks": null, "pay": 53846, "payWeeks": 1, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "ON", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 1}, "result": {"employeeWeeks": null, "pay": 122500, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "ON", "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 1}, "result": {"employeeWeeks": null, "pay": 36000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 1, "months": 0, "place": "ON", "years": 1}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 1, "months": 0, "place": "ON", "weekWage": 80000, "years": 1}, "result": {"employeeWeeks": null, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 1, "months": 0, "noticeGiven": 1, "place": "ON", "weekWage": 53846, "years": 1}, "result": {"employeeWeeks": null, "pay": 53846, "payWeeks": 1, "weeks": 2}}
+{"request": {"days": 1, "months": 0, "place": "ON", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 1}, "result": {"employeeWeeks": null, "pay": 122500, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 1, "months": 0, "place": "ON", "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 1}, "result": {"employeeWeeks": null, "pay": 36000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "ON", "years": 2}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "ON", "weekWage": 80000, "years": 2}, "result": {"employeeWeeks": null, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "noticeGiven": 1, "place": "ON", "weekWage": 53846, "years": 2}, "result": {"employeeWeeks": null, "pay": 53846, "payWeeks": 1, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "ON", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 2}, "result": {"employeeWeeks": null, "pay": 122500, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "ON", "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 2}, "result": {"employeeWeeks": null, "pay": 36000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 11, "place": "ON", "years": 2}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 11, "place": "ON", "weekWage": 80000, "years": 2}, "result": {"employeeWeeks": null, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 11, "noticeGiven": 1, "place": "ON", "weekWage": 53846, "years": 2}, "result": {"employeeWeeks": null, "pay": 53846, "payWeeks": 1, "weeks": 2}}
+{"request": {"days": 0, "months": 11, "place": "ON", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 2}, "result": {"employeeWeeks": null, "pay": 122500, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 11, "place": "ON", "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 2}, "result": {"employeeWeeks": null, "pay": 36000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "ON", "years": 3}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 3, "weeks": 3}}
+{"request": {"days": 0, "months": 0, "place": "ON", "weekWage": 80000, "years": 3}, "result": {"employeeWeeks": null, "pay": 240000, "payWeeks": 3, "weeks": 3}}
+{"request": {"days": 0, "months": 0, "noticeGiven": 1, "place": "ON", "weekWage": 53846, "years": 3}, "result": {"employeeWeeks": null, "pay": 107692, "payWeeks": 2, "weeks": 3}}
+{"request": {"days": 0, "months": 0, "place": "ON", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 3}, "result": {"employeeWeeks": null, "pay": 183750, "payWeeks": 3, "weeks": 3}}
+{"request": {"days": 0, "months": 0, "place": "ON", "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 3}, "result": {"employeeWeeks": null, "pay": 54000, "payWeeks": 3, "weeks": 3}}
+{"request": {"days": 1, "months": 0, "place": "ON", "years": 3}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 3, "weeks": 3}}
+{"request": {"days": 1, "months": 0, "place": "ON", "weekWage": 80000, "years": 3}, "result": {"employeeWeeks": null, "pay": 240000, "payWeeks": 3, "weeks": 3}}
+{"request": {"days": 1, "months": 0, "noticeGiven": 1, "place": "ON", "weekWage": 53846, "years": 3}, "result": {"employeeWeeks": null, "pay": 107692, "payWeeks": 2, "weeks": 3}}
+{"request": {"days": 1, "months": 0, "place": "ON", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 3}, "result": {"employeeWeeks": null, "pay": 183750, "payWeeks": 3, "weeks": 3}}
+{"request": {"days": 1, "months": 0, "place": "ON", "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 3}, "result": {"employeeWeeks": null, "pay": 54000, "payWeeks": 3, "weeks": 3}}
+{"request": {"days": 0, "months": 6, "place": "ON", "years": 4}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 6, "place": "ON", "weekWage": 80000, "years": 4}, "result": {"employeeWeeks": null, "pay": 320000, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 6, "noticeGiven": 1, "place": "ON", "weekWage": 53846, "years": 4}, "result": {"employeeWeeks": null, "pay": 161538, "payWeeks": 3, "weeks": 4}}
+{"request": {"days": 0, "months": 6, "place": "ON", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 4}, "result": {"employeeWeeks": null, "pay": 245001, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 6, "place": "ON", "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 4}, "result": {"employeeWeeks": null, "pay": 72000, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 0, "place": "ON", "years": 5}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 5, "weeks": 5}}
+{"request": {"days": 0, "months": 0, "place": "ON", "weekWage": 80000, "years": 5}, "result": {"employeeWeeks": null, "pay": 400000, "payWeeks": 5, "weeks": 5}}
+{"request": {"days": 0, "months": 0, "noticeGiven": 1, "place": "ON", "weekWage": 53846, "years": 5}, "result": {"employeeWeeks": null, "pay": 215384, "payWeeks": 4, "weeks": 5}}
+{"request": {"days": 0, "months": 0, "place": "ON", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 5}, "result": {"employeeWeeks": null, "pay": 306251, "payWeeks": 5, "weeks": 5}}
+{"request": {"days": 0, "months": 0, "place": "ON", "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 5}, "result": {"employeeWeeks": null, "pay": 90000, "payWeeks": 5, "weeks": 5}}
+{"request": {"days": 1, "months": 0, "place": "ON", "years": 5}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 5, "weeks": 5}}
+{"request": {"days": 1, "months": 0, "place": "ON", "weekWage": 80000, "years": 5}, "result": {"employeeWeeks": null, "pay": 400000, "payWeeks": 5, "weeks": 5}}
+{"request": {"days": 1, "months": 0, "noticeGiven": 1, "place": "ON", "weekWage": 53846, "years": 5}, "result": {"employeeWeeks": null, "pay": 215384, "payWeeks": 4, "weeks": 5}}
+{"request": {"days": 1, "months": 0, "place": "ON", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 5}, "result": {"employeeWeeks": null, "pay": 306251, "payWeeks": 5, "weeks": 5}}
+{"request": {"days": 1, "months": 0, "place": "ON", "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 5}, "result": {"employeeWeeks": null, "pay": 90000, "payWeeks": 5, "weeks": 5}}
+{"request": {"days": 0, "months": 0, "place": "ON", "years": 6}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 0, "months": 0, "place": "ON", "weekWage": 80000, "years": 6}, "result": {"employeeWeeks": null, "pay": 480000, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 0, "months": 0, "noticeGiven": 1, "place": "ON", "weekWage": 53846, "years": 6}, "result": {"employeeWeeks": null, "pay": 269230, "payWeeks": 5, "weeks": 6}}
+{"request": {"days": 0, "months": 0, "place": "ON", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 6}, "result": {"employeeWeeks": null, "pay": 367501, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 0, "months": 0, "place": "ON", "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 6}, "result": {"employeeWeeks": null, "pay": 108000, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 14, "months": 9, "place": "ON", "years": 7}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 7, "weeks": 7}}
+{"request": {"days": 14, "months": 9, "place": "ON", "weekWage": 80000, "years": 7}, "result": {"employeeWeeks": null, "pay": 560000, "payWeeks": 7, "weeks": 7}}
+{"request": {"days": 14, "months": 9, "noticeGiven": 1, "place": "ON", "weekWage": 53846, "years": 7}, "result": {"employeeWeeks": null, "pay": 323076, "payWeeks": 6, "weeks": 7}}
+{"request": {"days": 14, "months": 9, "place": "ON", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 7}, "result": {"employeeWeeks": null, "pay": 428751, "payWeeks": 7, "weeks": 7}}
+{"request": {"days": 14, "months": 9, "place": "ON", "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 7}, "result": {"employeeWeeks": null, "pay": 126000, "payWeeks": 7, "weeks": 7}}
+{"request": {"days": 0, "months": 0, "place": "ON", "years": 8}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "ON", "weekWage": 80000, "years": 8}, "result": {"employeeWeeks": null, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "noticeGiven": 1, "place": "ON", "weekWage": 53846, "years": 8}, "result": {"employeeWeeks": null, "pay": 376922, "payWeeks": 7, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "ON", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 8}, "result": {"employeeWeeks": null, "pay": 490001, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "ON", "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 8}, "result": {"employeeWeeks": null, "pay": 144000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 1, "months": 0, "place": "ON", "years": 8}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 1, "months": 0, "place": "ON", "weekWage": 80000, "years": 8}, "result": {"employeeWeeks": null, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 1, "months": 0, "noticeGiven": 1, "place": "ON", "weekWage": 53846, "years": 8}, "result": {"employeeWeeks": null, "pay": 376922, "payWeeks": 7, "weeks": 8}}
+{"request": {"days": 1, "months": 0, "place": "ON", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 8}, "result": {"employeeWeeks": null, "pay": 490001, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 1, "months": 0, "place": "ON", "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 8}, "result": {"employeeWeeks": null, "pay": 144000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "ON", "years": 10}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "ON", "weekWage": 80000, "years": 10}, "result": {"employeeWeeks": null, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "noticeGiven": 1, "place": "ON", "weekWage": 53846, "years": 10}, "result": {"employeeWeeks": null, "pay": 376922, "payWeeks": 7, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "ON", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 10}, "result": {"employeeWeeks": null, "pay": 490001, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "ON", "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 10}, "result": {"employeeWeeks": null, "pay": 144000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 1, "months": 0, "place": "ON", "years": 10}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 1, "months": 0, "place": "ON", "weekWage": 80000, "years": 10}, "result": {"employeeWeeks": null, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 1, "months": 0, "noticeGiven": 1, "place": "ON", "weekWage": 53846, "years": 10}, "result": {"employeeWeeks": null, "pay": 376922, "payWeeks": 7, "weeks": 8}}
+{"request": {"days": 1, "months": 0, "place": "ON", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 10}, "result": {"employeeWeeks": null, "pay": 490001, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 1, "months": 0, "place": "ON", "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 10}, "result": {"employeeWeeks": null, "pay": 144000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 11, "place": "ON", "years": 14}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 11, "place": "ON", "weekWage": 80000, "years": 14}, "result": {"employeeWeeks": null, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 11, "noticeGiven": 1, "place": "ON", "weekWage": 53846, "years": 14}, "result": {"employeeWeeks": null, "pay": 376922, "payWeeks": 7, "weeks": 8}}
+{"request": {"days": 0, "months": 11, "place": "ON", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 14}, "result": {"employeeWeeks": null, "pay": 490001, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 11, "place": "ON", "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 14}, "result": {"employeeWeeks": null, "pay": 144000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "ON", "years": 15}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "ON", "weekWage": 80000, "years": 15}, "result": {"employeeWeeks": null, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "noticeGiven": 1, "place": "ON", "weekWage": 53846, "years": 15}, "result": {"employeeWeeks": null, "pay": 376922, "payWeeks": 7, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "ON", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 15}, "result": {"employeeWeeks": null, "pay": 490001, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "ON", "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 15}, "result": {"employeeWeeks": null, "pay": 144000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "ON", "years": 30}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "ON", "weekWage": 80000, "years": 30}, "result": {"employeeWeeks": null, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "noticeGiven": 1, "place": "ON", "weekWage": 53846, "years": 30}, "result": {"employeeWeeks": null, "pay": 376922, "payWeeks": 7, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "ON", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 30}, "result": {"employeeWeeks": null, "pay": 490001, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "ON", "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 30}, "result": {"employeeWeeks": null, "pay": 144000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 20, "months": 0, "place": "PE", "serviceDays": 29, "years": 0}, "result": {"employeeWeeks": 0, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 20, "months": 0, "place": "PE", "serviceDays": 29, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": 0, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 1, "place": "PE", "serviceDays": 30, "years": 0}, "result": {"employeeWeeks": 0, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 1, "place": "PE", "serviceDays": 30, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": 0, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 29, "months": 2, "place": "PE", "serviceDays": 90, "years": 0}, "result": {"employeeWeeks": 0, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 29, "months": 2, "place": "PE", "serviceDays": 90, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": 0, "pay": 80000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 3, "place": "PE", "serviceDays": 91, "years": 0}, "result": {"employeeWeeks": 0, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 3, "place": "PE", "serviceDays": 91, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": 0, "pay": 80000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 1, "months": 3, "place": "PE", "serviceDays": 92, "years": 0}, "result": {"employeeWeeks": 0, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 1, "months": 3, "place": "PE", "serviceDays": 92, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": 0, "pay": 80000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 6, "place": "PE", "serviceDays": 92, "years": 0}, "result": {"employeeWeeks": 1, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 6, "place": "PE", "serviceDays": 92, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": 1, "pay": 80000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 31, "months": 11, "place": "PE", "serviceDays": 92, "years": 0}, "result": {"employeeWeeks": 1, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 31, "months": 11, "place": "PE", "serviceDays": 92, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": 1, "pay": 80000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 0, "place": "PE", "years": 1}, "result": {"employeeWeeks": 1, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "PE", "weekWage": 80000, "years": 1}, "result": {"employeeWeeks": 1, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 1, "months": 0, "place": "PE", "years": 1}, "result": {"employeeWeeks": 1, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 1, "months": 0, "place": "PE", "weekWage": 80000, "years": 1}, "result": {"employeeWeeks": 1, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "PE", "years": 2}, "result": {"employeeWeeks": 1, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "PE", "weekWage": 80000, "years": 2}, "result": {"employeeWeeks": 1, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 11, "place": "PE", "years": 2}, "result": {"employeeWeeks": 1, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 11, "place": "PE", "weekWage": 80000, "years": 2}, "result": {"employeeWeeks": 1, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "PE", "years": 3}, "result": {"employeeWeeks": 1, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "PE", "weekWage": 80000, "years": 3}, "result": {"employeeWeeks": 1, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 1, "months": 0, "place": "PE", "years": 3}, "result": {"employeeWeeks": 1, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 1, "months": 0, "place": "PE", "weekWage": 80000, "years": 3}, "result": {"employeeWeeks": 1, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 6, "place": "PE", "years": 4}, "result": {"employeeWeeks": 1, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 6, "place": "PE", "weekWage": 80000, "years": 4}, "result": {"employeeWeeks": 1, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "PE", "years": 5}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 0, "place": "PE", "weekWage": 80000, "years": 5}, "result": {"employeeWeeks": 2, "pay": 320000, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 1, "months": 0, "place": "PE", "years": 5}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 1, "months": 0, "place": "PE", "weekWage": 80000, "years": 5}, "result": {"employeeWeeks": 2, "pay": 320000, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 0, "place": "PE", "years": 6}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 0, "place": "PE", "weekWage": 80000, "years": 6}, "result": {"employeeWeeks": 2, "pay": 320000, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 14, "months": 9, "place": "PE", "years": 7}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 14, "months": 9, "place": "PE", "weekWage": 80000, "years": 7}, "result": {"employeeWeeks": 2, "pay": 320000, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 0, "place": "PE", "years": 8}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 0, "place": "PE", "weekWage": 80000, "years": 8}, "result": {"employeeWeeks": 2, "pay": 320000, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 1, "months": 0, "place": "PE", "years": 8}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 1, "months": 0, "place": "PE", "weekWage": 80000, "years": 8}, "result": {"employeeWeeks": 2, "pay": 320000, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 0, "place": "PE", "years": 10}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 0, "months": 0, "place": "PE", "weekWage": 80000, "years": 10}, "result": {"employeeWeeks": 2, "pay": 480000, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 1, "months": 0, "place": "PE", "years": 10}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 1, "months": 0, "place": "PE", "weekWage": 80000, "years": 10}, "result": {"employeeWeeks": 2, "pay": 480000, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 0, "months": 11, "place": "PE", "years": 14}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 0, "months": 11, "place": "PE", "weekWage": 80000, "years": 14}, "result": {"employeeWeeks": 2, "pay": 480000, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 0, "months": 0, "place": "PE", "years": 15}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "PE", "weekWage": 80000, "years": 15}, "result": {"employeeWeeks": 2, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "PE", "years": 30}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "PE", "weekWage": 80000, "years": 30}, "result": {"employeeWeeks": 2, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 20, "months": 0, "place": "QC", "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 20, "months": 0, "place": "QC", "serviceDays": 29, "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 20, "months": 0, "place": "QC", "serviceDays": 29, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": null, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 20, "months": 0, "noticeGiven": 1, "place": "QC", "serviceDays": 29, "weekWage": 53846, "years": 0}, "result": {"employeeWeeks": null, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 1, "place": "QC", "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 1, "place": "QC", "serviceDays": 30, "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 1, "place": "QC", "serviceDays": 30, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": null, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 1, "noticeGiven": 1, "place": "QC", "serviceDays": 30, "weekWage": 53846, "years": 0}, "result": {"employeeWeeks": null, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 29, "months": 2, "place": "QC", "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 29, "months": 2, "place": "QC", "serviceDays": 90, "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 29, "months": 2, "place": "QC", "serviceDays": 90, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": null, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 29, "months": 2, "noticeGiven": 1, "place": "QC", "serviceDays": 90, "weekWage": 53846, "years": 0}, "result": {"employeeWeeks": null, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 3, "place": "QC", "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 3, "place": "QC", "serviceDays": 91, "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 3, "place": "QC", "serviceDays": 91, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": null, "pay": 80000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 3, "noticeGiven": 1, "place": "QC", "serviceDays": 91, "weekWage": 53846, "years": 0}, "result": {"employeeWeeks": null, "pay": 0, "payWeeks": 0, "weeks": 1}}
+{"request": {"days": 1, "months": 3, "place": "QC", "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 1, "months": 3, "place": "QC", "serviceDays": 92, "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 1, "months": 3, "place": "QC", "serviceDays": 92, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": null, "pay": 80000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 1, "months": 3, "noticeGiven": 1, "place": "QC", "serviceDays": 92, "weekWage": 53846, "years": 0}, "result": {"employeeWeeks": null, "pay": 0, "payWeeks": 0, "weeks": 1}}
+{"request": {"days": 0, "months": 6, "place": "QC", "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 6, "place": "QC", "serviceDays": 92, "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 6, "place": "QC", "serviceDays": 92, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": null, "pay": 80000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 6, "noticeGiven": 1, "place": "QC", "serviceDays": 92, "weekWage": 53846, "years": 0}, "result": {"employeeWeeks": null, "pay": 0, "payWeeks": 0, "weeks": 1}}
+{"request": {"days": 31, "months": 11, "place": "QC", "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 31, "months": 11, "place": "QC", "serviceDays": 92, "years": 0}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 31, "months": 11, "place": "QC", "serviceDays": 92, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": null, "pay": 80000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 31, "months": 11, "noticeGiven": 1, "place": "QC", "serviceDays": 92, "weekWage": 53846, "years": 0}, "result": {"employeeWeeks": null, "pay": 0, "payWeeks": 0, "weeks": 1}}
+{"request": {"days": 0, "months": 0, "place": "QC", "years": 1}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "QC", "weekWage": 80000, "years": 1}, "result": {"employeeWeeks": null, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "noticeGiven": 1, "place": "QC", "weekWage": 53846, "years": 1}, "result": {"employeeWeeks": null, "pay": 53846, "payWeeks": 1, "weeks": 2}}
+{"request": {"days": 1, "months": 0, "place": "QC", "years": 1}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 1, "months": 0, "place": "QC", "weekWage": 80000, "years": 1}, "result": {"employeeWeeks": null, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 1, "months": 0, "noticeGiven": 1, "place": "QC", "weekWage": 53846, "years": 1}, "result": {"employeeWeeks": null, "pay": 53846, "payWeeks": 1, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "QC", "years": 2}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "QC", "weekWage": 80000, "years": 2}, "result": {"employeeWeeks": null, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "noticeGiven": 1, "place": "QC", "weekWage": 53846, "years": 2}, "result": {"employeeWeeks": null, "pay": 53846, "payWeeks": 1, "weeks": 2}}
+{"request": {"days": 0, "months": 11, "place": "QC", "years": 2}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 11, "place": "QC", "weekWage": 80000, "years": 2}, "result": {"employeeWeeks": null, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 11, "noticeGiven": 1, "place": "QC", "weekWage": 53846, "years": 2}, "result": {"employeeWeeks": null, "pay": 53846, "payWeeks": 1, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "QC", "years": 3}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "QC", "weekWage": 80000, "years": 3}, "result": {"employeeWeeks": null, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "noticeGiven": 1, "place": "QC", "weekWage": 53846, "years": 3}, "result": {"employeeWeeks": null, "pay": 53846, "payWeeks": 1, "weeks": 2}}
+{"request": {"days": 1, "months": 0, "place": "QC", "years": 3}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 1, "months": 0, "place": "QC", "weekWage": 80000, "years": 3}, "result": {"employeeWeeks": null, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 1, "months": 0, "noticeGiven": 1, "place": "QC", "weekWage": 53846, "years": 3}, "result": {"employeeWeeks": null, "pay": 53846, "payWeeks": 1, "weeks": 2}}
+{"request": {"days": 0, "months": 6, "place": "QC", "years": 4}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 6, "place": "QC", "weekWage": 80000, "years": 4}, "result": {"employeeWeeks": null, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 6, "noticeGiven": 1, "place": "QC", "weekWage": 53846, "years": 4}, "result": {"employeeWeeks": null, "pay": 53846, "payWeeks": 1, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "QC", "years": 5}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 0, "place": "QC", "weekWage": 80000, "years": 5}, "result": {"employeeWeeks": null, "pay": 320000, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 0, "noticeGiven": 1, "place": "QC", "weekWage": 53846, "years": 5}, "result": {"employeeWeeks": null, "pay": 161538, "payWeeks": 3, "weeks": 4}}
+{"request": {"days": 1, "months": 0, "place": "QC", "years": 5}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 1, "months": 0, "place": "QC", "weekWage": 80000, "years": 5}, "result": {"employeeWeeks": null, "pay": 320000, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 1, "months": 0, "noticeGiven": 1, "place": "QC", "weekWage": 53846, "years": 5}, "result": {"employeeWeeks": null, "pay": 161538, "payWeeks": 3, "weeks": 4}}
+{"request": {"days": 0, "months": 0, "place": "QC", "years": 6}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 0, "place": "QC", "weekWage": 80000, "years": 6}, "result": {"employeeWeeks": null, "pay": 320000, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 0, "noticeGiven": 1, "place": "QC", "weekWage": 53846, "years": 6}, "result": {"employeeWeeks": null, "pay": 161538, "payWeeks": 3, "weeks": 4}}
+{"request": {"days": 14, "months": 9, "place": "QC", "years": 7}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 14, "months": 9, "place": "QC", "weekWage": 80000, "years": 7}, "result": {"employeeWeeks": null, "pay": 320000, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 14, "months": 9, "noticeGiven": 1, "place": "QC", "weekWage": 53846, "years": 7}, "result": {"employeeWeeks": null, "pay": 161538, "payWeeks": 3, "weeks": 4}}
+{"request": {"days": 0, "months": 0, "place": "QC", "years": 8}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 0, "place": "QC", "weekWage": 80000, "years": 8}, "result": {"employeeWeeks": null, "pay": 320000, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 0, "noticeGiven": 1, "place": "QC", "weekWage": 53846, "years": 8}, "result": {"employeeWeeks": null, "pay": 161538, "payWeeks": 3, "weeks": 4}}
+{"request": {"days": 1, "months": 0, "place": "QC", "years": 8}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 1, "months": 0, "place": "QC", "weekWage": 80000, "years": 8}, "result": {"employeeWeeks": null, "pay": 320000, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 1, "months": 0, "noticeGiven": 1, "place": "QC", "weekWage": 53846, "years": 8}, "result": {"employeeWeeks": null, "pay": 161538, "payWeeks": 3, "weeks": 4}}
+{"request": {"days": 0, "months": 0, "place": "QC", "years": 10}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "QC", "weekWage": 80000, "years": 10}, "result": {"employeeWeeks": null, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "noticeGiven": 1, "place": "QC", "weekWage": 53846, "years": 10}, "result": {"employeeWeeks": null, "pay": 376922, "payWeeks": 7, "weeks": 8}}
+{"request": {"days": 1, "months": 0, "place": "QC", "years": 10}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 1, "months": 0, "place": "QC", "weekWage": 80000, "years": 10}, "result": {"employeeWeeks": null, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 1, "months": 0, "noticeGiven": 1, "place": "QC", "weekWage": 53846, "years": 10}, "result": {"employeeWeeks": null, "pay": 376922, "payWeeks": 7, "weeks": 8}}
+{"request": {"days": 0, "months": 11, "place": "QC", "years": 14}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 11, "place": "QC", "weekWage": 80000, "years": 14}, "result": {"employeeWeeks": null, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 11, "noticeGiven": 1, "place": "QC", "weekWage": 53846, "years": 14}, "result": {"employeeWeeks": null, "pay": 376922, "payWeeks": 7, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "QC", "years": 15}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "QC", "weekWage": 80000, "years": 15}, "result": {"employeeWeeks": null, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "noticeGiven": 1, "place": "QC", "weekWage": 53846, "years": 15}, "result": {"employeeWeeks": null, "pay": 376922, "payWeeks": 7, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "QC", "years": 30}, "result": {"employeeWeeks": null, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "QC", "weekWage": 80000, "years": 30}, "result": {"employeeWeeks": null, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "noticeGiven": 1, "place": "QC", "weekWage": 53846, "years": 30}, "result": {"employeeWeeks": null, "pay": 376922, "payWeeks": 7, "weeks": 8}}
+{"request": {"days": 20, "months": 0, "place": "SK", "serviceDays": 29, "years": 0}, "result": {"employeeWeeks": 0, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 20, "months": 0, "place": "SK", "serviceDays": 29, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": 0, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 20, "months": 0, "place": "SK", "serviceDays": 29, "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 0}, "result": {"employeeWeeks": 0, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 20, "months": 0, "place": "SK", "serviceDays": 29, "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 0}, "result": {"employeeWeeks": 0, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 1, "place": "SK", "serviceDays": 30, "years": 0}, "result": {"employeeWeeks": 0, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 1, "place": "SK", "serviceDays": 30, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": 0, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 1, "place": "SK", "serviceDays": 30, "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 0}, "result": {"employeeWeeks": 0, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 1, "place": "SK", "serviceDays": 30, "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 0}, "result": {"employeeWeeks": 0, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 29, "months": 2, "place": "SK", "serviceDays": 90, "years": 0}, "result": {"employeeWeeks": 0, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 29, "months": 2, "place": "SK", "serviceDays": 90, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": 0, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 29, "months": 2, "place": "SK", "serviceDays": 90, "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 0}, "result": {"employeeWeeks": 0, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 29, "months": 2, "place": "SK", "serviceDays": 90, "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 0}, "result": {"employeeWeeks": 0, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 3, "place": "SK", "serviceDays": 91, "years": 0}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 3, "place": "SK", "serviceDays": 91, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": 2, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 3, "place": "SK", "serviceDays": 91, "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 0}, "result": {"employeeWeeks": 2, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 3, "place": "SK", "serviceDays": 91, "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 0}, "result": {"employeeWeeks": 2, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 1, "months": 3, "place": "SK", "serviceDays": 92, "years": 0}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 1, "months": 3, "place": "SK", "serviceDays": 92, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": 2, "pay": 80000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 1, "months": 3, "place": "SK", "serviceDays": 92, "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 0}, "result": {"employeeWeeks": 2, "pay": 61250, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 1, "months": 3, "place": "SK", "serviceDays": 92, "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 0}, "result": {"employeeWeeks": 2, "pay": 18000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 6, "place": "SK", "serviceDays": 92, "years": 0}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 6, "place": "SK", "serviceDays": 92, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": 2, "pay": 80000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 6, "place": "SK", "serviceDays": 92, "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 0}, "result": {"employeeWeeks": 2, "pay": 61250, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 6, "place": "SK", "serviceDays": 92, "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 0}, "result": {"employeeWeeks": 2, "pay": 18000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 31, "months": 11, "place": "SK", "serviceDays": 92, "years": 0}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 31, "months": 11, "place": "SK", "serviceDays": 92, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": 2, "pay": 80000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 31, "months": 11, "place": "SK", "serviceDays": 92, "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 0}, "result": {"employeeWeeks": 2, "pay": 61250, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 31, "months": 11, "place": "SK", "serviceDays": 92, "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 0}, "result": {"employeeWeeks": 2, "pay": 18000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 0, "place": "SK", "years": 1}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 0, "place": "SK", "weekWage": 80000, "years": 1}, "result": {"employeeWeeks": 2, "pay": 80000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 0, "place": "SK", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 1}, "result": {"employeeWeeks": 2, "pay": 61250, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 0, "place": "SK", "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 1}, "result": {"employeeWeeks": 2, "pay": 18000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 1, "months": 0, "place": "SK", "years": 1}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 1, "months": 0, "place": "SK", "weekWage": 80000, "years": 1}, "result": {"employeeWeeks": 2, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 1, "months": 0, "place": "SK", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 1}, "result": {"employeeWeeks": 2, "pay": 122500, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 1, "months": 0, "place": "SK", "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 1}, "result": {"employeeWeeks": 2, "pay": 36000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "SK", "years": 2}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "SK", "weekWage": 80000, "years": 2}, "result": {"employeeWeeks": 2, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "SK", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 2}, "result": {"employeeWeeks": 2, "pay": 122500, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "SK", "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 2}, "result": {"employeeWeeks": 2, "pay": 36000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 11, "place": "SK", "years": 2}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 11, "place": "SK", "weekWage": 80000, "years": 2}, "result": {"employeeWeeks": 2, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 11, "place": "SK", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 2}, "result": {"employeeWeeks": 2, "pay": 122500, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 11, "place": "SK", "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 2}, "result": {"employeeWeeks": 2, "pay": 36000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "SK", "years": 3}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "SK", "weekWage": 80000, "years": 3}, "result": {"employeeWeeks": 2, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "SK", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 3}, "result": {"employeeWeeks": 2, "pay": 122500, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "SK", "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 3}, "result": {"employeeWeeks": 2, "pay": 36000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 1, "months": 0, "place": "SK", "years": 3}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 1, "months": 0, "place": "SK", "weekWage": 80000, "years": 3}, "result": {"employeeWeeks": 2, "pay": 320000, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 1, "months": 0, "place": "SK", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 3}, "result": {"employeeWeeks": 2, "pay": 245001, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 1, "months": 0, "place": "SK", "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 3}, "result": {"employeeWeeks": 2, "pay": 72000, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 6, "place": "SK", "years": 4}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 6, "place": "SK", "weekWage": 80000, "years": 4}, "result": {"employeeWeeks": 2, "pay": 320000, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 6, "place": "SK", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 4}, "result": {"employeeWeeks": 2, "pay": 245001, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 6, "place": "SK", "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 4}, "result": {"employeeWeeks": 2, "pay": 72000, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 0, "place": "SK", "years": 5}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 0, "place": "SK", "weekWage": 80000, "years": 5}, "result": {"employeeWeeks": 2, "pay": 320000, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 0, "place": "SK", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 5}, "result": {"employeeWeeks": 2, "pay": 245001, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 0, "place": "SK", "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 5}, "result": {"employeeWeeks": 2, "pay": 72000, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 1, "months": 0, "place": "SK", "years": 5}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 1, "months": 0, "place": "SK", "weekWage": 80000, "years": 5}, "result": {"employeeWeeks": 2, "pay": 480000, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 1, "months": 0, "place": "SK", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 5}, "result": {"employeeWeeks": 2, "pay": 367501, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 1, "months": 0, "place": "SK", "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 5}, "result": {"employeeWeeks": 2, "pay": 108000, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 0, "months": 0, "place": "SK", "years": 6}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 0, "months": 0, "place": "SK", "weekWage": 80000, "years": 6}, "result": {"employeeWeeks": 2, "pay": 480000, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 0, "months": 0, "place": "SK", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 6}, "result": {"employeeWeeks": 2, "pay": 367501, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 0, "months": 0, "place": "SK", "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 6}, "result": {"employeeWeeks": 2, "pay": 108000, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 14, "months": 9, "place": "SK", "years": 7}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 14, "months": 9, "place": "SK", "weekWage": 80000, "years": 7}, "result": {"employeeWeeks": 2, "pay": 480000, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 14, "months": 9, "place": "SK", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 7}, "result": {"employeeWeeks": 2, "pay": 367501, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 14, "months": 9, "place": "SK", "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 7}, "result": {"employeeWeeks": 2, "pay": 108000, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 0, "months": 0, "place": "SK", "years": 8}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 0, "months": 0, "place": "SK", "weekWage": 80000, "years": 8}, "result": {"employeeWeeks": 2, "pay": 480000, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 0, "months": 0, "place": "SK", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 8}, "result": {"employeeWeeks": 2, "pay": 367501, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 0, "months": 0, "place": "SK", "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 8}, "result": {"employeeWeeks": 2, "pay": 108000, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 1, "months": 0, "place": "SK", "years": 8}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 1, "months": 0, "place": "SK", "weekWage": 80000, "years": 8}, "result": {"employeeWeeks": 2, "pay": 480000, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 1, "months": 0, "place": "SK", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 8}, "result": {"employeeWeeks": 2, "pay": 367501, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 1, "months": 0, "place": "SK", "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 8}, "result": {"employeeWeeks": 2, "pay": 108000, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 0, "months": 0, "place": "SK", "years": 10}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 0, "months": 0, "place": "SK", "weekWage": 80000, "years": 10}, "result": {"employeeWeeks": 2, "pay": 480000, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 0, "months": 0, "place": "SK", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 10}, "result": {"employeeWeeks": 2, "pay": 367501, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 0, "months": 0, "place": "SK", "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 10}, "result": {"employeeWeeks": 2, "pay": 108000, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 1, "months": 0, "place": "SK", "years": 10}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 1, "months": 0, "place": "SK", "weekWage": 80000, "years": 10}, "result": {"employeeWeeks": 2, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 1, "months": 0, "place": "SK", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 10}, "result": {"employeeWeeks": 2, "pay": 490001, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 1, "months": 0, "place": "SK", "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 10}, "result": {"employeeWeeks": 2, "pay": 144000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 11, "place": "SK", "years": 14}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 11, "place": "SK", "weekWage": 80000, "years": 14}, "result": {"employeeWeeks": 2, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 11, "place": "SK", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 14}, "result": {"employeeWeeks": 2, "pay": 490001, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 11, "place": "SK", "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 14}, "result": {"employeeWeeks": 2, "pay": 144000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "SK", "years": 15}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "SK", "weekWage": 80000, "years": 15}, "result": {"employeeWeeks": 2, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "SK", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 15}, "result": {"employeeWeeks": 2, "pay": 490001, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "SK", "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 15}, "result": {"employeeWeeks": 2, "pay": 144000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "SK", "years": 30}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "SK", "weekWage": 80000, "years": 30}, "result": {"employeeWeeks": 2, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "SK", "weekWages": [80000, 60000, 0, 70001, 80000, 80000, 40000, 80000], "years": 30}, "result": {"employeeWeeks": 2, "pay": 490001, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "SK", "weekWages": [18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000, 18000], "years": 30}, "result": {"employeeWeeks": 2, "pay": 144000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 20, "months": 0, "place": "YT", "years": 0}, "result": {"employeeWeeks": 0, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 20, "months": 0, "place": "YT", "serviceDays": 29, "years": 0}, "result": {"employeeWeeks": 0, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 20, "months": 0, "place": "YT", "serviceDays": 29, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": 0, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 1, "place": "YT", "years": 0}, "result": {"employeeWeeks": 0, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 1, "place": "YT", "serviceDays": 30, "years": 0}, "result": {"employeeWeeks": 0, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 1, "place": "YT", "serviceDays": 30, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": 0, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 29, "months": 2, "place": "YT", "years": 0}, "result": {"employeeWeeks": 0, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 29, "months": 2, "place": "YT", "serviceDays": 90, "years": 0}, "result": {"employeeWeeks": 0, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 29, "months": 2, "place": "YT", "serviceDays": 90, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": 0, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 3, "place": "YT", "years": 0}, "result": {"employeeWeeks": 0, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 3, "place": "YT", "serviceDays": 91, "years": 0}, "result": {"employeeWeeks": 0, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 3, "place": "YT", "serviceDays": 91, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": 0, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 1, "months": 3, "place": "YT", "years": 0}, "result": {"employeeWeeks": 0, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 1, "months": 3, "place": "YT", "serviceDays": 92, "years": 0}, "result": {"employeeWeeks": 0, "pay": null, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 1, "months": 3, "place": "YT", "serviceDays": 92, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": 0, "pay": 0, "payWeeks": 0, "weeks": 0}}
+{"request": {"days": 0, "months": 6, "place": "YT", "years": 0}, "result": {"employeeWeeks": 1, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 6, "place": "YT", "serviceDays": 92, "years": 0}, "result": {"employeeWeeks": 1, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 6, "place": "YT", "serviceDays": 92, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": 1, "pay": 80000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 31, "months": 11, "place": "YT", "years": 0}, "result": {"employeeWeeks": 1, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 31, "months": 11, "place": "YT", "serviceDays": 92, "years": 0}, "result": {"employeeWeeks": 1, "pay": null, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 31, "months": 11, "place": "YT", "serviceDays": 92, "weekWage": 80000, "years": 0}, "result": {"employeeWeeks": 1, "pay": 80000, "payWeeks": 1, "weeks": 1}}
+{"request": {"days": 0, "months": 0, "place": "YT", "years": 1}, "result": {"employeeWeeks": 1, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "YT", "weekWage": 80000, "years": 1}, "result": {"employeeWeeks": 1, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 1, "months": 0, "place": "YT", "years": 1}, "result": {"employeeWeeks": 1, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 1, "months": 0, "place": "YT", "weekWage": 80000, "years": 1}, "result": {"employeeWeeks": 1, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "YT", "years": 2}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "YT", "weekWage": 80000, "years": 2}, "result": {"employeeWeeks": 2, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 11, "place": "YT", "years": 2}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 11, "place": "YT", "weekWage": 80000, "years": 2}, "result": {"employeeWeeks": 2, "pay": 160000, "payWeeks": 2, "weeks": 2}}
+{"request": {"days": 0, "months": 0, "place": "YT", "years": 3}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 3, "weeks": 3}}
+{"request": {"days": 0, "months": 0, "place": "YT", "weekWage": 80000, "years": 3}, "result": {"employeeWeeks": 2, "pay": 240000, "payWeeks": 3, "weeks": 3}}
+{"request": {"days": 1, "months": 0, "place": "YT", "years": 3}, "result": {"employeeWeeks": 2, "pay": null, "payWeeks": 3, "weeks": 3}}
+{"request": {"days": 1, "months": 0, "place": "YT", "weekWage": 80000, "years": 3}, "result": {"employeeWeeks": 2, "pay": 240000, "payWeeks": 3, "weeks": 3}}
+{"request": {"days": 0, "months": 6, "place": "YT", "years": 4}, "result": {"employeeWeeks": 3, "pay": null, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 6, "place": "YT", "weekWage": 80000, "years": 4}, "result": {"employeeWeeks": 3, "pay": 320000, "payWeeks": 4, "weeks": 4}}
+{"request": {"days": 0, "months": 0, "place": "YT", "years": 5}, "result": {"employeeWeeks": 3, "pay": null, "payWeeks": 5, "weeks": 5}}
+{"request": {"days": 0, "months": 0, "place": "YT", "weekWage": 80000, "years": 5}, "result": {"employeeWeeks": 3, "pay": 400000, "payWeeks": 5, "weeks": 5}}
+{"request": {"days": 1, "months": 0, "place": "YT", "years": 5}, "result": {"employeeWeeks": 3, "pay": null, "payWeeks": 5, "weeks": 5}}
+{"request": {"days": 1, "months": 0, "place": "YT", "weekWage": 80000, "years": 5}, "result": {"employeeWeeks": 3, "pay": 400000, "payWeeks": 5, "weeks": 5}}
+{"request": {"days": 0, "months": 0, "place": "YT", "years": 6}, "result": {"employeeWeeks": 4, "pay": null, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 0, "months": 0, "place": "YT", "weekWage": 80000, "years": 6}, "result": {"employeeWeeks": 4, "pay": 480000, "payWeeks": 6, "weeks": 6}}
+{"request": {"days": 14, "months": 9, "place": "YT", "years": 7}, "result": {"employeeWeeks": 4, "pay": null, "payWeeks": 7, "weeks": 7}}
+{"request": {"days": 14, "months": 9, "place": "YT", "weekWage": 80000, "years": 7}, "result": {"employeeWeeks": 4, "pay": 560000, "payWeeks": 7, "weeks": 7}}
+{"request": {"days": 0, "months": 0, "place": "YT", "years": 8}, "result": {"employeeWeeks": 4, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "YT", "weekWage": 80000, "years": 8}, "result": {"employeeWeeks": 4, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 1, "months": 0, "place": "YT", "years": 8}, "result": {"employeeWeeks": 4, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 1, "months": 0, "place": "YT", "weekWage": 80000, "years": 8}, "result": {"employeeWeeks": 4, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "YT", "years": 10}, "result": {"employeeWeeks": 4, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "YT", "weekWage": 80000, "years": 10}, "result": {"employeeWeeks": 4, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 1, "months": 0, "place": "YT", "years": 10}, "result": {"employeeWeeks": 4, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 1, "months": 0, "place": "YT", "weekWage": 80000, "years": 10}, "result": {"employeeWeeks": 4, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 11, "place": "YT", "years": 14}, "result": {"employeeWeeks": 4, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 11, "place": "YT", "weekWage": 80000, "years": 14}, "result": {"employeeWeeks": 4, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "YT", "years": 15}, "result": {"employeeWeeks": 4, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "YT", "weekWage": 80000, "years": 15}, "result": {"employeeWeeks": 4, "pay": 640000, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "YT", "years": 30}, "result": {"employeeWeeks": 4, "pay": null, "payWeeks": 8, "weeks": 8}}
+{"request": {"days": 0, "months": 0, "place": "YT", "weekWage": 80000, "years": 30}, "result": {"employeeWeeks": 4, "pay": 640000, "payWeeks": 8, "weeks": 8}}

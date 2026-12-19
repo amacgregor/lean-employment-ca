@@ -1,7 +1,7 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "project": "lean-employment-ca",
-  "activeDomain": "overtime",
+  "activeDomain": "roe",
   "dimensions": [
     "primary_source",
     "core_rules",
@@ -116,8 +116,12 @@
           "dimension": "primary_source",
           "weight": 1,
           "title": "PEI Minimum Wage Order read",
-          "status": "open",
-          "note": "Minimum wages currently rest on government news releases; order not yet read"
+          "status": "done",
+          "note": "EC2022-656, EC2023-840, EC2025-326 and EC2026-379 read; every rate confirmed",
+          "evidence": [
+            "docs/sources.md:EC2026-379",
+            "Employment/MinimumWage.lean:row"
+          ]
         },
         {
           "id": "law-nb",
@@ -125,8 +129,11 @@
           "dimension": "primary_source",
           "weight": 1,
           "title": "NB Employment Standards Act current consolidation read",
-          "status": "open",
-          "note": "Act on laws.gnb.ca was only current to Jan 1, 2024; post-2024 rules rest on gnb.ca pages"
+          "status": "done",
+          "note": "Act consolidated to Jun 12, 2026 on laws.gnb.ca; Minimum Wage Regulation 2022-15; Royal Gazette notices",
+          "evidence": [
+            "docs/sources.md:consolidated to June 12, 2026"
+          ]
         },
         {
           "id": "law-ab",
@@ -134,8 +141,11 @@
           "dimension": "primary_source",
           "weight": 1,
           "title": "Alberta Employment Standards Code read directly",
-          "status": "open",
-          "note": "Currently rests on alberta.ca guide pages; statute text not yet verified"
+          "status": "done",
+          "note": "Code current to Nov 26, 2025 and Regulation current to Jan 1, 2026, from kings-printer.alberta.ca",
+          "evidence": [
+            "docs/sources.md:kings-printer.alberta.ca"
+          ]
         },
         {
           "id": "law-on",
@@ -143,8 +153,11 @@
           "dimension": "primary_source",
           "weight": 1,
           "title": "Ontario Employment Standards Act, 2000 read directly",
-          "status": "open",
-          "note": "Currently rests on ontario.ca guide pages; Act not yet read"
+          "status": "done",
+          "note": "Act and O. Reg. 285/01 on ontario.ca/laws, current to Dec 9, 2026",
+          "evidence": [
+            "docs/sources.md:ontario.ca/laws, current to December 9, 2026"
+          ]
         },
         {
           "id": "law-qc",
@@ -152,8 +165,12 @@
           "dimension": "primary_source",
           "weight": 1,
           "title": "Quebec Act respecting labour standards read directly",
-          "status": "open",
-          "note": "Currently rests on cnesst.gouv.qc.ca pages; statute text not yet verified"
+          "status": "done",
+          "note": "Act current to Oct 15, 2026 and Regulation current to Aug 1, 2026, read on legisquebec.gouv.qc.ca. Two rules corrected: work on a holiday (s.63) and vacation in the first year (s.67). Earlier minimum wage amounts rest on the Gazette orders",
+          "evidence": [
+            "docs/sources.md:Quebec, differences found in the Act",
+            "Employment/Holiday.lean:worked"
+          ]
         },
         {
           "id": "law-sk",
@@ -161,8 +178,11 @@
           "dimension": "primary_source",
           "weight": 1,
           "title": "Saskatchewan Employment Act read directly",
-          "status": "open",
-          "note": "Currently rests on saskatchewan.ca pages; statute text not yet verified"
+          "status": "done",
+          "note": "Act as amended by 2025 c 17; Employment Standards Regulations, 2025 as made (Gazette, Dec 24, 2025). Later amendments to the Regulations not checked",
+          "evidence": [
+            "docs/sources.md:The Employment Standards Regulations, 2025"
+          ]
         },
         {
           "id": "law-yt",
@@ -170,8 +190,11 @@
           "dimension": "primary_source",
           "weight": 1,
           "title": "Yukon Employment Standards Act read directly",
-          "status": "open",
-          "note": "Currently rests on 2021 and 2023 fact sheets and yukon.ca pages; Act not yet read"
+          "status": "done",
+          "note": "Act as amended to SY 2023 c.6, read in the Internet Archive's capture of Dec 11, 2026 of the laws.yukon.ca file. Exemption regulations read only in copies of 1999",
+          "evidence": [
+            "docs/sources.md:The Act as amended to 2023, c.6"
+          ]
         },
         {
           "id": "law-ns-2027",
@@ -190,14 +213,15 @@
       "items": [
         {
           "id": "mw-core-12",
-          "scope": "12/14",
+          "scope": "ALL",
           "dimension": "core_rules",
           "weight": 5,
-          "title": "General minimum wage rates from Jan 2024 onward (all except QC pre-May 2024 and NU post-Aug 2026)",
+          "title": "General minimum wage rates from Jan 2024 onward, all 14 jurisdictions",
           "status": "done",
-          "note": "CA, AB, BC, MB, NB, NL, NS, NT, ON, PE, SK, YT covered from Jan 2024",
+          "note": "All 14 covered from Jan 2024 to each place's last known day",
           "evidence": [
-            "Employment/MinimumWage.lean:row"
+            "Employment/MinimumWage.lean:row",
+            "Employment/MinimumWage.lean:rate"
           ]
         },
         {
@@ -206,8 +230,12 @@
           "dimension": "core_rules",
           "weight": 1,
           "title": "Quebec general minimum wage Jan–Apr 2024",
-          "status": "open",
-          "note": "2024 release states $0.50 increase to $15.75 on May 1, 2024, but earlier rate's start date is unconfirmed"
+          "status": "done",
+          "note": "$15.25 from May 1, 2023: O.C. 700-2023, Gazette officielle of Apr 12, 2023",
+          "evidence": [
+            "docs/sources.md:700-2023",
+            "scripts/test_oracle.py:{\"place\": \"QC\", \"date\": \"2024-04-30\"}, {\"rate\": 1525}"
+          ]
         },
         {
           "id": "mw-nu-sep-2026",
@@ -215,8 +243,12 @@
           "dimension": "core_rules",
           "weight": 1,
           "title": "Nunavut minimum wage from Sep 1, 2026",
-          "status": "open",
-          "note": "News reports cite $20.17, but official government/Gazette notice has not been located"
+          "status": "done",
+          "note": "$20.17 from Sep 1, 2026: notice in the Nunavut Gazette of Jul 31, 2026",
+          "evidence": [
+            "docs/sources.md:$20.17 from September 1, 2026",
+            "scripts/test_oracle.py:{\"place\": \"NU\", \"date\": \"2026-09-01\"}, {\"rate\": 2017}"
+          ]
         },
         {
           "id": "mw-reporting-pay",
@@ -236,9 +268,15 @@
           "scope": "ALL",
           "dimension": "edge_cases",
           "weight": 2,
-          "title": "Special minimum wages (ON/AB students, QC tipped, piece rates, live-in workers)",
-          "status": "open",
-          "note": "Not implemented; requires either implementation or explicit maintainer sign-off as out-of-scope"
+          "title": "Special minimum wages, where the law has them",
+          "status": "done",
+          "note": "On file for AB, BC, NB, NS, ON and QC. MB, NL, PE, NT and NU were read and have one rate for all. Not looked for in the federal, Saskatchewan and Yukon laws. The rules don't decide who gets a rate",
+          "evidence": [
+            "Employment/MinimumWage.lean:special",
+            "Employment/MinimumWage.lean:special_increasing",
+            "Oracle.lean:\"kind\"",
+            "docs/sources.md:Special rates, in `MinimumWage.special`"
+          ]
         },
         {
           "id": "mw-proof-increasing",
@@ -261,6 +299,7 @@
           "status": "done",
           "note": "Checked in scripts/test_oracle.py and Lean examples",
           "evidence": [
+            "Employment/MinimumWage.lean:example : nunavut 3966 3730 1441 1419 1900 = 1975",
             "scripts/test_oracle.py:KNOWN"
           ]
         }
@@ -304,7 +343,8 @@
           "status": "done",
           "note": "Implemented and tested for 10 jurisdictions",
           "evidence": [
-            "Employment/Overtime.lean"
+            "Employment/Overtime.lean:rule",
+            "Employment/Overtime.lean:example : [hours .QC [9, 9, 9, 9, 9], hours .QC [8, 8, 8, 8, 8, 8], hours .QC [9, 9, 10, 10] 1] ="
           ]
         },
         {
@@ -317,7 +357,7 @@
           "note": "Implemented via holidayDay, from the interpretation guide to section 40; both guide examples checked",
           "evidence": [
             "Employment/Overtime.lean:holidayWeek",
-            "Oracle.lean:holidayDay"
+            "Oracle.lean:\"holidayDay\""
           ]
         },
         {
@@ -326,8 +366,8 @@
           "dimension": "edge_cases",
           "weight": 1,
           "title": "Holiday-in-week rule for NS, NL, and PEI",
-          "status": "open",
-          "note": "Statutes are silent; needs maintainer decision on keeping refusal vs encoding plain reading as documented interpretation"
+          "status": "n/a",
+          "note": "The NS Code, NL Act and PEI Act were read and don't say how a holiday changes the week. Never guess: the oracle refuses holidays there (vectors/errors.jsonl)"
         },
         {
           "id": "ot-regular-rate-6",
@@ -338,7 +378,8 @@
           "status": "done",
           "note": "Implemented in Employment/RegularRate.lean",
           "evidence": [
-            "Employment/RegularRate.lean:rate"
+            "Employment/RegularRate.lean:rate",
+            "Employment/RegularRate.lean:allowed"
           ]
         },
         {
@@ -350,7 +391,7 @@
           "status": "done",
           "note": "Implemented as period and incentive bases. Alberta rests on the alberta.ca page; the Code could not be fetched (see law-ab)",
           "evidence": [
-            "Employment/RegularRate.lean:incentive",
+            "Employment/RegularRate.lean:| .AB | .NT => [.incentive]",
             "Employment/RegularRate.lean:allowed",
             "Oracle.lean:runRegularRate"
           ]
@@ -364,7 +405,7 @@
           "status": "done",
           "note": "Implemented via tenHourDays",
           "evidence": [
-            "Oracle.lean:tenHourDays"
+            "Oracle.lean:\"tenHourDays\""
           ]
         },
         {
@@ -376,7 +417,8 @@
           "status": "done",
           "note": "Implemented via dayOffMinutes",
           "evidence": [
-            "Oracle.lean:dayOffMinutes"
+            "Employment/Overtime.lean:dayOff",
+            "Oracle.lean:\"dayOffMinutes\""
           ]
         },
         {
@@ -388,7 +430,7 @@
           "status": "done",
           "note": "Documented and handled via holidayMinutes and rate input",
           "evidence": [
-            "Oracle.lean:holidayMinutes"
+            "Oracle.lean:\"holidayMinutes\""
           ]
         },
         {
@@ -400,6 +442,7 @@
           "status": "done",
           "note": "Implemented in oracle averaging",
           "evidence": [
+            "Employment/Overtime.lean:averaged",
             "Oracle.lean:runAveraging"
           ]
         },
@@ -427,7 +470,7 @@
           "evidence": [
             "Employment/Overtime.lean:averaging",
             "Employment/Overtime.lean:arranged",
-            "Oracle.lean:dayLimits"
+            "Oracle.lean:\"dayLimits\""
           ]
         },
         {
@@ -439,7 +482,8 @@
           "status": "done",
           "note": "Implemented via group field",
           "evidence": [
-            "Oracle.lean:group"
+            "Employment/Overtime.lean:groups",
+            "Oracle.lean:\"group\""
           ]
         },
         {
@@ -452,7 +496,7 @@
           "note": "From government pages, not regulation text. Ontario: all 8 pages of the special-rules guide read; the limits are on 4 of them",
           "evidence": [
             "Employment/Overtime.lean:groups",
-            "Oracle.lean:carryMinutes"
+            "Oracle.lean:\"carryMinutes\""
           ]
         },
         {
@@ -469,22 +513,62 @@
           ]
         },
         {
-          "id": "ot-averaging-territories",
-          "scope": "NT/NU/YT",
+          "id": "ot-averaging-nt-nu",
+          "scope": "NT/NU",
           "dimension": "edge_cases",
           "weight": 1,
-          "title": "Overtime averaging in the territories",
-          "status": "open",
-          "note": "NWT s.11 and Nunavut s.7 leave the terms to an officer order or permit, so there is no general rule to encode; Yukon ss.10-11 not read (laws.yukon.ca refuses automated access, no yukon.ca page found). Needs maintainer decision or the Yukon Act"
+          "title": "Overtime averaging in the Northwest Territories and Nunavut",
+          "status": "n/a",
+          "note": "NWT s.11 and Nunavut s.7 leave the terms to an officer's order or permit, so the law has no general rule; the oracle refuses"
         },
         {
-          "id": "ot-groups-remaining",
-          "scope": "ALL",
+          "id": "ot-averaging-yt",
+          "scope": "YT",
+          "dimension": "edge_cases",
+          "weight": 1,
+          "title": "Yukon: the two-week agreement of section 11; section 10 is by director's order",
+          "status": "done",
+          "note": "s.11: overtime after 80 hours in two weeks. s.10 leaves the terms to the director's order, so it is refused",
+          "evidence": [
+            "Employment/Overtime.lean:averaging",
+            "docs/sources.md:Yukon's section 11 lets an agreement set days of up to 12 hours"
+          ]
+        },
+        {
+          "id": "ot-groups-read",
+          "scope": "CA/AB/BC/MB/NB/SK",
           "dimension": "edge_cases",
           "weight": 2,
-          "title": "Remaining group limits and exemptions",
-          "status": "open",
-          "note": "Ontario is finished: all eight pages of the special-rules guide read, and the last four hold only exemptions. Not read: Alberta firefighters and caregivers; federal bus, shipping and rail; groups in BC, SK, MB, NB, NL, PE and the territories. Jobs exempt from overtime are not modelled anywhere. Needs either the reading or maintainer sign-off on scope"
+          "title": "Group limits read in the regulations: federal ships, Alberta caregivers and short months, BC, Manitoba, New Brunswick and Saskatchewan groups",
+          "status": "done",
+          "note": "Federal drivers confirmed, and two holidays in their week refused. NL, NS, NT, NU and the PEI Regulations were read and add no group",
+          "evidence": [
+            "Employment/Overtime.lean:groups",
+            "Oracle.lean:\"shortMonth\"",
+            "Oracle.lean:\"oilTruck\"",
+            "Oracle.lean:\"finFishLiveIn\"",
+            "docs/sources.md:British Columbia, groups",
+            "docs/sources.md:Manitoba, groups",
+            "docs/sources.md:Federal, ships"
+          ]
+        },
+        {
+          "id": "ot-exempt-jobs",
+          "scope": "ALL",
+          "dimension": "edge_cases",
+          "weight": 1,
+          "title": "Jobs that a law exempts from overtime, and the conditions of each group",
+          "status": "out-of-scope",
+          "note": "The rules don't decide whether a job is exempt or in a group; the caller does. Left out by the maintainer's decision of Dec 18, 2026"
+        },
+        {
+          "id": "ot-groups-schedules",
+          "scope": "CA/AB/BC/MB/PE/YT",
+          "dimension": "edge_cases",
+          "weight": 1,
+          "title": "Group rules that were read but need more than a day and a week limit, and two sources not found",
+          "status": "deferred",
+          "note": "Read, not in the rules: Alberta firefighters (s.43.75 doesn't say how to count one week); federal weeks of mixed city and highway driving; BC surface mines, the logger's sixth day and silviculture piece rates; Manitoba residential caregivers and the landscaper's 2,080 hours. Not found: PEI Board orders for a longer week; current Yukon exemption regulations (read in copies of 1999). Deferred by the maintainer's decision of Dec 18, 2026. The oracle refuses these requests"
         },
         {
           "id": "ot-regular-rate-none",
@@ -501,8 +585,8 @@
           "dimension": "edge_cases",
           "weight": 1,
           "title": "Time off in place of overtime pay (banked time)",
-          "status": "deferred",
-          "note": "Non-cash time-bank tracking left out for now; confirm with maintainer if permanently out-of-scope"
+          "status": "out-of-scope",
+          "note": "Time off in place of overtime pay is not cash. Left out by the maintainer's decision of Dec 18, 2026"
         },
         {
           "id": "ot-proofs",
@@ -527,6 +611,7 @@
           "status": "done",
           "note": "Includes ON fixed/fluctuating salary & holiday-week examples and YT 59h week",
           "evidence": [
+            "Employment/Overtime.lean:example : [hours .SK [4, 8, 10, 8, 8, 8], hours .SK [8, 8, 8, 8, 8, 8]] = [(6, 0), (8, 0)]",
             "scripts/test_oracle.py:KNOWN"
           ]
         }
@@ -555,8 +640,8 @@
           "dimension": "edge_cases",
           "weight": 1,
           "title": "Substitute day off in place of holiday pay",
-          "status": "deferred",
-          "note": "Not modelled; confirm with maintainer whether permanently out-of-scope"
+          "status": "out-of-scope",
+          "note": "A day off in place of holiday pay is not cash. Left out by the maintainer's decision of Dec 18, 2026"
         },
         {
           "id": "hol-proofs",
@@ -581,6 +666,7 @@
           "status": "done",
           "note": "Checked in CI",
           "evidence": [
+            "Employment/Holiday.lean:example : let w := worked .AB 20000 2500 480; w.holiday + w.worked = 50000",
             "scripts/test_oracle.py:KNOWN"
           ]
         }
@@ -608,8 +694,12 @@
           "dimension": "edge_cases",
           "weight": 1,
           "title": "Resolve AB 5th-year wording and SK $1,615.39 vs $1,615.38 rounding against statute text",
-          "status": "open",
-          "note": "Both ambiguities noted in docs/sources.md; primary Acts not yet read"
+          "status": "done",
+          "note": "AB Code ss.34 and 34.2: 6% once 5 years are complete. SK Act s.2-27: no rounding rule in the Act or Regulations, so $1,615.38 stands",
+          "evidence": [
+            "docs/sources.md:Section 34 of the Code gives 3 weeks",
+            "docs/sources.md:No rounding rule is in the Act"
+          ]
         },
         {
           "id": "vac-proofs",
@@ -633,6 +723,7 @@
           "status": "done",
           "note": "Checked in CI",
           "evidence": [
+            "Employment/Vacation.lean:example : [pay .SK 9 2800000, pay .SK 10 2800000",
             "scripts/test_oracle.py:KNOWN"
           ]
         }
@@ -648,8 +739,11 @@
           "dimension": "primary_source",
           "weight": 3,
           "title": "Read statutory notice and severance sections across all 14 Acts",
-          "status": "open",
-          "note": "Not started; gated behind completing active domain"
+          "status": "done",
+          "note": "Read in the law for all 14. Ontario's text was read on e-Laws and not kept. Yukon and Nunavut in Internet Archive copies",
+          "evidence": [
+            "docs/sources.md:## Termination"
+          ]
         },
         {
           "id": "term-core",
@@ -657,8 +751,28 @@
           "dimension": "core_rules",
           "weight": 5,
           "title": "Individual notice, pay in lieu, and statutory severance (CA, ON) for all 14 jurisdictions",
-          "status": "open",
-          "note": "Not started"
+          "status": "done",
+          "note": "Notice for the employer and the employee, pay for the notice, federal and Ontario severance pay. Group notice and layoffs that become a termination aren't in the rules",
+          "evidence": [
+            "Employment/Termination.lean:employer",
+            "Employment/Termination.lean:employee",
+            "Employment/Termination.lean:severance",
+            "Oracle.lean:runTermination",
+            "Oracle.lean:runSeverance"
+          ]
+        },
+        {
+          "id": "term-group",
+          "scope": "ALL",
+          "dimension": "edge_cases",
+          "weight": 2,
+          "title": "Notice for a group of employees, all 14 jurisdictions",
+          "status": "done",
+          "evidence": [
+            "Employment/Termination.lean:group",
+            "Oracle.lean:runGroup",
+            "vectors/group-termination.jsonl"
+          ]
         },
         {
           "id": "term-proofs",
@@ -666,8 +780,14 @@
           "dimension": "proofs",
           "weight": 3,
           "title": "Prove tenure-based notice and severance brackets are monotonic",
-          "status": "open",
-          "note": "Notice monotonicity invariant not yet proved"
+          "status": "done",
+          "evidence": [
+            "Employment/Termination.lean:monotone",
+            "Employment/Termination.lean:severance_monotone",
+            "Employment/Termination.lean:severanceDays_monotone",
+            "Employment/Termination.lean:severance_cap",
+            "Employment/Termination.lean:group_monotone"
+          ]
         },
         {
           "id": "term-diff-tests",
@@ -675,8 +795,31 @@
           "dimension": "differential_tests",
           "weight": 3,
           "title": "Published government termination/severance examples verified",
-          "status": "open",
-          "note": "Not started"
+          "status": "done",
+          "note": "Figures from ON, QC, SK, BC, AB and NT. The other governments publish no worked example",
+          "evidence": [
+            "scripts/test_oracle.py:KNOWN",
+            "vectors/termination.jsonl",
+            "vectors/severance.jsonl"
+          ]
+        },
+        {
+          "id": "term-layoff",
+          "scope": "ALL",
+          "dimension": "edge_cases",
+          "weight": 2,
+          "title": "Temporary layoffs that become a termination",
+          "status": "deferred",
+          "note": "Read in all 14 laws: 13 weeks in 20 (BC, NL, ON, YT), 90 days in 120 (AB), 8 weeks in 16 (MB), 45 days in 60 (NT, NU), 6 months (QC), 3 months (federal), each with exceptions. Not in the rules: the rule is about dates and not about pay. Deferred by the maintainer's decision of Dec 18, 2026"
+        },
+        {
+          "id": "term-exclusions",
+          "scope": "ALL",
+          "dimension": "edge_cases",
+          "weight": 1,
+          "title": "Who has no notice: cause, fixed terms, construction, seasonal work",
+          "status": "out-of-scope",
+          "note": "Cause, fixed terms, construction and seasonal work. The caller decides who has a notice, as for exempt jobs in overtime. The maintainer's decision of Dec 18, 2026"
         }
       ]
     },
@@ -690,8 +833,13 @@
           "dimension": "core_rules",
           "weight": 5,
           "title": "Single pay-period request combining hours, holidays, vacation, reporting -> gross pay I for lean-payroll-ca",
-          "status": "open",
-          "note": "Not started; each rule is currently a separate oracle command"
+          "status": "done",
+          "note": "One request with weeks, holidays, reporting pay and vacation pay gives the gross pay. Averaging agreements and pay at the end of employment are separate modes",
+          "evidence": [
+            "Employment/PayPeriod.lean:gross",
+            "Employment/PayPeriod.lean:topUp",
+            "Oracle.lean:runPeriod"
+          ]
         },
         {
           "id": "pp-proofs",
@@ -699,8 +847,15 @@
           "dimension": "proofs",
           "weight": 3,
           "title": "Cross-rule gross pay invariants (total pay >= minimum wage floor, no double counting)",
-          "status": "open",
-          "note": "Not started"
+          "status": "done",
+          "note": "The floor is to a cent: each part of a week is rounded",
+          "evidence": [
+            "Employment/PayPeriod.lean:week_floor",
+            "Employment/PayPeriod.lean:gross_floor",
+            "Employment/PayPeriod.lean:topUp_once",
+            "Employment/PayPeriod.lean:gross_add",
+            "Employment/PayPeriod.lean:gross_ge_weeks"
+          ]
         },
         {
           "id": "pp-diff-tests",
@@ -708,8 +863,26 @@
           "dimension": "differential_tests",
           "weight": 3,
           "title": "End-to-end pay-period vectors feeding into lean-payroll-ca",
-          "status": "open",
-          "note": "Not started"
+          "status": "done",
+          "note": "Each pay period is run again as separate parts and added. Each gross pay is given to the oracle of lean-payroll-ca if it is built beside this project. No government publishes a worked pay period",
+          "evidence": [
+            "vectors/pay-period.jsonl",
+            "scripts/test_oracle.py:pay period"
+          ]
+        },
+        {
+          "id": "pp-vacation-base",
+          "scope": "ALL",
+          "dimension": "edge_cases",
+          "weight": 2,
+          "title": "Which wages the vacation pay is on, in each law",
+          "status": "done",
+          "note": "Read in all 14 laws on Dec 18, 2026. In the rules for MB, NB, NS, ON and PE. The other 9 count vacation pay as wages or give no clear rule, so the request is refused unless it gives the wages",
+          "evidence": [
+            "Employment/Vacation.lean:base",
+            "Employment/PayPeriod.lean:weekBase",
+            "docs/sources.md:## Vacation pay in a pay period"
+          ]
         }
       ]
     },
@@ -723,8 +896,11 @@
           "dimension": "primary_source",
           "weight": 3,
           "title": "Service Canada ROE guide and EI Regulations insurable hours/earnings allocation rules read",
-          "status": "open",
-          "note": "Not started"
+          "status": "done",
+          "note": "Read on Dec 18, 2026. The numbers of pay periods are only in the guide. The Employment Insurance Act wasn't read",
+          "evidence": [
+            "docs/sources.md:## Record of employment"
+          ]
         },
         {
           "id": "roe-core",
@@ -732,8 +908,14 @@
           "dimension": "core_rules",
           "weight": 5,
           "title": "ROE Blocks 15A/15B/15C insurable hours and earnings block allocation",
-          "status": "open",
-          "note": "Not started"
+          "status": "done",
+          "note": "The caller gives the hours and the earnings of each pay period. The dates of Blocks 10 to 12, weekly averaging and teachers aren't in the rules",
+          "evidence": [
+            "Employment/Roe.lean:hoursMax",
+            "Employment/Roe.lean:earningsMax",
+            "Employment/Roe.lean:blockC",
+            "Oracle.lean:runRoe"
+          ]
         },
         {
           "id": "roe-retro",
@@ -741,8 +923,13 @@
           "dimension": "edge_cases",
           "weight": 2,
           "title": "Retroactive pay and separation payment allocation across ROE pay periods",
-          "status": "open",
-          "note": "Not started"
+          "status": "done",
+          "note": "Eleven kinds of payment from Annex 1 of the guide, with the pay period of each and whether the hours count",
+          "evidence": [
+            "Employment/Roe.lean:kinds",
+            "Employment/Roe.lean:allocate",
+            "vectors/roe.jsonl"
+          ]
         },
         {
           "id": "roe-proofs",
@@ -750,8 +937,14 @@
           "dimension": "proofs",
           "weight": 3,
           "title": "Prove ROE insurable earnings blocks partition eligible pay periods cleanly",
-          "status": "open",
-          "note": "ROE block partition invariant not yet proved"
+          "status": "done",
+          "evidence": [
+            "Employment/Roe.lean:allocate_sum",
+            "Employment/Roe.lean:blockB_all",
+            "Employment/Roe.lean:blockB_of_blockC",
+            "Employment/Roe.lean:addAt_sum",
+            "Employment/Roe.lean:hours_ceil"
+          ]
         },
         {
           "id": "roe-diff-tests",
@@ -759,8 +952,12 @@
           "dimension": "differential_tests",
           "weight": 3,
           "title": "Service Canada ROE worked examples verified",
-          "status": "open",
-          "note": "Not started"
+          "status": "done",
+          "note": "Hugo with a return and with a final departure, Willie, and Blocks 15A and 15C of Annex 4. Block 15B of Annex 4 disagrees with the guide's chart and isn't tested",
+          "evidence": [
+            "scripts/test_oracle.py:HUGO",
+            "vectors/roe.jsonl"
+          ]
         }
       ]
     }

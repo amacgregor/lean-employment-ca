@@ -8,7 +8,8 @@ What an employee is paid for a general, public or statutory holiday.
 * Federal, Quebec, Ontario, Prince Edward Island: a twentieth of the wages in the 4 weeks before the week of the holiday, or with
   commissions a sixtieth of those in the 12 weeks before (federal and Quebec). Not overtime. Ontario
   adds the vacation pay that is payable for those weeks.
-* Yukon: a normal day's pay, or 10% of the wages in the 2 weeks before the week of the holiday.
+* Yukon: a normal day's pay, or 10% of the wages in the 2 weeks before the week of the holiday, for an
+  employee with irregular hours or fewer than the standard hours. Not vacation pay (section 30(2)).
 * Saskatchewan: 5% of the wages in the 28 days before. Not overtime. It is also a twentieth.
 * Manitoba: a normal day's pay, or 5% of the wages in the 4 weeks before if hours vary. Not overtime.
 * British Columbia: the wages in the 30 days before, divided by the days worked. Not overtime.
@@ -18,7 +19,8 @@ What an employee is paid for a general, public or statutory holiday.
   day's if hours vary. The average is over the 30 days before, or 4 weeks in the territories and 3 weeks in
   Newfoundland and Labrador.
 
-An employee who works on the holiday has 1.5 times their rate too. In Newfoundland and Labrador it is
+An employee who works on the holiday has 1.5 times their rate too. In Quebec it is their rate, with no
+premium (section 63). In Newfoundland and Labrador it is
 twice the day's wages, or a normal day's pay and the hours worked if they worked less than that.
 
 Not covered: another day off instead, continuous operations, and construction.
@@ -80,6 +82,8 @@ def worked (p : Place) (holiday rate minutes : Int) : Worked :=
   match p with
   | .NL => ⟨max holiday (pay rate minutes), pay rate minutes⟩
   | .BC => ⟨holiday, pay rate (min minutes 720) 3 2 + pay rate (max 0 (minutes - 720)) 2⟩
+  -- Quebec, section 63 of the Act: the wages for the work done, and the holiday pay.
+  | .QC => ⟨holiday, pay rate minutes⟩
   | _ => ⟨holiday, pay rate minutes 3 2⟩
 
 /-! ## Examples from the governments' pages -/

@@ -10,7 +10,9 @@ import sys
 from pathlib import Path
 
 VALID_STATUSES = ("done", "n/a", "open", "deferred", "out-of-scope")
-NOTE_REQUIRED_STATUSES = ("open", "deferred", "out-of-scope")
+NOTE_REQUIRED_STATUSES = ("n/a", "open", "deferred", "out-of-scope")
+PROOF_DECL_KW = r"(?:theorem|lemma)"
+LEAN_DECL_KW = r"(?:theorem|lemma|def|structure|abbrev|instance|inductive|class)"
 
 
 def default_readiness_path() -> Path:
@@ -33,53 +35,262 @@ def load_readiness(path: Path):
         sys.exit(f"error: invalid JSON in {path}: {exc}")
 
 
+def strip_lean_comments(text: str) -> str:
+    """Remove Lean line comments (-- ...) and nested block comments (/- ... -/)."""
+    out: list[str] = []
+    i = 0
+    n = len(text)
+    block_depth = 0
+    in_string = False
+
+    while i < n:
+        ch = text[i]
+        nxt = text[i + 1] if i + 1 < n else ""
+
+        if block_depth > 0:
+            if ch == "/" and nxt == "-":
+                block_depth += 1
+                out.append("  ")
+                i += 2
+            elif ch == "-" and nxt == "/":
+                block_depth -= 1
+                out.append("  ")
+                i += 2
+            else:
+                out.append("\n" if ch == "\n" else " ")
+                i += 1
+            continue
+
+        if in_string:
+            out.append(ch)
+            if ch == "\\" and i + 1 < n:
+                out.append(nxt)
+                i += 2
+            else:
+                if ch == '"':
+                    in_string = False
+                i += 1
+            continue
+
+        if ch == '"':
+            in_string = True
+            out.append(ch)
+            i += 1
+        elif ch == "-" and nxt == "-":
+            while i < n and text[i] != "\n":
+                out.append(" ")
+                i += 1
+        elif ch == "/" and nxt == "-":
+            block_depth = 1
+            out.append("  ")
+            i += 2
+        else:
+            out.append(ch)
+            i += 1
+
+    return "".join(out)
+
+
+def match_lean_decl(stripped_text: str, symbol: str, keywords: str) -> bool:
+    if "." in symbol:
+        pattern = rf"\b{keywords}\s+{re.escape(symbol)}(?![A-Za-z0-9_'.])"
+    else:
+        pattern = (
+            rf"\b{keywords}\s+(?:[A-Za-z0-9_']+\.)*{re.escape(symbol)}(?![A-Za-z0-9_'.])"
+        )
+    return re.search(pattern, stripped_text) is not None
+
+
+def read_cached_text(
+    target: Path, file_cache: dict[Path, str]
+) -> tuple[str | None, str | None]:
+    if target not in file_cache:
+        try:
+            file_cache[target] = target.read_text(encoding="utf-8")
+        except OSError as exc:
+            return None, str(exc)
+    return file_cache[target], None
+
+
 def check_evidence(
-    evidence: list[str],
+    evidence: list,
     iprefix: str,
+    dimension: str,
     repo_root: Path,
     file_cache: dict[Path, str],
+    lean_cache: dict[Path, str],
 ) -> list[str]:
     errors: list[str] = []
+    is_proof = dimension == "proofs"
+
     for edx, entry in enumerate(evidence):
         if not isinstance(entry, str) or not entry.strip():
             errors.append(f"{iprefix}.evidence[{edx}] must be a non-empty string")
             continue
+
         if ":" in entry:
             rel_path, symbol = entry.split(":", 1)
         else:
             rel_path, symbol = entry, None
+
+        if is_proof:
+            if symbol is None or not symbol.strip():
+                errors.append(
+                    f"{iprefix}.evidence[{edx}] proofs item must cite a Lean declaration as path.lean:symbol"
+                )
+                continue
+            if not rel_path.endswith(".lean"):
+                errors.append(
+                    f"{iprefix}.evidence[{edx}] proofs item must point to a .lean file: {rel_path}"
+                )
+                continue
 
         target = repo_root / rel_path
         if not target.exists():
             errors.append(f"{iprefix}.evidence[{edx}] path not found: {rel_path}")
             continue
 
-        if symbol is not None:
-            if not symbol.strip():
-                errors.append(f"{iprefix}.evidence[{edx}] has empty symbol after ':'")
-                continue
-            if not target.is_file():
-                errors.append(
-                    f"{iprefix}.evidence[{edx}] cannot check symbol in non-file: {rel_path}"
-                )
-                continue
-            if target not in file_cache:
-                try:
-                    file_cache[target] = target.read_text(encoding="utf-8")
-                except OSError as exc:
+        if symbol is None:
+            continue
+
+        if not symbol.strip():
+            errors.append(f"{iprefix}.evidence[{edx}] has empty symbol after ':'")
+            continue
+        if not target.is_file():
+            errors.append(
+                f"{iprefix}.evidence[{edx}] cannot check symbol in non-file: {rel_path}"
+            )
+            continue
+
+        text, read_err = read_cached_text(target, file_cache)
+        if read_err is not None or text is None:
+            errors.append(
+                f"{iprefix}.evidence[{edx}] could not read {rel_path}: {read_err}"
+            )
+            continue
+
+        if rel_path.endswith(".lean"):
+            if target not in lean_cache:
+                lean_cache[target] = strip_lean_comments(text)
+            stripped = lean_cache[target]
+
+            if is_proof:
+                if not match_lean_decl(stripped, symbol, PROOF_DECL_KW):
                     errors.append(
-                        f"{iprefix}.evidence[{edx}] could not read {rel_path}: {exc}"
+                        f"{iprefix}.evidence[{edx}] Lean declaration {symbol!r} not found in {rel_path}"
                     )
-                    continue
-            text = file_cache[target]
-            if re.fullmatch(r"[A-Za-z0-9_'.]+", symbol):
-                found = re.search(rf"(?<![A-Za-z0-9_']){re.escape(symbol)}(?![A-Za-z0-9_'])", text) is not None
+            elif re.fullmatch(r"[A-Za-z_][A-Za-z0-9_'.]*", symbol):
+                if not match_lean_decl(stripped, symbol, LEAN_DECL_KW):
+                    errors.append(
+                        f"{iprefix}.evidence[{edx}] Lean declaration {symbol!r} not found in {rel_path}"
+                    )
             else:
-                found = symbol in text
-            if not found:
+                if symbol not in stripped:
+                    errors.append(
+                        f"{iprefix}.evidence[{edx}] Lean snippet {symbol!r} not found outside comments in {rel_path}"
+                    )
+        else:
+            if symbol not in text:
                 errors.append(
-                    f"{iprefix}.evidence[{edx}] symbol {symbol!r} not found in {rel_path}"
+                    f"{iprefix}.evidence[{edx}] substring {symbol!r} not found in {rel_path}"
                 )
+
+    return errors
+
+
+def resolve_json_path(doc, path: list, cprefix: str) -> tuple[int | None, str | None]:
+    cur = doc
+    for step in path:
+        if isinstance(cur, dict) and isinstance(step, str) and step in cur:
+            cur = cur[step]
+        elif (
+            isinstance(cur, list)
+            and isinstance(step, int)
+            and not isinstance(step, bool)
+            and 0 <= step < len(cur)
+        ):
+            cur = cur[step]
+        else:
+            return None, f"{cprefix} path {path!r} not found at {step!r}"
+    if isinstance(cur, bool) or not isinstance(cur, int):
+        return None, f"{cprefix} path {path!r} did not resolve to an integer (got {cur!r})"
+    return cur, None
+
+
+def check_counts(
+    counts: list,
+    iprefix: str,
+    repo_root: Path,
+    json_cache: dict[Path, object],
+) -> list[str]:
+    errors: list[str] = []
+    for cdx, spec in enumerate(counts):
+        cprefix = f"{iprefix}.counts[{cdx}]"
+        if not isinstance(spec, dict):
+            errors.append(f"{cprefix} must be an object")
+            continue
+
+        rel_file = spec.get("file")
+        if not isinstance(rel_file, str) or not rel_file.strip():
+            errors.append(f"{cprefix}.file must be a non-empty string")
+            continue
+
+        expected = spec.get("equals")
+        if isinstance(expected, bool) or not isinstance(expected, int):
+            errors.append(f"{cprefix}.equals must be an integer")
+            continue
+
+        has_path = "path" in spec
+        has_paths = "paths" in spec
+        if has_path == has_paths:
+            errors.append(f"{cprefix} must specify exactly one of 'path' or 'paths'")
+            continue
+
+        if has_path:
+            raw_path = spec["path"]
+            if not isinstance(raw_path, list) or not raw_path:
+                errors.append(f"{cprefix}.path must be a non-empty list")
+                continue
+            path_list = [raw_path]
+        else:
+            raw_paths = spec["paths"]
+            if (
+                not isinstance(raw_paths, list)
+                or not raw_paths
+                or not all(isinstance(p, list) and p for p in raw_paths)
+            ):
+                errors.append(f"{cprefix}.paths must be a non-empty list of non-empty lists")
+                continue
+            path_list = raw_paths
+
+        target = repo_root / rel_file
+        if not target.is_file():
+            errors.append(f"{cprefix}.file not found: {rel_file}")
+            continue
+
+        if target not in json_cache:
+            try:
+                json_cache[target] = json.loads(target.read_text(encoding="utf-8"))
+            except (OSError, json.JSONDecodeError) as exc:
+                errors.append(f"{cprefix}.file could not be parsed ({rel_file}): {exc}")
+                continue
+
+        doc = json_cache[target]
+        total = 0
+        failed = False
+        for path in path_list:
+            val, err = resolve_json_path(doc, path, cprefix)
+            if err is not None or val is None:
+                errors.append(err or f"{cprefix} failed to resolve {path!r}")
+                failed = True
+                break
+            total += val
+
+        if not failed and total != expected:
+            errors.append(
+                f"{cprefix} mismatch in {rel_file}: expected {expected}, got {total}"
+            )
+
     return errors
 
 
@@ -89,8 +300,8 @@ def validate(data, repo_root: Path) -> list[str]:
 
     errors: list[str] = []
 
-    if data.get("schemaVersion") not in (1, 2):
-        errors.append("schemaVersion must be 1 or 2")
+    if data.get("schemaVersion") != 3:
+        errors.append("schemaVersion must be 3")
 
     project = data.get("project")
     if not isinstance(project, str) or not project.strip():
@@ -115,6 +326,8 @@ def validate(data, repo_root: Path) -> list[str]:
     domain_ids: set[str] = set()
     item_ids: set[str] = set()
     file_cache: dict[Path, str] = {}
+    lean_cache: dict[Path, str] = {}
+    json_cache: dict[Path, object] = {}
 
     for idx, domain in enumerate(domains):
         prefix = f"domains[{idx}]"
@@ -179,13 +392,43 @@ def validate(data, repo_root: Path) -> list[str]:
                     )
 
             evidence = item.get("evidence")
-            if evidence is not None:
+            if status == "done":
+                if not isinstance(evidence, list) or not evidence:
+                    errors.append(
+                        f"{iprefix}.evidence is required and must be non-empty when status is 'done'"
+                    )
+                else:
+                    errors.extend(
+                        check_evidence(
+                            evidence,
+                            iprefix,
+                            dim if isinstance(dim, str) else "",
+                            repo_root,
+                            file_cache,
+                            lean_cache,
+                        )
+                    )
+            elif evidence is not None:
                 if not isinstance(evidence, list):
                     errors.append(f"{iprefix}.evidence must be a list of strings")
                 else:
                     errors.extend(
-                        check_evidence(evidence, iprefix, repo_root, file_cache)
+                        check_evidence(
+                            evidence,
+                            iprefix,
+                            dim if isinstance(dim, str) else "",
+                            repo_root,
+                            file_cache,
+                            lean_cache,
+                        )
                     )
+
+            counts = item.get("counts")
+            if counts is not None:
+                if not isinstance(counts, list) or not counts:
+                    errors.append(f"{iprefix}.counts must be a non-empty list")
+                else:
+                    errors.extend(check_counts(counts, iprefix, repo_root, json_cache))
 
     active = data.get("activeDomain")
     if active is not None and active not in domain_ids:
@@ -407,11 +650,17 @@ def main() -> int:
         default=default_readiness_path(),
         help="Path to readiness.json (default: docs/readiness.json)",
     )
+    parser.add_argument(
+        "--root",
+        type=Path,
+        default=None,
+        help="Repository root for resolving evidence and counts paths (default: parent of docs/)",
+    )
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument(
         "--check",
         action="store_true",
-        help="Validate docs/readiness.json schema and evidence pointers.",
+        help="Validate docs/readiness.json schema, evidence pointers, and counts.",
     )
     mode.add_argument(
         "--gate",
@@ -434,7 +683,8 @@ def main() -> int:
     args = parser.parse_args()
 
     data = load_readiness(args.file)
-    errors = validate(data, repo_root_for(args.file))
+    root = args.root.resolve() if args.root is not None else repo_root_for(args.file)
+    errors = validate(data, root)
     if errors:
         for err in errors:
             print(f"validation error: {err}", file=sys.stderr)

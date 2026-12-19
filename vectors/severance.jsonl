@@ -1,0 +1,125 @@
+{"request": {"dayWage": 20000, "days": 20, "months": 0, "place": "CA", "years": 0}, "result": {"days": 0, "pay": 0}}
+{"request": {"days": 20, "months": 0, "payroll": true, "place": "ON", "weekWage": 100000, "years": 0}, "result": {"eligible": false, "pay": 0}}
+{"request": {"months": 0, "payroll": true, "place": "ON", "weekWage": 64358, "years": 0}, "result": {"eligible": false, "pay": 0}}
+{"request": {"days": 20, "months": 0, "payroll": false, "place": "ON", "weekWage": 100000, "years": 0}, "result": {"eligible": false, "pay": 0}}
+{"request": {"months": 0, "payroll": false, "place": "ON", "weekWage": 64358, "years": 0}, "result": {"eligible": false, "pay": 0}}
+{"request": {"dayWage": 20000, "days": 0, "months": 1, "place": "CA", "years": 0}, "result": {"days": 0, "pay": 0}}
+{"request": {"days": 0, "months": 1, "payroll": true, "place": "ON", "weekWage": 100000, "years": 0}, "result": {"eligible": false, "pay": 0}}
+{"request": {"months": 1, "payroll": true, "place": "ON", "weekWage": 64358, "years": 0}, "result": {"eligible": false, "pay": 0}}
+{"request": {"days": 0, "months": 1, "payroll": false, "place": "ON", "weekWage": 100000, "years": 0}, "result": {"eligible": false, "pay": 0}}
+{"request": {"months": 1, "payroll": false, "place": "ON", "weekWage": 64358, "years": 0}, "result": {"eligible": false, "pay": 0}}
+{"request": {"dayWage": 20000, "days": 29, "months": 2, "place": "CA", "years": 0}, "result": {"days": 0, "pay": 0}}
+{"request": {"days": 29, "months": 2, "payroll": true, "place": "ON", "weekWage": 100000, "years": 0}, "result": {"eligible": false, "pay": 0}}
+{"request": {"months": 2, "payroll": true, "place": "ON", "weekWage": 64358, "years": 0}, "result": {"eligible": false, "pay": 0}}
+{"request": {"days": 29, "months": 2, "payroll": false, "place": "ON", "weekWage": 100000, "years": 0}, "result": {"eligible": false, "pay": 0}}
+{"request": {"months": 2, "payroll": false, "place": "ON", "weekWage": 64358, "years": 0}, "result": {"eligible": false, "pay": 0}}
+{"request": {"dayWage": 20000, "days": 0, "months": 3, "place": "CA", "years": 0}, "result": {"days": 0, "pay": 0}}
+{"request": {"days": 0, "months": 3, "payroll": true, "place": "ON", "weekWage": 100000, "years": 0}, "result": {"eligible": false, "pay": 0}}
+{"request": {"months": 3, "payroll": true, "place": "ON", "weekWage": 64358, "years": 0}, "result": {"eligible": false, "pay": 0}}
+{"request": {"days": 0, "months": 3, "payroll": false, "place": "ON", "weekWage": 100000, "years": 0}, "result": {"eligible": false, "pay": 0}}
+{"request": {"months": 3, "payroll": false, "place": "ON", "weekWage": 64358, "years": 0}, "result": {"eligible": false, "pay": 0}}
+{"request": {"dayWage": 20000, "days": 1, "months": 3, "place": "CA", "years": 0}, "result": {"days": 0, "pay": 0}}
+{"request": {"days": 1, "months": 3, "payroll": true, "place": "ON", "weekWage": 100000, "years": 0}, "result": {"eligible": false, "pay": 0}}
+{"request": {"months": 3, "payroll": true, "place": "ON", "weekWage": 64358, "years": 0}, "result": {"eligible": false, "pay": 0}}
+{"request": {"days": 1, "months": 3, "payroll": false, "place": "ON", "weekWage": 100000, "years": 0}, "result": {"eligible": false, "pay": 0}}
+{"request": {"months": 3, "payroll": false, "place": "ON", "weekWage": 64358, "years": 0}, "result": {"eligible": false, "pay": 0}}
+{"request": {"dayWage": 20000, "days": 0, "months": 6, "place": "CA", "years": 0}, "result": {"days": 0, "pay": 0}}
+{"request": {"days": 0, "months": 6, "payroll": true, "place": "ON", "weekWage": 100000, "years": 0}, "result": {"eligible": false, "pay": 0}}
+{"request": {"months": 6, "payroll": true, "place": "ON", "weekWage": 64358, "years": 0}, "result": {"eligible": false, "pay": 0}}
+{"request": {"days": 0, "months": 6, "payroll": false, "place": "ON", "weekWage": 100000, "years": 0}, "result": {"eligible": false, "pay": 0}}
+{"request": {"months": 6, "payroll": false, "place": "ON", "weekWage": 64358, "years": 0}, "result": {"eligible": false, "pay": 0}}
+{"request": {"dayWage": 20000, "days": 31, "months": 11, "place": "CA", "years": 0}, "result": {"days": 0, "pay": 0}}
+{"request": {"days": 31, "months": 11, "payroll": true, "place": "ON", "weekWage": 100000, "years": 0}, "result": {"eligible": false, "pay": 0}}
+{"request": {"months": 11, "payroll": true, "place": "ON", "weekWage": 64358, "years": 0}, "result": {"eligible": false, "pay": 0}}
+{"request": {"days": 31, "months": 11, "payroll": false, "place": "ON", "weekWage": 100000, "years": 0}, "result": {"eligible": false, "pay": 0}}
+{"request": {"months": 11, "payroll": false, "place": "ON", "weekWage": 64358, "years": 0}, "result": {"eligible": false, "pay": 0}}
+{"request": {"dayWage": 20000, "days": 0, "months": 0, "place": "CA", "years": 1}, "result": {"days": 5, "pay": 100000}}
+{"request": {"days": 0, "months": 0, "payroll": true, "place": "ON", "weekWage": 100000, "years": 1}, "result": {"eligible": false, "pay": 0}}
+{"request": {"months": 0, "payroll": true, "place": "ON", "weekWage": 64358, "years": 1}, "result": {"eligible": false, "pay": 0}}
+{"request": {"days": 0, "months": 0, "payroll": false, "place": "ON", "weekWage": 100000, "years": 1}, "result": {"eligible": false, "pay": 0}}
+{"request": {"months": 0, "payroll": false, "place": "ON", "weekWage": 64358, "years": 1}, "result": {"eligible": false, "pay": 0}}
+{"request": {"dayWage": 20000, "days": 1, "months": 0, "place": "CA", "years": 1}, "result": {"days": 5, "pay": 100000}}
+{"request": {"days": 1, "months": 0, "payroll": true, "place": "ON", "weekWage": 100000, "years": 1}, "result": {"eligible": false, "pay": 0}}
+{"request": {"months": 0, "payroll": true, "place": "ON", "weekWage": 64358, "years": 1}, "result": {"eligible": false, "pay": 0}}
+{"request": {"days": 1, "months": 0, "payroll": false, "place": "ON", "weekWage": 100000, "years": 1}, "result": {"eligible": false, "pay": 0}}
+{"request": {"months": 0, "payroll": false, "place": "ON", "weekWage": 64358, "years": 1}, "result": {"eligible": false, "pay": 0}}
+{"request": {"dayWage": 20000, "days": 0, "months": 0, "place": "CA", "years": 2}, "result": {"days": 5, "pay": 100000}}
+{"request": {"days": 0, "months": 0, "payroll": true, "place": "ON", "weekWage": 100000, "years": 2}, "result": {"eligible": false, "pay": 0}}
+{"request": {"months": 0, "payroll": true, "place": "ON", "weekWage": 64358, "years": 2}, "result": {"eligible": false, "pay": 0}}
+{"request": {"days": 0, "months": 0, "payroll": false, "place": "ON", "weekWage": 100000, "years": 2}, "result": {"eligible": false, "pay": 0}}
+{"request": {"months": 0, "payroll": false, "place": "ON", "weekWage": 64358, "years": 2}, "result": {"eligible": false, "pay": 0}}
+{"request": {"dayWage": 20000, "days": 0, "months": 11, "place": "CA", "years": 2}, "result": {"days": 5, "pay": 100000}}
+{"request": {"days": 0, "months": 11, "payroll": true, "place": "ON", "weekWage": 100000, "years": 2}, "result": {"eligible": false, "pay": 0}}
+{"request": {"months": 11, "payroll": true, "place": "ON", "weekWage": 64358, "years": 2}, "result": {"eligible": false, "pay": 0}}
+{"request": {"days": 0, "months": 11, "payroll": false, "place": "ON", "weekWage": 100000, "years": 2}, "result": {"eligible": false, "pay": 0}}
+{"request": {"months": 11, "payroll": false, "place": "ON", "weekWage": 64358, "years": 2}, "result": {"eligible": false, "pay": 0}}
+{"request": {"dayWage": 20000, "days": 0, "months": 0, "place": "CA", "years": 3}, "result": {"days": 6, "pay": 120000}}
+{"request": {"days": 0, "months": 0, "payroll": true, "place": "ON", "weekWage": 100000, "years": 3}, "result": {"eligible": false, "pay": 0}}
+{"request": {"months": 0, "payroll": true, "place": "ON", "weekWage": 64358, "years": 3}, "result": {"eligible": false, "pay": 0}}
+{"request": {"days": 0, "months": 0, "payroll": false, "place": "ON", "weekWage": 100000, "years": 3}, "result": {"eligible": false, "pay": 0}}
+{"request": {"months": 0, "payroll": false, "place": "ON", "weekWage": 64358, "years": 3}, "result": {"eligible": false, "pay": 0}}
+{"request": {"dayWage": 20000, "days": 1, "months": 0, "place": "CA", "years": 3}, "result": {"days": 6, "pay": 120000}}
+{"request": {"days": 1, "months": 0, "payroll": true, "place": "ON", "weekWage": 100000, "years": 3}, "result": {"eligible": false, "pay": 0}}
+{"request": {"months": 0, "payroll": true, "place": "ON", "weekWage": 64358, "years": 3}, "result": {"eligible": false, "pay": 0}}
+{"request": {"days": 1, "months": 0, "payroll": false, "place": "ON", "weekWage": 100000, "years": 3}, "result": {"eligible": false, "pay": 0}}
+{"request": {"months": 0, "payroll": false, "place": "ON", "weekWage": 64358, "years": 3}, "result": {"eligible": false, "pay": 0}}
+{"request": {"dayWage": 20000, "days": 0, "months": 6, "place": "CA", "years": 4}, "result": {"days": 8, "pay": 160000}}
+{"request": {"days": 0, "months": 6, "payroll": true, "place": "ON", "weekWage": 100000, "years": 4}, "result": {"eligible": false, "pay": 0}}
+{"request": {"months": 6, "payroll": true, "place": "ON", "weekWage": 64358, "years": 4}, "result": {"eligible": false, "pay": 0}}
+{"request": {"days": 0, "months": 6, "payroll": false, "place": "ON", "weekWage": 100000, "years": 4}, "result": {"eligible": false, "pay": 0}}
+{"request": {"months": 6, "payroll": false, "place": "ON", "weekWage": 64358, "years": 4}, "result": {"eligible": false, "pay": 0}}
+{"request": {"dayWage": 20000, "days": 0, "months": 0, "place": "CA", "years": 5}, "result": {"days": 10, "pay": 200000}}
+{"request": {"days": 0, "months": 0, "payroll": true, "place": "ON", "weekWage": 100000, "years": 5}, "result": {"eligible": true, "pay": 500000}}
+{"request": {"months": 0, "payroll": true, "place": "ON", "weekWage": 64358, "years": 5}, "result": {"eligible": true, "pay": 321790}}
+{"request": {"days": 0, "months": 0, "payroll": false, "place": "ON", "weekWage": 100000, "years": 5}, "result": {"eligible": false, "pay": 0}}
+{"request": {"months": 0, "payroll": false, "place": "ON", "weekWage": 64358, "years": 5}, "result": {"eligible": false, "pay": 0}}
+{"request": {"dayWage": 20000, "days": 1, "months": 0, "place": "CA", "years": 5}, "result": {"days": 10, "pay": 200000}}
+{"request": {"days": 1, "months": 0, "payroll": true, "place": "ON", "weekWage": 100000, "years": 5}, "result": {"eligible": true, "pay": 500000}}
+{"request": {"months": 0, "payroll": true, "place": "ON", "weekWage": 64358, "years": 5}, "result": {"eligible": true, "pay": 321790}}
+{"request": {"days": 1, "months": 0, "payroll": false, "place": "ON", "weekWage": 100000, "years": 5}, "result": {"eligible": false, "pay": 0}}
+{"request": {"months": 0, "payroll": false, "place": "ON", "weekWage": 64358, "years": 5}, "result": {"eligible": false, "pay": 0}}
+{"request": {"dayWage": 20000, "days": 0, "months": 0, "place": "CA", "years": 6}, "result": {"days": 12, "pay": 240000}}
+{"request": {"days": 0, "months": 0, "payroll": true, "place": "ON", "weekWage": 100000, "years": 6}, "result": {"eligible": true, "pay": 600000}}
+{"request": {"months": 0, "payroll": true, "place": "ON", "weekWage": 64358, "years": 6}, "result": {"eligible": true, "pay": 386148}}
+{"request": {"days": 0, "months": 0, "payroll": false, "place": "ON", "weekWage": 100000, "years": 6}, "result": {"eligible": false, "pay": 0}}
+{"request": {"months": 0, "payroll": false, "place": "ON", "weekWage": 64358, "years": 6}, "result": {"eligible": false, "pay": 0}}
+{"request": {"dayWage": 20000, "days": 14, "months": 9, "place": "CA", "years": 7}, "result": {"days": 14, "pay": 280000}}
+{"request": {"days": 14, "months": 9, "payroll": true, "place": "ON", "weekWage": 100000, "years": 7}, "result": {"eligible": true, "pay": 775000}}
+{"request": {"months": 9, "payroll": true, "place": "ON", "weekWage": 64358, "years": 7}, "result": {"eligible": true, "pay": 498775}}
+{"request": {"days": 14, "months": 9, "payroll": false, "place": "ON", "weekWage": 100000, "years": 7}, "result": {"eligible": false, "pay": 0}}
+{"request": {"months": 9, "payroll": false, "place": "ON", "weekWage": 64358, "years": 7}, "result": {"eligible": false, "pay": 0}}
+{"request": {"dayWage": 20000, "days": 0, "months": 0, "place": "CA", "years": 8}, "result": {"days": 16, "pay": 320000}}
+{"request": {"days": 0, "months": 0, "payroll": true, "place": "ON", "weekWage": 100000, "years": 8}, "result": {"eligible": true, "pay": 800000}}
+{"request": {"months": 0, "payroll": true, "place": "ON", "weekWage": 64358, "years": 8}, "result": {"eligible": true, "pay": 514864}}
+{"request": {"days": 0, "months": 0, "payroll": false, "place": "ON", "weekWage": 100000, "years": 8}, "result": {"eligible": false, "pay": 0}}
+{"request": {"months": 0, "payroll": false, "place": "ON", "weekWage": 64358, "years": 8}, "result": {"eligible": false, "pay": 0}}
+{"request": {"dayWage": 20000, "days": 1, "months": 0, "place": "CA", "years": 8}, "result": {"days": 16, "pay": 320000}}
+{"request": {"days": 1, "months": 0, "payroll": true, "place": "ON", "weekWage": 100000, "years": 8}, "result": {"eligible": true, "pay": 800000}}
+{"request": {"months": 0, "payroll": true, "place": "ON", "weekWage": 64358, "years": 8}, "result": {"eligible": true, "pay": 514864}}
+{"request": {"days": 1, "months": 0, "payroll": false, "place": "ON", "weekWage": 100000, "years": 8}, "result": {"eligible": false, "pay": 0}}
+{"request": {"months": 0, "payroll": false, "place": "ON", "weekWage": 64358, "years": 8}, "result": {"eligible": false, "pay": 0}}
+{"request": {"dayWage": 20000, "days": 0, "months": 0, "place": "CA", "years": 10}, "result": {"days": 20, "pay": 400000}}
+{"request": {"days": 0, "months": 0, "payroll": true, "place": "ON", "weekWage": 100000, "years": 10}, "result": {"eligible": true, "pay": 1000000}}
+{"request": {"months": 0, "payroll": true, "place": "ON", "weekWage": 64358, "years": 10}, "result": {"eligible": true, "pay": 643580}}
+{"request": {"days": 0, "months": 0, "payroll": false, "place": "ON", "weekWage": 100000, "years": 10}, "result": {"eligible": false, "pay": 0}}
+{"request": {"months": 0, "payroll": false, "place": "ON", "weekWage": 64358, "years": 10}, "result": {"eligible": false, "pay": 0}}
+{"request": {"dayWage": 20000, "days": 1, "months": 0, "place": "CA", "years": 10}, "result": {"days": 20, "pay": 400000}}
+{"request": {"days": 1, "months": 0, "payroll": true, "place": "ON", "weekWage": 100000, "years": 10}, "result": {"eligible": true, "pay": 1000000}}
+{"request": {"months": 0, "payroll": true, "place": "ON", "weekWage": 64358, "years": 10}, "result": {"eligible": true, "pay": 643580}}
+{"request": {"days": 1, "months": 0, "payroll": false, "place": "ON", "weekWage": 100000, "years": 10}, "result": {"eligible": false, "pay": 0}}
+{"request": {"months": 0, "payroll": false, "place": "ON", "weekWage": 64358, "years": 10}, "result": {"eligible": false, "pay": 0}}
+{"request": {"dayWage": 20000, "days": 0, "months": 11, "place": "CA", "years": 14}, "result": {"days": 28, "pay": 560000}}
+{"request": {"days": 0, "months": 11, "payroll": true, "place": "ON", "weekWage": 100000, "years": 14}, "result": {"eligible": true, "pay": 1491667}}
+{"request": {"months": 11, "payroll": true, "place": "ON", "weekWage": 64358, "years": 14}, "result": {"eligible": true, "pay": 960007}}
+{"request": {"days": 0, "months": 11, "payroll": false, "place": "ON", "weekWage": 100000, "years": 14}, "result": {"eligible": false, "pay": 0}}
+{"request": {"months": 11, "payroll": false, "place": "ON", "weekWage": 64358, "years": 14}, "result": {"eligible": false, "pay": 0}}
+{"request": {"dayWage": 20000, "days": 0, "months": 0, "place": "CA", "years": 15}, "result": {"days": 30, "pay": 600000}}
+{"request": {"days": 0, "months": 0, "payroll": true, "place": "ON", "weekWage": 100000, "years": 15}, "result": {"eligible": true, "pay": 1500000}}
+{"request": {"months": 0, "payroll": true, "place": "ON", "weekWage": 64358, "years": 15}, "result": {"eligible": true, "pay": 965370}}
+{"request": {"days": 0, "months": 0, "payroll": false, "place": "ON", "weekWage": 100000, "years": 15}, "result": {"eligible": false, "pay": 0}}
+{"request": {"months": 0, "payroll": false, "place": "ON", "weekWage": 64358, "years": 15}, "result": {"eligible": false, "pay": 0}}
+{"request": {"dayWage": 20000, "days": 0, "months": 0, "place": "CA", "years": 30}, "result": {"days": 60, "pay": 1200000}}
+{"request": {"days": 0, "months": 0, "payroll": true, "place": "ON", "weekWage": 100000, "years": 30}, "result": {"eligible": true, "pay": 2600000}}
+{"request": {"months": 0, "payroll": true, "place": "ON", "weekWage": 64358, "years": 30}, "result": {"eligible": true, "pay": 1673308}}
+{"request": {"days": 0, "months": 0, "payroll": false, "place": "ON", "weekWage": 100000, "years": 30}, "result": {"eligible": false, "pay": 0}}
+{"request": {"months": 0, "payroll": false, "place": "ON", "weekWage": 64358, "years": 30}, "result": {"eligible": false, "pay": 0}}

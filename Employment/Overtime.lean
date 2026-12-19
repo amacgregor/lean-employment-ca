@@ -55,9 +55,12 @@ def rule : Place → Rule
 
 /-- Jobs with their own limits, and the days that the limit covers: 7, 14, or 31 for a month.
 Nova Scotia: the Minimum Wage Order (General), and sections 6 and 7 of the order for construction.
-Alberta: the alberta.ca page on overtime. Federal: the canada.ca page on hours of work in trucking,
-for the Motor Vehicle Operators Hours of Work Regulations. Quebec: the CNESST page on the standard
-work week. Ontario: the ontario.ca guide to industries and jobs with special rules. -/
+Alberta: Part 3 of the Regulation. Federal: sections 5 and 6 of the Motor Vehicle Operators Hours of Work
+Regulations, and the lay-day plans of the two regulations for shipping employees. Quebec: the CNESST page on the standard
+work week. Ontario: the ontario.ca guide to industries and jobs with special rules. Saskatchewan:
+sections 3-2, 3-3 and 3-7 of The Employment Standards Regulations, 2025. Alberta's caregivers: section
+43.4 of the Regulation, 12 hours in a day or 264 in a month. New Brunswick: Regulation 2007-34, for road
+and bridge work for the Crown, on the wage that the Regulation fixes for the job. -/
 def groups : Place → List (String × Rule × Nat)
   | .NS => [("minimumRate", { day := none, week := 2880, minimum := true }, 7),
             ("transport", { day := none, week := 5760, minimum := true }, 14),
@@ -72,9 +75,28 @@ def groups : Place → List (String × Rule × Nat)
             ("oilwell", { day := some 720, week := 11460, holiday := some 0 }, 31),
             ("surveying", { day := some 600, week := 11460, holiday := some 0 }, 31),
             ("fieldCatering", { day := some 600, week := 11460, holiday := some 0 }, 31),
-            ("roadMaintenance", { day := some 600, week := 11460, holiday := some 0 }, 31)]
+            ("roadMaintenance", { day := some 600, week := 11460, holiday := some 0 }, 31),
+            ("caregiver", { day := some 720, week := 15840, holiday := some 0 }, 31)]
+  -- British Columbia's Regulation: sections 37.3, 37.1, 34.2, 37.7 and 37.9. None has double time but the
+  -- silviculture worker, who has no standard week.
+  | .BC => [("longHaulTruck", { day := none, week := 3600 }, 7),
+            ("shortHaulTruck", { day := some 540, week := 2700 }, 7),
+            ("taxi", { day := none, week := 7200 }, 14),
+            ("brandInspector", { day := none, week := 7200 }, 14),
+            ("interiorLogger", { day := some 480, week := 2400 }, 7),
+            ("silviculture", { day := some 480, week := 10080, double := some 720 }, 7)]
+  -- Manitoba: the Construction Industry Minimum Wage Regulation, sections 5, 6, 11 and 12, and section 17
+  -- of the Employment Standards Regulation for landscaping from April 15 to November 30.
+  | .MB => [("buildingConstruction", { day := some 600, week := 2400 }, 7),
+            ("heavyConstruction", { day := none, week := 3000 }, 7),
+            ("heavyConstructionWinnipegWinter", { day := none, week := 2880 }, 7),
+            ("landscaping", { day := some 600, week := 3000, holiday := some 480 }, 7)]
+  | .NB => [("crownRoadWork", { day := none, week := 3000, minimum := true, holiday := some 0 }, 7)]
   | .CA => [("cityDriver", { day := some 540, week := 2700, holiday := some 540 }, 7),
-            ("highwayDriver", { day := none, week := 3600, holiday := some 600 }, 7)]
+            ("highwayDriver", { day := none, week := 3600, holiday := some 600 }, 7),
+            -- A lay-day plan has a standard day and no standard week: 10080 minutes are a whole week.
+            ("shipTwelveHours", { day := some 720, week := 10080, holiday := some 0 }, 7),
+            ("shipEightHours", { day := some 480, week := 10080, holiday := some 0 }, 7)]
   | .ON => [("roads", { day := none, week := 3300, holiday := some 0 }, 7),
             ("roadStructures", { day := none, week := 3000, holiday := some 0 }, 7),
             ("sewerWatermain", { day := none, week := 3000, holiday := some 0 }, 7),
@@ -86,6 +108,9 @@ def groups : Place → List (String × Rule × Nat)
             ("forestry", { day := none, week := 2820, holiday := some 480 }, 7),
             ("remote", { day := none, week := 3300, holiday := some 480 }, 7),
             ("security", { day := none, week := 3600, holiday := some 480 }, 7)]
+  | .SK => [("newspaper", { day := none, week := 4800, holiday := some 480 }, 14),
+            ("hogOperation", { day := some 600, week := 4800, holiday := some 480 }, 14),
+            ("highwayConstruction", { day := none, week := 6000, holiday := some 480 }, 14)]
   | _ => []
 
 /-- Work on a day off in a week with a holiday not worked: the rate, as `num / 2`. Nunavut section 26,
@@ -133,17 +158,20 @@ structure Averaging where
 /-- Agreements to average hours. Federal: section 6 of the Regulations, which gives no longest
 period. Nova Scotia: the guide's fixed cycle, also with no longest period. For those two, 52 weeks is
 only a limit of the program. Prince Edward Island: section 25. Ontario: the guide, 2 to 4 weeks.
-Quebec: the CNESST page, 4 weeks by agreement and 8 with an authorization. British Columbia: section
+Quebec: section 53 of the Act, 4 weeks by agreement. With an authorization the Act gives no longest
+period, so 52 weeks is only a limit of the program. British Columbia: section
 37. Alberta: the alberta.ca page on averaging arrangements. Saskatchewan: the page on modified work
-arrangements. Manitoba: section 11.1 of the Code. -/
+arrangements. Manitoba: section 11.1 of the Code. Yukon: section 11 of the Act, an agreement for days
+of up to 12 hours, with overtime after 80 hours in two weeks. -/
 def averaging : Place → Option Averaging
   | .CA | .NS => some { least := 2, most := 52 }
   | .PE | .ON => some { least := 2, most := 4 }
-  | .QC => some { least := 2, most := 8 }
+  | .QC => some { least := 2, most := 52 }
   | .BC => some { least := 1, most := 4, counting := .scheduled }
   | .AB => some { least := 1, most := 52, counting := .scheduled }
   | .SK => some { least := 1, most := 4, counting := .limits }
   | .MB => some { least := 1, most := 12, counting := .limits }
+  | .YT => some { least := 2, most := 2 }
   | _ => none
 
 /-- The time worked after the limit of each day. -/

@@ -1,6 +1,6 @@
 {"mode":"minimum-wage","request":{"place":"XX","date":"2026-12-18"},"error":"unknown place"}
-{"mode":"minimum-wage","request":{"place":"QC","date":"2024-04-30"},"error":"no minimum wage on file for that date"}
-{"mode":"minimum-wage","request":{"place":"NU","date":"2026-09-01"},"error":"no minimum wage on file for that date"}
+{"mode":"minimum-wage","request":{"place":"QC","date":"2023-12-31"},"error":"no minimum wage on file for that date"}
+{"mode":"minimum-wage","request":{"place":"NU","date":"2027-09-01"},"error":"no minimum wage on file for that date"}
 {"mode":"minimum-wage","request":{"place":"BC","date":"2026-13-01"},"error":"date must be like 2026-12-18"}
 {"mode":"minimum-wage","request":{"place":"BC","date":"2026-1-1"},"error":"date must be like 2026-12-18"}
 {"mode":"minimum-wage","request":{"place":"BC"},"error":"missing field date"}
@@ -41,9 +41,10 @@
 {"mode":"minimum-wage","request":{"place":"NB","date":"2027-04-01"},"error":"no minimum wage on file for that date"}
 {"mode":"overtime","request":{"place":"NB","minutes":[480],"rate":2000,"date":"2027-04-01"},"error":"no minimum wage on file for that date: give minimumWage"}
 {"mode":"reporting","request":{"place":"AB","rate":2000},"error":"reporting pay is on the minimum wage here: give date or minimumWage"}
-{"mode":"overtime","request":{"place":"BC","minutes":[480],"rate":2000,"group":"taxi"},"error":"unknown group for this place"}
+{"mode":"overtime","request":{"place":"NL","minutes":[480],"rate":2000,"group":"taxi"},"error":"unknown group for this place"}
 {"mode":"overtime","request":{"place":"NS","minutes":[480],"rate":2000,"group":"minimumRate"},"error":"overtime is on the minimum wage here: give date or minimumWage"}
-{"mode":"overtime","request":{"place":"AB","minutes":[480],"rate":2000,"tenHourDays":true},"error":"tenHourDays is for Saskatchewan"}
+{"mode":"overtime","request":{"place":"AB","minutes":[480],"rate":2000,"tenHourDays":true},"error":"tenHourDays is for Saskatchewan, without a group"}
+{"mode":"overtime","request":{"place":"SK","minutes":[600],"rate":2000,"tenHourDays":true,"group":"newspaper"},"error":"tenHourDays is for Saskatchewan, without a group"}
 {"mode":"overtime","request":{"place":"NU","minutes":[480],"rate":2000,"dayOffMinutes":240},"error":"dayOffMinutes is for a week with a holiday"}
 {"mode":"overtime","request":{"place":"CA","minutes":[480],"rate":2000,"holidays":1,"dayOffMinutes":240},"error":"we found no rule for work on a day off in a week with a holiday here"}
 {"mode":"overtime","request":{"place":"NS","minutes":[480,480,480,480,480,480,480,480],"rate":2000},"error":"minutes has from 1 to 7 days"}
@@ -67,6 +68,7 @@
 {"mode":"averaging","request":{"place":"QC","minutes":[2220,3060],"rate":2000},"error":"without an authorization, Quebec allows 4 weeks, each of at most 50 hours"}
 {"mode":"averaging","request":{"place":"ON","minutes":[2400,2400],"rate":2000,"authorized":true},"error":"authorized is for Quebec"}
 {"mode":"averaging","request":{"place":"NT","minutes":[2400,2400],"rate":2000},"error":"we found no rule for averaging here"}
+{"mode":"averaging","request":{"place":"YT","minutes":[2400,2400,2400],"rate":2000},"error":"minutes has from 2 to 2 weeks"}
 {"mode":"overtime","request":{"place":"BC","minutes":[480,480],"rates":[2000,2500]},"error":"rates is for Ontario"}
 {"mode":"overtime","request":{"place":"ON","minutes":[480,480],"rates":[2000]},"error":"rates has a rate for each part"}
 {"mode":"overtime","request":{"place":"ON","minutes":[480,480],"rates":[2000,2500],"rate":2000},"error":"rates takes only minutes"}
@@ -79,3 +81,47 @@
 {"mode":"regular-rate","request":{"place":"NS","basis":"weekly","amount":100000,"minutes":2400},"error":"we found no rule for this basis here"}
 {"mode":"overtime","request":{"place":"ON","minutes":[480],"rate":2000,"group":"localCartage","carryMinutes":300},"error":"carryMinutes is for road work in Ontario"}
 {"mode":"overtime","request":{"place":"ON","minutes":[480],"rate":2000,"group":"roads","carryMinutes":1321},"error":"carryMinutes is at most 1320"}
+{"mode":"minimum-wage","request":{"place":"MB","date":"2026-12-18","kind":"student"},"error":"no special minimum wage of that kind on file here"}
+{"mode":"minimum-wage","request":{"place":"ON","date":"2027-10-01","kind":"student"},"error":"no minimum wage on file for that date"}
+{"mode":"overtime","request":{"place":"AB","minutes":[480],"rate":2000,"group":"trucking","shortMonth":true},"error":"shortMonth is for Alberta's groups with 191 hours a month"}
+{"mode":"overtime","request":{"place":"NB","minutes":[480],"rate":2500,"group":"crownRoadWork","date":"2026-12-18"},"error":"give the wage fixed for the job as minimumWage"}
+{"mode":"averaging","request":{"place":"SK","minutes":[2400],"rate":2000,"group":"taxi"},"error":"unknown group for this place"}
+{"mode":"averaging","request":{"place":"ON","minutes":[2400,2400],"rate":2000,"group":"oilTruck"},"error":"unknown group for this place"}
+{"mode":"overtime","request":{"place":"CA","minutes":[480],"rate":3000,"group":"cityDriver","holidays":2},"error":"we found no rule for two holidays in the week for this group"}
+{"mode":"averaging","request":{"place":"BC","minutes":[2400,2400,2400,2400,2400,2400,2400,2400,2400],"rate":2500,"group":"finFishLiveIn"},"error":"minutes has from 1 to 8 weeks"}
+{"mode":"termination","request":{"place":"AB","years":0,"months":3},"error":"the law counts days here in the first year: give serviceDays"}
+{"mode":"termination","request":{"place":"ON","years":2,"months":12},"error":"months is from 0 to 11: put the rest in years"}
+{"mode":"termination","request":{"place":"NS","years":4,"weekWage":80000,"noticeGiven":1},"error":"we found no rule here for a part of the notice with pay for the rest"}
+{"mode":"termination","request":{"place":"QC","years":4,"weekWages":[80000,80000,80000,80000]},"error":"the law has no average of weeks here: give weekWage"}
+{"mode":"termination","request":{"place":"BC","years":4,"weekWages":[80000,80000,80000,80000,80000,80000,80000]},"error":"weekWages has 8 weeks here"}
+{"mode":"termination","request":{"place":"ON","years":4,"weekWages":[80000,80000,80000,80000,80000,80000,80000,80000,80000,80000,80000,80000,80000]},"error":"weekWages has from 1 to 12 weeks here"}
+{"mode":"termination","request":{"place":"ON","years":4,"weekWage":80000,"weekWages":[80000]},"error":"give weekWage or weekWages, not both"}
+{"mode":"termination","request":{"place":"ON","months":4},"error":"missing field years"}
+{"mode":"severance","request":{"place":"BC","years":9,"weekWage":100000},"error":"the law has no severance pay here"}
+{"mode":"severance","request":{"place":"ON","years":9,"weekWage":100000},"error":"payroll must be true or false"}
+{"mode":"severance","request":{"place":"CA","years":9,"weekWage":100000},"error":"federal severance pay takes dayWage"}
+{"mode":"group-termination","request":{"place":"NB","employees":12},"error":"missing field workforce"}
+{"mode":"group-termination","request":{"place":"ON","employees":60,"workforce":400},"error":"workforce is for New Brunswick and Prince Edward Island"}
+{"mode":"group-termination","request":{"place":"PE","employees":12,"workforce":11},"error":"workforce has the employees of the group too"}
+{"mode": "pay-period", "request": {"place": "ON"}, "error": "a pay period has weeks, holidays, reporting or vacation"}
+{"mode": "pay-period", "request": {"place": "ON", "weeks": [{"place": "ON", "minutes": [480], "rate": 2000}]}, "error": "weeks 1: leave out place"}
+{"mode": "pay-period", "request": {"place": "ON", "weeks": [{"minutes": [480], "rate": 2000}, {"minutes": [480], "rat": 2000}]}, "error": "weeks 2: unknown field rat"}
+{"mode": "pay-period", "request": {"place": "NB", "weeks": [{"minutes": [480], "rate": 2000}]}, "error": "weeks 1: overtime is on the minimum wage here: give date or minimumWage"}
+{"mode": "pay-period", "request": {"place": "ON", "weeks": {"minutes": [480], "rate": 2000}}, "error": "weeks must be a list"}
+{"mode": "pay-period", "request": {"place": "ON", "weeks": [480]}, "error": "weeks has requests"}
+{"mode": "pay-period", "request": {"place": "ON", "date": "2026-13-01", "vacation": {"years": 1, "wages": 100000}}, "error": "date must be like 2026-12-18"}
+{"mode": "pay-period", "request": {"place": "ON", "bonus": 5000, "weeks": [{"minutes": [480], "rate": 2000}]}, "error": "unknown field bonus"}
+{"mode": "pay-period", "request": {"place": "BC", "weeks": [{"minutes": [480], "rate": 2000}], "vacation": {"years": 2}}, "error": "vacation: we found no rule for the wages of the vacation pay here: give wages"}
+{"mode": "pay-period", "request": {"place": "NB", "date": "2026-12-01", "weeks": [{"minutes": [480], "rate": 2000}], "reporting": [{"rate": 2000, "minutes": 60}], "vacation": {"years": 2}}, "error": "vacation: the law doesn't say if a part of this pay is in the wages of the vacation pay: give wages"}
+{"mode": "pay-period", "request": {"place": "ON", "vacation": 4}, "error": "vacation must be a request"}
+{"mode": "roe", "request": {"payPeriod": "weekly", "periods": []}, "error": "periods has the final pay period at least"}
+{"mode": "roe", "request": {"payPeriod": "daily", "periods": [{"minutes": 60, "earnings": 2000}]}, "error": "unknown payPeriod"}
+{"mode": "roe", "request": {"place": "ON", "payPeriod": "weekly", "periods": [{"minutes": 60, "earnings": 2000}]}, "error": "unknown field place"}
+{"mode": "roe", "request": {"payPeriod": "weekly", "periods": [{"minutes": 60}]}, "error": "missing field earnings"}
+{"mode": "roe", "request": {"payPeriod": "weekly", "periods": [{"minutes": 60.5, "earnings": 2000}]}, "error": "minutes must be a whole number"}
+{"mode": "roe", "request": {"payPeriod": "weekly", "periods": [{"minutes": 60, "earnings": 2000}], "payments": [{"kind": "severance", "amount": 100}]}, "error": "unknown kind"}
+{"mode": "roe", "request": {"payPeriod": "weekly", "periods": [{"minutes": 60, "earnings": 2000}], "payments": [{"kind": "sickCredits", "amount": 100}]}, "error": "sickCredits goes to the pay period in which it was paid: give period"}
+{"mode": "roe", "request": {"payPeriod": "weekly", "periods": [{"minutes": 60, "earnings": 2000}], "payments": [{"kind": "payInLieu", "amount": 100, "period": 1}]}, "error": "payInLieu goes to the final pay period: leave out period"}
+{"mode": "roe", "request": {"payPeriod": "weekly", "periods": [{"minutes": 60, "earnings": 2000}], "payments": [{"kind": "bonus", "amount": 100, "period": 2}]}, "error": "period is the number of a pay period in periods"}
+{"mode": "roe", "request": {"payPeriod": "weekly", "periods": [{"minutes": 60, "earnings": 2000}], "payments": [{"kind": "vacationOnSeparation", "amount": 100, "minutes": 60}]}, "error": "vacationOnSeparation has no insurable hours: leave out minutes"}
+{"mode": "roe", "request": {"payPeriod": "weekly", "periods": [{"minutes": 60, "earnings": 2000}], "payments": [{"kind": "bonus", "amount": -5}]}, "error": "amount must not be negative"}
