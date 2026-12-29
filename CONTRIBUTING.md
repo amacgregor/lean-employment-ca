@@ -15,6 +15,7 @@ post a real person's pay. Change the amounts first.
 
 ```sh
 lake build
+lake env lean scripts/lint_defaults.lean
 python3 scripts/export_vectors.py
 python3 scripts/test_oracle.py
 uv run --no-project --with jsonschema python scripts/check_schemas.py
@@ -23,6 +24,13 @@ python3 scripts/readiness.py --check
 
 Commit the files that `export_vectors.py` writes in `vectors/`. CI fails if one is out of date, or if a Lean file has
 the word `sorry` or `native_decide`.
+
+A claim in the README's "What is proved" section cites a theorem in `Employment/Claims.lean`, and so does each done
+proofs item in `docs/readiness.json`. `readiness.py --check` fails if one doesn't. State the claim in `Claims.lean`
+on the function that the oracle uses, so a theorem that proves less stops the build.
+
+A theorem that leaves out an argument with a default covers only the default. `lint_defaults.lean` fails on each
+statement that does that. If the statement means to use the default, add it to `allowed` with the reason.
 
 `export_vectors.py` leaves `vectors/errors.jsonl` alone. Add a line there by hand for each new kind of refusal.
 

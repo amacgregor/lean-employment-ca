@@ -1,6 +1,11 @@
 {
   "schemaVersion": 3,
   "project": "lean-employment-ca",
+  "claims": {
+    "file": "Employment/Claims.lean",
+    "readme": "README.md",
+    "section": "What is proved"
+  },
   "activeDomain": "roe",
   "dimensions": [
     "primary_source",
@@ -287,6 +292,7 @@
           "status": "done",
           "note": "Proved in Employment/MinimumWage.lean",
           "evidence": [
+            "Employment/Claims.lean:minimum_wage_increasing",
             "Employment/MinimumWage.lean:increasing"
           ]
         },
@@ -595,8 +601,12 @@
           "weight": 4,
           "title": "Overtime invariants proved (methods_agree, split_total, wage_floor)",
           "status": "done",
-          "note": "Proved in Employment/Overtime.lean",
+          "note": "Stated in Employment/Claims.lean on every rule the oracle passes to Overtime.split. Regular time is never negative, so time that counts as worked but wasn't is never paid as overtime",
           "evidence": [
+            "Employment/Claims.lean:overtime_methods_agree",
+            "Employment/Claims.lean:every_minute_once",
+            "Employment/Claims.lean:oracle_rules_sound",
+            "Employment/Claims.lean:overtime_wage_floor",
             "Employment/Overtime.lean:methods_agree",
             "Employment/Overtime.lean:split_total",
             "Employment/Overtime.lean:wage_floor"
@@ -650,8 +660,11 @@
           "weight": 4,
           "title": "Holiday pay upper-bound and NL worked-holiday proofs (share_le, average_le, newfoundland)",
           "status": "done",
-          "note": "Proved in Employment/Holiday.lean",
+          "note": "share_le covers the twentieth, Yukon's tenth and the sixtieth with commissions, for an employee who worked at most that many days",
           "evidence": [
+            "Employment/Claims.lean:holiday_share_le",
+            "Employment/Claims.lean:holiday_average_le",
+            "Employment/Claims.lean:newfoundland_holiday_work",
             "Employment/Holiday.lean:share_le",
             "Employment/Holiday.lean:average_le",
             "Employment/Holiday.lean:newfoundland"
@@ -708,8 +721,10 @@
           "weight": 4,
           "title": "Vacation tenure monotonicity and minimum share proofs (monotone, week_share)",
           "status": "done",
-          "note": "Proved in Employment/Vacation.lean",
+          "note": "Proved on Vacation.step and Vacation.pay, not only on the table. The 1/52 share is less under half a cent of rounding",
           "evidence": [
+            "Employment/Claims.lean:vacation_monotone",
+            "Employment/Claims.lean:vacation_week_share",
             "Employment/Vacation.lean:monotone",
             "Employment/Vacation.lean:week_share"
           ]
@@ -782,12 +797,17 @@
           "title": "Prove tenure-based notice and severance brackets are monotonic",
           "status": "done",
           "evidence": [
+            "Employment/Claims.lean:notice_monotone",
+            "Employment/Termination.lean:notice_monotone",
+            "Employment/Claims.lean:notice_tables_ordered",
+            "Employment/Claims.lean:severance_cap",
             "Employment/Termination.lean:monotone",
             "Employment/Termination.lean:severance_monotone",
             "Employment/Termination.lean:severanceDays_monotone",
             "Employment/Termination.lean:severance_cap",
             "Employment/Termination.lean:group_monotone"
-          ]
+          ],
+          "note": "The notice proofs are about the tables. Termination.weeks, which reads them, has no theorem"
         },
         {
           "id": "term-diff-tests",
@@ -848,8 +868,11 @@
           "weight": 3,
           "title": "Cross-rule gross pay invariants (total pay >= minimum wage floor, no double counting)",
           "status": "done",
-          "note": "The floor is to a cent: each part of a week is rounded",
+          "note": "The floor is to a cent: each part of a week is rounded. It is on the oracle's week at one rate, not on Ontario's weeks at several rates or British Columbia's week with a holiday worked. gross_add is about parts already worked out: vacation pay is rounded per pay period",
           "evidence": [
+            "Employment/Claims.lean:week_pays_minimum",
+            "Employment/Claims.lean:reporting_paid_once",
+            "Employment/Claims.lean:pay_period_parts_add",
             "Employment/PayPeriod.lean:week_floor",
             "Employment/PayPeriod.lean:gross_floor",
             "Employment/PayPeriod.lean:topUp_once",
@@ -939,6 +962,8 @@
           "title": "Prove ROE insurable earnings blocks partition eligible pay periods cleanly",
           "status": "done",
           "evidence": [
+            "Employment/Claims.lean:roe_each_payment_once",
+            "Employment/Claims.lean:roe_block_b",
             "Employment/Roe.lean:allocate_sum",
             "Employment/Roe.lean:blockB_all",
             "Employment/Roe.lean:blockB_of_blockC",

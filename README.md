@@ -78,26 +78,40 @@ conditions for holiday pay and reporting pay, as JSON.
 
 ## What is proved
 
+Each claim cites its theorem in [`Employment/Claims.lean`](Employment/Claims.lean). That file states the claim in
+Lean, so a change that makes a theorem prove less stops the build.
+
 * The two ways that governments describe daily and weekly overtime give the same minutes
-  (`Overtime.methods_agree`). One is "the greater of the daily and weekly totals". The other is "daily overtime,
-  then weekly overtime on the first 8 hours of each day".
-* Every minute worked is paid once, as regular time, at 1.5 times or at double (`Overtime.split_total`).
+  (`Claims.overtime_methods_agree`). One is "the greater of the daily and weekly totals". The other is "daily
+  overtime, then weekly overtime on the first 8 hours of each day".
+* Every minute worked is paid once, as regular time, at 1.5 times or at double, and no time is negative
+  (`Claims.every_minute_once`). This holds for every rule the oracle uses (`Claims.oracle_rules_sound`), and for any
+  holidays and vacation that count as worked. That time makes overtime start sooner, but it is never paid as overtime.
 * An employee whose rate is at least the minimum wage is paid at least the minimum wage for regular time, and
-  time at 1.5 times or at double never pays less than regular time would (`Overtime.wage_floor`).
-* Holiday pay is never more than a day's wages. That holds for a twentieth of four weeks' wages
-  (`Holiday.share_le`) and for the average day (`Holiday.average_le`).
-* Minimum wages are in date order and never go down (`MinimumWage.increasing`).
-* More years of employment never give fewer weeks of vacation or a smaller share of wages (`Vacation.monotone`),
-  and each week of vacation is paid at least 1/52 of the year's wages (`Vacation.week_share`).
-* A longer employment never has a shorter notice, and no notice is more than 8 weeks (`Termination.monotone`).
-  Ontario's severance pay is never more than 26 weeks of wages (`Termination.severance_cap`).
-* On a record of employment, each payment is counted once in one pay period (`Roe.allocate_sum`), and Block 15B is the sum
-  of the first pay periods of Block 15C (`Roe.blockB_of_blockC`).
-* A pay period that is cut in two has the same gross pay (`PayPeriod.gross_add`). A day with pay for reporting to work
-  is paid once (`PayPeriod.topUp_once`). At a rate that isn't under the minimum wage, a week pays at least the minimum
-  wage for all its time, less a cent of rounding at most (`PayPeriod.week_floor`).
+  time at 1.5 times or at double never pays less than regular time would (`Claims.overtime_wage_floor`).
+* At a rate that isn't under the minimum wage, a week pays at least the minimum wage for all its time, less a cent
+  of rounding at most (`Claims.week_pays_minimum`). This is the week that the oracle pays. It doesn't cover
+  Ontario's weeks at several rates, or British Columbia's week with a holiday worked.
+* Holiday pay by share is never more than a day's wages (`Claims.holiday_share_le`). This is for an employee who
+  worked at most the days that the share is a part of: 20 in four weeks, 10 in two weeks in Yukon, or 60 in twelve
+  weeks with commissions. Holiday pay by average is never more than the best day's wages
+  (`Claims.holiday_average_le`).
 * Work on a holiday in Newfoundland and Labrador is paid at least twice the wages for the hours
-  (`Holiday.newfoundland`).
+  (`Claims.newfoundland_holiday_work`).
+* The minimum wages on file are in date order and never go down (`Claims.minimum_wage_increasing`).
+* More years of employment never give fewer weeks of vacation or a smaller share of wages
+  (`Claims.vacation_monotone`). Each week of vacation is paid at least 1/52 of the year's wages, less under half a cent
+  of rounding (`Claims.vacation_week_share`).
+* A longer employment never has a shorter notice, from the employer or the employee (`Claims.notice_monotone`). In
+  every notice table, each step has a longer notice than the one before, and no notice is more than 8 weeks
+  (`Claims.notice_tables_ordered`). Ontario's severance pay is never more than 26 weeks of wages
+  (`Claims.severance_cap`).
+* On a record of employment, each payment is counted once in one pay period (`Claims.roe_each_payment_once`), and
+  Block 15B is the sum of the first pay periods of Block 15C (`Claims.roe_block_b`).
+* A day with pay for reporting to work is paid once (`Claims.reporting_paid_once`). This assumes that the time worked
+  that day is in its week, at the same rate.
+* The parts of a pay period add up (`Claims.pay_period_parts_add`). Vacation pay is rounded to the cent on the wages of
+  the whole pay period, so a pay period cut in two can differ from the whole by a cent.
 
 The examples on the governments' pages are `example`s in the Lean files, so the build fails if a rule stops
 giving the published figure.

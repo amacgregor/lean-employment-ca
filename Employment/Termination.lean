@@ -232,4 +232,87 @@ theorem severance_monotone (w : Int) (y m y' m' : Nat) (hw : 0 ≤ w) (h : 12 * 
   push_cast at h'
   omega
 
+private theorem fold_none (s : Service) (o : Option Nat) (t : List Step) :
+    t.foldl (fun acc st => match acc, met st.bound s o with
+      | some w, some reached => some (if reached then st.weeks else w)
+      | _, _ => none) none = none := by
+  induction t with
+  | nil => rfl
+  | cons st rest ih => simpa [List.foldl] using ih
+
+private theorem fold_mono (s1 s2 : Service) (o1 o2 : Option Nat) (t : List Step)
+    (ht : t.Pairwise (fun a b => a.weeks ≤ b.weeks))
+    (hm : ∀ st ∈ t, met st.bound s1 o1 = some true → met st.bound s2 o2 = some true)
+    (x1 x2 w1 w2 : Nat) (hx : x1 ≤ x2) (hb : ∀ st ∈ t, x1 ≤ st.weeks)
+    (h1 : t.foldl (fun acc st => match acc, met st.bound s1 o1 with
+      | some w, some reached => some (if reached then st.weeks else w)
+      | _, _ => none) (some x1) = some w1)
+    (h2 : t.foldl (fun acc st => match acc, met st.bound s2 o2 with
+      | some w, some reached => some (if reached then st.weeks else w)
+      | _, _ => none) (some x2) = some w2) : w1 ≤ w2 := by
+  induction t generalizing x1 x2 with
+  | nil => simp at h1 h2; omega
+  | cons st rest ih =>
+    simp only [List.foldl] at h1 h2
+    have hp := List.pairwise_cons.mp ht
+    have hm' : ∀ st' ∈ rest, met st'.bound s1 o1 = some true → met st'.bound s2 o2 = some true :=
+      fun st' h => hm st' (List.mem_cons_of_mem _ h)
+    cases e1 : met st.bound s1 o1 with
+    | none => rw [e1] at h1; simp only [fold_none] at h1; cases h1
+    | some b1 =>
+    cases e2 : met st.bound s2 o2 with
+    | none => rw [e2] at h2; simp only [fold_none] at h2; cases h2
+    | some b2 =>
+    rw [e1] at h1; rw [e2] at h2
+    cases b1 with
+    | true =>
+      have := hm st (List.mem_cons_self ..) e1
+      rw [e2] at this; cases this
+      exact ih hp.2 hm' st.weeks st.weeks (Nat.le_refl _) (fun st' h => hp.1 st' h) h1 h2
+    | false =>
+      have hs := hb st (List.mem_cons_self ..)
+      refine ih hp.2 hm' x1 (if b2 then st.weeks else x2) ?_ (fun st' h => hb st' (List.mem_cons_of_mem _ h)) h1 h2
+      cases b2 <;> simp <;> omega
+
+/-- The weeks of notice never go down when every step that one service reaches, the other reaches
+too, for a table whose weeks never go down. -/
+theorem weeks_mono (t : List Step) (ht : t.Pairwise (fun a b => a.weeks ≤ b.weeks))
+    (s1 s2 : Service) (o1 o2 : Option Nat)
+    (hm : ∀ st ∈ t, met st.bound s1 o1 = some true → met st.bound s2 o2 = some true)
+    (w1 w2 : Nat) (h1 : weeks t s1 o1 = some w1) (h2 : weeks t s2 o2 = some w2) : w1 ≤ w2 :=
+  fold_mono s1 s2 o1 o2 t ht hm 0 0 w1 w2 (Nat.le_refl _) (fun _ _ => Nat.zero_le _) h1 h2
+
+/-- More service reaches every bound that less service reaches. -/
+theorem met_mono (b : Bound) (s1 s2 : Service) (o1 o2 : Option Nat) (hk : s1.key ≤ s2.key)
+    (hy : s1.years ≤ s2.years) (hd : ∀ a, o1 = some a → s2.years = 0 → ∃ c, o2 = some c ∧ a ≤ c)
+    (h : met b s1 o1 = some true) : met b s2 o2 = some true := by
+  unfold met at *
+  cases hu : b.unit <;> simp only [hu] at h ⊢
+  · by_cases hy2 : 1 ≤ s2.years
+    · simp [hy2]
+    · have hy1 : ¬ 1 ≤ s1.years := by omega
+      simp only [hy1, hy2, ite_false] at h ⊢
+      cases ho : o1 with
+      | none => rw [ho] at h; cases h
+      | some a =>
+        rw [ho] at h
+        obtain ⟨c, hc, hac⟩ := hd a ho (by omega)
+        rw [hc]
+        cases hb : b.after <;> simp [hb] at h ⊢ <;> omega
+  · cases hb : b.after <;> simp [hb] at h ⊢ <;> omega
+
+/-- The weeks of every table never go down from one step to the next. -/
+theorem tables_sorted (p : Place) :
+    (employer p).Pairwise (fun a b => a.weeks ≤ b.weeks) ∧ (employee p).Pairwise (fun a b => a.weeks ≤ b.weeks) := by
+  cases p <;> decide
+
+/-- A longer employment never has a shorter notice, from the employer or the employee. -/
+theorem notice_monotone (p : Place) (s1 s2 : Service) (o1 o2 : Option Nat) (hk : s1.key ≤ s2.key)
+    (hy : s1.years ≤ s2.years) (hd : ∀ a, o1 = some a → s2.years = 0 → ∃ c, o2 = some c ∧ a ≤ c)
+    (w1 w2 : Nat) :
+    (weeks (employer p) s1 o1 = some w1 → weeks (employer p) s2 o2 = some w2 → w1 ≤ w2) ∧
+    (weeks (employee p) s1 o1 = some w1 → weeks (employee p) s2 o2 = some w2 → w1 ≤ w2) :=
+  ⟨weeks_mono _ (tables_sorted p).1 s1 s2 o1 o2 (fun st _ => met_mono st.bound s1 s2 o1 o2 hk hy hd) w1 w2,
+   weeks_mono _ (tables_sorted p).2 s1 s2 o1 o2 (fun st _ => met_mono st.bound s1 s2 o1 o2 hk hy hd) w1 w2⟩
+
 end Employment.Termination

@@ -7,3 +7,4 @@ import Employment.RegularRate
 import Employment.Termination
 import Employment.PayPeriod
 import Employment.Roe
+import Employment.Claims

@@ -66,9 +66,13 @@ def shifts : Place → Bool
   | .AB | .MB | .NB | .NL | .NS | .NT | .NU | .ON | .QC | .YT => true
   | .BC | .CA | .PE | .SK => false
 
+/-- How many days' wages the share is a part of: 60 with commissions, 10 for Yukon's tenth, and 20
+otherwise. -/
+def shareDays (commission tenth : Bool) : Int := if commission then 60 else if tenth then 10 else 20
+
 /-- What the employee is paid for a holiday not worked. -/
 def share (wages : Int) (commission : Bool) (tenth : Bool := false) : Int :=
-  roundDiv wages (if commission then 60 else if tenth then 10 else 20)
+  roundDiv wages (shareDays commission tenth)
 
 def average (wages days : Int) : Int := roundDiv wages days
 
@@ -117,11 +121,12 @@ theorem newfoundland (holiday rate minutes : Int) :
   omega
 
 /-- Holiday pay by share is never more than a day's wages, for an employee who earned at most `day` on
-each of at most 20 days. -/
-theorem share_le (wages day : Int) (h : wages ≤ 20 * day) : share wages false ≤ day := by
-  simp only [share, roundDiv]
-  simp
-  omega
+each day and worked at most the days that the share is a part of: 20 in four weeks, 10 in two weeks in
+Yukon, or 60 in twelve weeks with commissions. -/
+theorem share_le (wages day : Int) (commission tenth : Bool) (h : wages ≤ shareDays commission tenth * day) :
+    share wages commission tenth ≤ day := by
+  simp only [share, shareDays, roundDiv] at *
+  cases commission <;> cases tenth <;> simp at * <;> omega
 
 /-- Holiday pay by average is never more than the best day's wages. -/
 theorem average_le (wages days day : Int) (hd : 0 < days) (h : wages ≤ days * day) : average wages days ≤ day := by
@@ -134,8 +139,8 @@ theorem average_le (wages days day : Int) (hd : 0 < days) (h : wages ≤ days * 
   omega
 
 /-- A twentieth of four weeks' wages is a fifth of an average week. -/
-theorem share_week (week : Int) : share (4 * (5 * week)) false = week := by
-  simp only [share, roundDiv]
+theorem share_week (week : Int) : share (4 * (5 * week)) false false = week := by
+  simp only [share, shareDays, roundDiv]
   simp
   omega
 

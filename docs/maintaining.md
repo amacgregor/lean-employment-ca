@@ -13,13 +13,15 @@
 | `Employment/Termination.lean` | Each place's notice by length of employment, for the employer and the employee (`employer`, `employee`), and severance pay |
 | `Employment/PayPeriod.lean` | The gross pay of a pay period: the sum of the weeks, the holidays, the top-up for reporting to work, and the vacation pay |
 | `Employment/Roe.lean` | The record of employment: the pay periods of Blocks 15A, 15B and 15C, and the pay period of each kind of payment (`kinds`) |
+| `Employment/Claims.lean` | Each claim in the README's "What is proved" section, stated as a theorem. A claim is on the function that the oracle uses, or says what it leaves out |
 | `Employment.lean` | Imports the files above |
 | `Oracle.lean` | The command-line program. Its `run…` functions read a request, apply the defaults, refuse what the rules can't answer, and write the result. Start here |
 | `scripts/export_vectors.py` | Holds the requests, runs them through the oracle, and writes `vectors/` |
 | `scripts/test_oracle.py` | Runs every case in `vectors/` again, and the figures that governments publish (`KNOWN`). Runs each part of a pay period alone and adds the results. If `../lean-payroll-ca` is built, gives each gross pay to its oracle |
 | `scripts/check_schemas.py` | Checks `vectors/` against `schema/`, and the fields of each request schema against `oracle fields` |
 | `schema/` | JSON Schemas for the request and the result of each mode. Change the schema when you change a field: `modeFields` in `Oracle.lean` has the fields |
-| `scripts/readiness.py` | Prints the readiness scorecard, checks `docs/readiness.json` (evidence declarations and `counts`), and enforces domain gates |
+| `scripts/readiness.py` | Prints the readiness scorecard, checks `docs/readiness.json` (evidence declarations and `counts`), checks that the README's claims cite `Employment/Claims.lean`, and enforces domain gates |
+| `scripts/lint_defaults.lean` | Fails on a statement that leaves an argument with a default at its default, unless the statement is in `allowed` with the reason |
 | `vectors/<mode>.jsonl` | Requests with their results, for other languages. Generated |
 | `vectors/rules.json` | What `oracle rules` prints. Generated |
 | `vectors/errors.jsonl` | Requests that must be refused. Written by hand |
@@ -81,8 +83,8 @@ The build fails if a place's dates are out of order or a rate is lower than the 
 5. Add the place to the table in `README.md` and to the table at the top of `docs/sources.md`.
 6. Raise the second number of `specVersion`, then run the checks.
 
-The theorems `MinimumWage.increasing`, `Overtime.split_total`, `Vacation.monotone` and `Vacation.week_share` cover
-every place in `places`, so the build checks the new one.
+The theorems `MinimumWage.increasing`, `Overtime.rules_sound`, `Vacation.step_monotone` and `Vacation.pay_week_share`
+cover every place, so the build checks the new one.
 
 ## The readiness record
 
@@ -101,7 +103,9 @@ Each line of `evidence` is `path` or `path:text`. `scripts/readiness.py --check`
 
 * In a `.lean` file, a name such as `Employment/Overtime.lean:rule` must be a declaration in that file. Other text,
   such as the start of an `example` or a field name in quotes, must be in the file outside the comments.
-* An item of the `proofs` dimension must name a `theorem` or a `lemma`.
+* An item of the `proofs` dimension must name a `theorem` or a `lemma`. A `done` one must also cite a theorem in
+  `Employment/Claims.lean`.
+* Each claim in the README's "What is proved" section must cite a theorem in `Employment/Claims.lean`.
 * In any other file, the text must be in the file.
 
 An item can also have `counts`: a list of `{"file", "path" or "paths", "equals"}`. The check reads the JSON file,
@@ -128,6 +132,7 @@ and tag the commit with the same version, such as `v0.8.0`.
 
 * No file in `Employment/`, and not `Oracle.lean`, has the word `sorry` or `native_decide`.
 * `lake build Employment oracle` passes. That checks every theorem and every `example`.
+* `scripts/lint_defaults.lean` passes: no statement leaves an argument at its default without a reason.
 * `scripts/export_vectors.py` changes no file.
 * `scripts/test_oracle.py` passes.
 * `scripts/check_schemas.py` passes: each line in `vectors/` matches its schema, and each request schema has the fields
