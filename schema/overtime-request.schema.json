@@ -52,12 +52,13 @@
     "holidays": {
       "type": "integer",
       "minimum": 0,
-      "description": "How many holidays the week has. Leave the time worked on them out of `minutes`."
+      "maximum": 31,
+      "description": "How many holidays the week has. Leave the time worked on them out of `minutes`. At most the days that `minutes` can have."
     },
     "holidayMinutes": {
       "type": "integer",
       "minimum": 0,
-      "description": "Quebec and Manitoba: the normal working time of the holidays, if not 8 hours each. In Quebec, also the vacation in the week. Minutes."
+      "description": "Quebec and Manitoba: the normal working time of the holidays, if not 8 hours each. In Quebec, also the vacation in the week. With `minutes`, at most 1440 for each day that `minutes` can have. This time counts toward the week but is never paid as overtime. Minutes."
     },
     "minimumWage": {
       "type": "integer",

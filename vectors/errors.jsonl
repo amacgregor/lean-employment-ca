@@ -88,7 +88,10 @@
 {"mode":"averaging","request":{"place":"SK","minutes":[2400],"rate":2000,"group":"taxi"},"error":"unknown group for this place"}
 {"mode":"averaging","request":{"place":"ON","minutes":[2400,2400],"rate":2000,"group":"oilTruck"},"error":"unknown group for this place"}
 {"mode":"overtime","request":{"place":"CA","minutes":[480],"rate":3000,"group":"cityDriver","holidays":2},"error":"we found no rule for two holidays in the week for this group"}
+{"mode":"overtime","request":{"place":"QC","minutes":[480],"rate":2000,"holidays":8},"error":"holidays is at most 7"}
+{"mode":"overtime","request":{"place":"QC","minutes":[480],"rate":2000,"holidayMinutes":9700},"error":"minutes and holidayMinutes have at most 10080 minutes together"}
 {"mode":"averaging","request":{"place":"BC","minutes":[2400,2400,2400,2400,2400,2400,2400,2400,2400],"rate":2500,"group":"finFishLiveIn"},"error":"minutes has from 1 to 8 weeks"}
+{"mode":"averaging","request":{"place":"CA","minutes":[2400,2400],"rate":2000,"holidays":15},"error":"holidays is at most 14"}
 {"mode":"termination","request":{"place":"AB","years":0,"months":3},"error":"the law counts days here in the first year: give serviceDays"}
 {"mode":"termination","request":{"place":"ON","years":2,"months":12},"error":"months is from 0 to 11: put the rest in years"}
 {"mode":"termination","request":{"place":"NS","years":4,"weekWage":80000,"noticeGiven":1},"error":"we found no rule here for a part of the notice with pay for the rest"}

@@ -14,7 +14,8 @@ a province or territory. A request that can't be answered gives `{"error": "..."
 * `overtime`: one week. `minutes` worked on each day, in order, and `rate`, the hourly wage.
   `holidays`: how many holidays the week has. Leave out the time worked on them. In Quebec and
   Manitoba, `holidayMinutes` is the normal working time of those days, if not 8 hours each. In Quebec
-  it also has the hours of vacation in the week, which count as worked. `group`: a job with its own
+  it also has the hours of vacation in the week, which count as worked. That time makes overtime
+  start sooner, but it is never paid as overtime. `group`: a job with its own
   limits. `oracle rules` lists the groups of each place, and the days that `minutes` can have for
   each.
   `tenHourDays`: `true` in Saskatchewan for a week of four days of 10 hours. `dayOffMinutes`: time
@@ -261,6 +262,9 @@ def runOvertime (j : Json) : Except String Json := do
   let holidays := (opt j "holidays").getD 0
   if has j "holidayMinutes" && p != .QC && (p != .MB || holidays == 0) then
     throw "holidayMinutes is for Quebec, or a holiday in Manitoba"
+  if span < holidays then throw s!"holidays is at most {span}"
+  if 1440 * span < days.sum + (opt j "holidayMinutes").getD 0 then
+    throw s!"minutes and holidayMinutes have at most {1440 * span} minutes together"
   -- Federal drivers: the Regulations give the week with one holiday, and not with two.
   if p == .CA && has j "group" && 1 < holidays then throw "we found no rule for two holidays in the week for this group"
   let short ← if holidays == 0 then pure ((opt j "holidayMinutes").getD 0) else match r.holiday with
@@ -309,13 +313,15 @@ def runAveraging (j : Json) : Except String Json := do
     if weeks.length < a.least || a.most < weeks.length then throw s!"minutes has from {a.least} to {a.most} weeks"
     let holidays := (opt j "holidays").getD 0
     if holidays != 0 && p != .CA && !oil then throw "we found no rule for a holiday in an averaging period here"
+    if 7 * weeks.length < holidays then throw s!"holidays is at most {7 * weeks.length}"
     let authorized ← flag j "authorized" false
     if has j "authorized" && p != .QC then throw "authorized is for Quebec"
     -- Quebec, by agreement: at most 4 weeks, and no week of more than 10 hours over the standard week.
     if p == .QC && !authorized && (4 < weeks.length || weeks.any (r.week + 600 < ·)) then
       throw "without an authorization, Quebec allows 4 weeks, each of at most 50 hours"
     -- Federal, section 6(7), and Saskatchewan's oil truck drivers: 8 hours less for each holiday.
-    let over := max 0 (weeks.sum - (r.week * weeks.length - 480 * holidays))
+    -- Only time worked is overtime, so the period is never shorter than no time at all.
+    let over := max 0 (weeks.sum - max 0 (r.week * weeks.length - 480 * holidays))
     pure (Json.mkObj [("regular", toJson (weeks.sum - over)), ("half", toJson over), ("double", toJson (0 : Int)),
       ("overtimeRate", toJson rate), ("pay", toJson (pay own (weeks.sum - over) + pay rate over))])
   | counting =>

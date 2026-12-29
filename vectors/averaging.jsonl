@@ -59,6 +59,7 @@
 {"request": {"minutes": [0, 0], "place": "YT", "rate": 1775}, "result": {"double": 0, "half": 0, "overtimeRate": 2663, "pay": 0, "regular": 0}}
 {"request": {"minutes": [0, 0], "place": "YT", "rate": 2000}, "result": {"double": 0, "half": 0, "overtimeRate": 3000, "pay": 0, "regular": 0}}
 {"request": {"holidays": 1, "minutes": [3000, 2400], "place": "CA", "rate": 2000}, "result": {"double": 0, "half": 1080, "overtimeRate": 3000, "pay": 198000, "regular": 4320}}
+{"request": {"holidays": 11, "minutes": [480, 0], "place": "CA", "rate": 2000}, "result": {"double": 0, "half": 480, "overtimeRate": 3000, "pay": 24000, "regular": 0}}
 {"request": {"authorized": true, "minutes": [3000, 3540, 2940, 0, 3000, 3300, 3420, 0], "place": "QC", "rate": 2000}, "result": {"double": 0, "half": 0, "overtimeRate": 3000, "pay": 640000, "regular": 19200}}
 {"request": {"minutes": [3240, 2160], "place": "ON", "rate": 2500}, "result": {"double": 0, "half": 120, "overtimeRate": 3750, "pay": 227500, "regular": 5280}}
 {"request": {"minutes": [2880, 2040], "place": "YT", "rate": 2000}, "result": {"double": 0, "half": 120, "overtimeRate": 3000, "pay": 166000, "regular": 4800}}

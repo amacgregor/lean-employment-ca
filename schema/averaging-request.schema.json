@@ -44,7 +44,7 @@
     "holidays": {
       "type": "integer",
       "minimum": 0,
-      "description": "Holidays in the weeks, where the place counts them."
+      "description": "Holidays in the weeks, where the place counts them. At most 7 for each week."
     },
     "weeks": {
       "type": "integer",
