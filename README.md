@@ -102,9 +102,10 @@ Lean, so a change that makes a theorem prove less stops the build.
 * More years of employment never give fewer weeks of vacation or a smaller share of wages
   (`Claims.vacation_monotone`). Each week of vacation is paid at least 1/52 of the year's wages, less under half a cent
   of rounding (`Claims.vacation_week_share`).
-* In every notice table, each step has a longer notice than the one before, and no notice is more than 8 weeks
-  (`Claims.notice_tables_ordered`). This is about the tables, not about the function that reads them. Ontario's
-  severance pay is never more than 26 weeks of wages (`Claims.severance_cap`).
+* A longer employment never has a shorter notice, from the employer or the employee (`Claims.notice_monotone`). In
+  every notice table, each step has a longer notice than the one before, and no notice is more than 8 weeks
+  (`Claims.notice_tables_ordered`). Ontario's severance pay is never more than 26 weeks of wages
+  (`Claims.severance_cap`).
 * On a record of employment, each payment is counted once in one pay period (`Claims.roe_each_payment_once`), and
   Block 15B is the sum of the first pay periods of Block 15C (`Claims.roe_block_b`).
 * A day with pay for reporting to work is paid once (`Claims.reporting_paid_once`). This assumes that the time worked

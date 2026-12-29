@@ -117,13 +117,25 @@ theorem vacation_week_share (p : Place) (years : Nat) (wages : Int) (hw : 0 ≤ 
   Vacation.pay_week_share p years wages hw
 
 /-- In every notice table, each step has a longer notice than the one before, and no notice is more
-than 8 weeks. This is about the tables. `Termination.weeks` gives the notice of the last step that the
-employment reaches. -/
+than 8 weeks. This is about the tables. `notice_monotone` is about the notice that the oracle reads
+from them. -/
 theorem notice_tables_ordered : places.all (fun (_, p) =>
     [Termination.employer p, Termination.employee p].all fun t =>
       Termination.ordered t && t.all (fun s => 1 ≤ s.weeks && s.weeks ≤ 8 &&
         (s.bound.unit == .months || s.bound.n ≤ 365))) = true :=
   Termination.monotone
+
+/-- A longer employment never has a shorter notice, from the employer or the employee. This is about
+`Termination.weeks`, which the oracle calls, on every place's tables. In the first year, where the
+law counts days, the longer employment has at least as many days. -/
+theorem notice_monotone (p : Place) (s1 s2 : Termination.Service) (o1 o2 : Option Nat)
+    (hk : s1.key ≤ s2.key) (hy : s1.years ≤ s2.years)
+    (hd : ∀ a, o1 = some a → s2.years = 0 → ∃ c, o2 = some c ∧ a ≤ c) (w1 w2 : Nat) :
+    (Termination.weeks (Termination.employer p) s1 o1 = some w1 →
+      Termination.weeks (Termination.employer p) s2 o2 = some w2 → w1 ≤ w2) ∧
+    (Termination.weeks (Termination.employee p) s1 o1 = some w1 →
+      Termination.weeks (Termination.employee p) s2 o2 = some w2 → w1 ≤ w2) :=
+  Termination.notice_monotone p s1 s2 o1 o2 hk hy hd w1 w2
 
 /-- Ontario's severance pay is never more than 26 weeks of wages. -/
 theorem severance_cap (w : Int) (y m : Nat) : Termination.severance w y m ≤ 26 * w :=

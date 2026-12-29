@@ -797,6 +797,8 @@
           "title": "Prove tenure-based notice and severance brackets are monotonic",
           "status": "done",
           "evidence": [
+            "Employment/Claims.lean:notice_monotone",
+            "Employment/Termination.lean:notice_monotone",
             "Employment/Claims.lean:notice_tables_ordered",
             "Employment/Claims.lean:severance_cap",
             "Employment/Termination.lean:monotone",
