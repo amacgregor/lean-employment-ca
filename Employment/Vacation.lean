@@ -72,4 +72,17 @@ theorem monotone : places.all (fun (_, p) => (steps p).head?.all (·.years == 0)
 theorem week_share : places.all (fun (_, p) => (steps p).all fun s =>
     decide (s.den * s.weeks ≤ 52 * s.num)) = true := by decide
 
+/-- More years of employment never give fewer weeks of vacation or a smaller share of wages. This is
+`monotone` for what `step` reads from the table. -/
+theorem step_monotone (p : Place) (a b : Nat) (h : a ≤ b) :
+    (step p a).weeks ≤ (step p b).weeks ∧
+      (step p a).num * (step p b).den ≤ (step p b).num * (step p a).den := by
+  cases p <;> simp only [step, steps, List.filter] <;> (repeat' split) <;> simp_all <;> omega
+
+/-- Each week of vacation is paid at least 1/52 of the year's wages, less under half a cent of
+rounding. This is `week_share` for what `pay` gives. -/
+theorem pay_week_share (p : Place) (years : Nat) (wages : Int) (hw : 0 ≤ wages) :
+    (step p years).weeks * wages ≤ 52 * Vacation.pay p years wages + 26 := by
+  cases p <;> simp only [Vacation.pay, step, steps, List.filter, roundDiv] <;> (repeat' split) <;> simp_all <;> omega
+
 end Employment.Vacation

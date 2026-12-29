@@ -258,7 +258,7 @@ def runOvertime (j : Json) : Except String Json := do
     let regular := days.sum - half - double
     let rate := Overtime.rate r own 0
     return Json.mkObj [("regular", toJson regular), ("half", toJson half), ("double", toJson double),
-      ("overtimeRate", toJson rate), ("pay", toJson (pay own regular + pay rate half + pay own double 2))]
+      ("overtimeRate", toJson rate), ("pay", toJson (PayPeriod.week r own 0 ⟨regular, half, double⟩))]
   let holidays := (opt j "holidays").getD 0
   if has j "holidayMinutes" && p != .QC && (p != .MB || holidays == 0) then
     throw "holidayMinutes is for Quebec, or a holiday in Manitoba"
@@ -285,7 +285,7 @@ def runOvertime (j : Json) : Except String Json := do
   let s := Overtime.split r short days
   let s : Overtime.Split := if offRate == 4 then { s with double := s.double + off } else { s with half := s.half + off }
   let rate := Overtime.rate r own (min.getD 0)
-  let total := pay own s.regular + pay rate s.half + pay own s.double 2
+  let total := PayPeriod.week r own (min.getD 0) s
   pure (Json.mkObj ([("regular", toJson s.regular), ("half", toJson s.half), ("double", toJson s.double),
     ("overtimeRate", toJson rate), ("pay", toJson total)]
     ++ (if (min.map fun m => decide (own < m)).getD false then [("underMinimum", toJson true)] else [])))
