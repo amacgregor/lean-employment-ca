@@ -51,6 +51,11 @@ def main():
     cases.append({"place": "QC", "minutes": [540] * 4, "rate": 2000, "holidays": 1, "holidayMinutes": 360})
     cases.append({"place": "CA", "minutes": [600] * 3, "rate": 2000, "holidays": 2})
     cases.append({"place": "MB", "minutes": [540] * 4, "rate": 2000, "holidays": 1, "holidayMinutes": 360})
+    # Time that counts as worked but wasn't is never paid as overtime, even when it fills the week.
+    cases.append({"place": "QC", "minutes": [0, 0, 0, 0, 0, 480], "rate": 2000, "holidayMinutes": 2700})
+    cases.append({"place": "QC", "minutes": [480], "rate": 2000, "holidayMinutes": 5000})
+    cases.append({"place": "QC", "minutes": [0], "rate": 2000, "holidays": 6})
+    cases.append({"place": "CA", "minutes": [480], "rate": 2000, "holidays": 7})
     cases.append({"place": "NB", "minutes": [600] * 5, "rate": 2000, "holidays": 1, "date": "2026-12-01"})
     for w in weeks[:8]:
         for g in ["ambulance", "irrigation", "trucking", "taxi", "roadConstruction"]:
@@ -99,6 +104,7 @@ def main():
             for rate in [1775, 2000]:
                 cases.append({"place": p, "minutes": ws, "rate": rate})
     cases.append({"place": "CA", "minutes": [3000, 2400], "rate": 2000, "holidays": 1})
+    cases.append({"place": "CA", "minutes": [480, 0], "rate": 2000, "holidays": 11})
     cases.append({"place": "QC", "minutes": [3000, 3540, 2940, 0, 3000, 3300, 3420, 0], "rate": 2000, "authorized": True})
     cases.append({"place": "ON", "minutes": [3240, 2160], "rate": 2500})
     cases.append({"place": "YT", "minutes": [2880, 2040], "rate": 2000})

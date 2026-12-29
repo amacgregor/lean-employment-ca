@@ -229,9 +229,12 @@ def mixed (week : Int) : Int → List (Int × Int) → Int × Int
 /-- Ontario's example: after 44 hours, two hours at $20 and two at $25 pay $135 of overtime. -/
 example : (mixed 2640 0 [(2640, 2000), (120, 2000), (120, 2500)]).2 - pay 2000 2640 = 13500 := by decide
 
-/-- `short` is how much shorter the standard week is. -/
+/-- `short` is how much shorter the standard week is. Overtime is pay for the hours worked over the
+standard week. The hours of a holiday or of vacation that count as worked make overtime start sooner
+(Quebec, sections 55 and 56 of the Act; Manitoba, section 24 of the Code). They aren't hours worked,
+so they are never paid as overtime: the week is never shorter than no time at all. -/
 def split (r : Rule) (short : Int) (days : List Int) : Split :=
-  let week := r.week - short
+  let week := max 0 (r.week - short)
   let all := match r.day with
     | some d => greater d week days
     | none => max 0 (total days - week)
@@ -271,14 +274,63 @@ theorem over_antitone (a b : Int) (h : a ≤ b) (days : List Int) : over b days 
     simp only [over, List.map_cons, List.sum_cons] at *
     omega
 
-/-- Every minute is paid once, and double time is never more than the overtime. -/
-theorem split_total (p : Place) (short : Int) (days : List Int) :
-    let s := split (rule p) short days
-    s.regular + s.half + s.double = total days ∧ 0 ≤ s.half ∧ 0 ≤ s.double := by
-  have h1 := over_nonneg 720 days
-  have h2 := over_nonneg 480 days
-  have h3 := over_antitone 480 720 (by omega) days
-  cases p <;> simp [split, rule, greater] <;> omega
+theorem over_le_total (top : Int) (h : 0 ≤ top) (days : List Int) (hd : ∀ x ∈ days, 0 ≤ x) :
+    over top days ≤ total days := by
+  induction days with
+  | nil => simp [total, over]
+  | cons d ds ih =>
+    have h1 := hd d (List.mem_cons_self ..)
+    have h2 := ih fun x hx => hd x (List.mem_cons_of_mem _ hx)
+    simp only [total, over, List.map_cons, List.sum_cons] at *
+    omega
+
+/-- A rule that `split` can use: the standard day isn't negative, and double time starts no sooner
+than overtime does. -/
+def Rule.sound (r : Rule) : Bool :=
+  (match r.day with | some d => decide (0 ≤ d) | none => true) &&
+  (match r.day, r.double with
+    | _, none => true
+    | some d, some x => decide (d ≤ x)
+    | none, some _ => false)
+
+/-- Every minute worked is paid once: as regular time, at 1.5 times or at double. No time is
+negative, so no time that wasn't worked is paid. This holds for any shortening of the week. -/
+theorem split_total (r : Rule) (hr : r.sound = true) (short : Int) (days : List Int)
+    (hd : ∀ x ∈ days, 0 ≤ x) :
+    let s := split r short days
+    s.regular + s.half + s.double = total days ∧ 0 ≤ s.regular ∧ 0 ≤ s.half ∧ 0 ≤ s.double := by
+  intro s
+  have ht : 0 ≤ total days := by
+    have := over_le_total 0 (by omega) days hd
+    have := over_nonneg 0 days
+    omega
+  simp only [s, split]
+  cases hday : r.day with
+  | none =>
+    cases hdbl : r.double with
+    | none => simp; omega
+    | some x => simp [Rule.sound, hday, hdbl] at hr
+  | some d =>
+    have h0 : 0 ≤ d := by simp [Rule.sound, hday] at hr; exact hr.1
+    have := over_nonneg d days
+    have := over_le_total d h0 days hd
+    cases hdbl : r.double with
+    | none => simp [greater]; omega
+    | some x =>
+      have h3 : d ≤ x := by simp [Rule.sound, hday, hdbl] at hr; exact hr.2
+      have := over_nonneg x days
+      have := over_antitone d x h3 days
+      simp [greater]; omega
+
+/-- Every rule that the oracle gives `split` is sound: each place's rule, each group's, and the
+changes for a short month in Alberta and for days of 10 hours in Saskatchewan. -/
+theorem rules_sound :
+    (∀ p, (rule p).sound = true) ∧ (∀ p, ∀ g ∈ groups p, g.2.1.sound = true) ∧
+    (∀ r : Rule, ∀ w, ({ r with week := w } : Rule).sound = r.sound) ∧
+    ({ rule .SK with day := some 600 } : Rule).sound = true := by
+  refine ⟨fun p => ?_, fun p => ?_, fun r w => rfl, by decide⟩
+  · cases p <;> decide
+  · cases p <;> decide
 
 theorem pay_mono (a b minutes : Int) (h : a ≤ b) (hm : 0 ≤ minutes) : pay a minutes ≤ pay b minutes := by
   have : a * minutes ≤ b * minutes := Int.mul_le_mul_of_nonneg_right h hm

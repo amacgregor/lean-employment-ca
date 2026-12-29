@@ -815,6 +815,10 @@
 {"request": {"holidayMinutes": 360, "holidays": 1, "minutes": [540, 540, 540, 540], "place": "QC", "rate": 2000}, "result": {"double": 0, "half": 120, "overtimeRate": 3000, "pay": 74000, "regular": 2040}}
 {"request": {"holidays": 2, "minutes": [600, 600, 600], "place": "CA", "rate": 2000}, "result": {"double": 0, "half": 360, "overtimeRate": 3000, "pay": 66000, "regular": 1440}}
 {"request": {"holidayMinutes": 360, "holidays": 1, "minutes": [540, 540, 540, 540], "place": "MB", "rate": 2000}, "result": {"double": 0, "half": 240, "overtimeRate": 3000, "pay": 76000, "regular": 1920}}
+{"request": {"holidayMinutes": 2700, "minutes": [0, 0, 0, 0, 0, 480], "place": "QC", "rate": 2000}, "result": {"double": 0, "half": 480, "overtimeRate": 3000, "pay": 24000, "regular": 0}}
+{"request": {"holidayMinutes": 5000, "minutes": [480], "place": "QC", "rate": 2000}, "result": {"double": 0, "half": 480, "overtimeRate": 3000, "pay": 24000, "regular": 0}}
+{"request": {"holidays": 6, "minutes": [0], "place": "QC", "rate": 2000}, "result": {"double": 0, "half": 0, "overtimeRate": 3000, "pay": 0, "regular": 0}}
+{"request": {"holidays": 7, "minutes": [480], "place": "CA", "rate": 2000}, "result": {"double": 0, "half": 480, "overtimeRate": 3000, "pay": 24000, "regular": 0}}
 {"request": {"date": "2026-12-01", "holidays": 1, "minutes": [600, 600, 600, 600, 600], "place": "NB", "rate": 2000}, "result": {"double": 0, "half": 360, "overtimeRate": 2385, "pay": 102310, "regular": 2640}}
 {"request": {"group": "ambulance", "minutes": [480, 480, 480, 480, 480], "place": "AB", "rate": 2000}, "result": {"double": 0, "half": 0, "overtimeRate": 3000, "pay": 80000, "regular": 2400}}
 {"request": {"group": "irrigation", "minutes": [480, 480, 480, 480, 480], "place": "AB", "rate": 2000}, "result": {"double": 0, "half": 0, "overtimeRate": 3000, "pay": 80000, "regular": 2400}}
