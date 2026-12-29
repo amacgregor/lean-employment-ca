@@ -100,7 +100,7 @@ a province or territory. A request that can't be answered gives `{"error": "..."
 
 open Lean Employment
 
-def specVersion : String := "0.8.1"
+def specVersion : String := "0.9.0"
 
 def opt (j : Json) (k : String) : Option Int := (j.getObjVal? k).toOption.bind (·.getInt?.toOption)
 def has (j : Json) (k : String) : Bool := (j.getObjVal? k).isOk

@@ -15,7 +15,7 @@ gives the deductions.
 
 ## Coverage
 
-Version 0.8.1 has the Canada Labour Code, every province, and every territory:
+Version 0.9.0 has the Canada Labour Code, every province, and every territory:
 
 | | Minimum wage | Overtime | Holiday pay | Vacation | Reporting pay |
 |---|---|---|---|---|---|
